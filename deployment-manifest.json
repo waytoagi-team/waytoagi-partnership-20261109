@@ -1,0 +1,931 @@
+{
+  "created_at": "20261109-133418",
+  "slides": 50,
+  "entry": "index.html",
+  "files": [
+    {
+      "path": "assets/aipo-roadshow.jpg",
+      "sha256": "280883f111e2cf62d4673ae3f6aff351249b70a58a5b86d7bc7e72dc4812746e"
+    },
+    {
+      "path": "assets/anker.jpg",
+      "sha256": "b767985959d0e92eea058e0efa671869a134464681206da6acca54624e0f16c1"
+    },
+    {
+      "path": "assets/anniv-2024-community.png",
+      "sha256": "5db26e7729a476ec219512fc6df3639dab485cb1f5837435ba1e807cd80dacbb"
+    },
+    {
+      "path": "assets/anniv-2025-stage.png",
+      "sha256": "31fcc590bac78809e9fd6afdcebc2fd70b4f48346adcfc57e11909199ec48156"
+    },
+    {
+      "path": "assets/campus/ccf-school.jpg",
+      "sha256": "65748ec7de74398dd5eb391eebdfb3e69202f9f7c655252faec235688ba864b1"
+    },
+    {
+      "path": "assets/campus/logos/uni-00.svg",
+      "sha256": "02406c7e7efb7bf00037b259bfff1915a0e450137e44045a643a9e1de08389db"
+    },
+    {
+      "path": "assets/campus/logos/uni-01.svg",
+      "sha256": "3f809947c6431627c92f0f83fd60751960bda2c941855fb639ce25b0b79984a8"
+    },
+    {
+      "path": "assets/campus/logos/uni-02.svg",
+      "sha256": "16212f4d8ed8867355eda5899588966531273d3f83654cb922ed49b351185577"
+    },
+    {
+      "path": "assets/campus/logos/uni-03.svg",
+      "sha256": "d6a157151bc757fbc1381f1884a8a08f42bc43434b621de5ad0c9537b51d5827"
+    },
+    {
+      "path": "assets/campus/logos/uni-04.svg",
+      "sha256": "43351c930cc4e130e7bbe72a3f4319059060b0a9029ef0bcab4117c902cedb5d"
+    },
+    {
+      "path": "assets/campus/logos/uni-05.svg",
+      "sha256": "2dec0326079ef6258386298d8f0f6aa59d909aab4ac5c28de7325bbf63d2a5f4"
+    },
+    {
+      "path": "assets/campus/logos/uni-06.svg",
+      "sha256": "cd474795af5c2cea5ec498eeee2fba708aca8b6cd7089cc51963be0000f9d322"
+    },
+    {
+      "path": "assets/campus/logos/uni-07.svg",
+      "sha256": "19b2569212f79c70735f925b2bc46ecd0c1d19576045fb70c69c875b93af829d"
+    },
+    {
+      "path": "assets/campus/logos/uni-08.svg",
+      "sha256": "acedfc3731785382fe0d26d3b2042ae6036d23ad7ef2e576a9bcf13f409a0ce5"
+    },
+    {
+      "path": "assets/campus/logos/uni-09.svg",
+      "sha256": "bcd8ba8c304bfb8a5e2274624d83420990796d910e6ea94e3f816e57f549d000"
+    },
+    {
+      "path": "assets/campus/logos/uni-10.svg",
+      "sha256": "0ff2d2f9280b565df42b026b22bf2fa86766297c4570e6edc06a162d1369ad83"
+    },
+    {
+      "path": "assets/campus/logos/uni-11.svg",
+      "sha256": "89fb72f77fce97f10a2604e3988914cb2df7b52d12d69edcc0eebae3a23c2eda"
+    },
+    {
+      "path": "assets/campus/logos/uni-12.svg",
+      "sha256": "a6f0dc304b432edb35bbe7dcb4e9383cd8eca4e550e76ebe9d4007256ef2ed7c"
+    },
+    {
+      "path": "assets/campus/logos/uni-13.svg",
+      "sha256": "a4d743f4e0ca0a9d79f187a12f7d6cb956b4977490e6b047a9a85c25aca5955b"
+    },
+    {
+      "path": "assets/campus/logos/uni-14.svg",
+      "sha256": "bc4a3d69f1f3d83a5faa5d6482f4751fd2e82e3cdf9359a491a08883a80755f1"
+    },
+    {
+      "path": "assets/campus/logos/uni-15.svg",
+      "sha256": "0660f8fea9349e42ec54981e5198a18e25774a720b5538b9a20e78fc8042f91f"
+    },
+    {
+      "path": "assets/campus/logos/uni-16.svg",
+      "sha256": "ce6c5dcdd6c6c258c6abd07bc6348ed0aa4050e35a2f5be90544a695833167c4"
+    },
+    {
+      "path": "assets/campus/logos/uni-17.svg",
+      "sha256": "1ef4da77ee31d8163148512c2dd35560a0d061f3ca5d47418ca407cf2af80dc2"
+    },
+    {
+      "path": "assets/campus/logos/uni-18.svg",
+      "sha256": "9ab8f53ad04979b8c010b1dd90bc4ddfae88e4a9075125713b1776fde56599f4"
+    },
+    {
+      "path": "assets/campus/logos/uni-19.svg",
+      "sha256": "dc19b24d9360d50bd3e2f43606b647ee501e45715c5794faab1e9e2128bf7300"
+    },
+    {
+      "path": "assets/campus/logos/uni-21.svg",
+      "sha256": "3abe285598605b58aceb1b43ebe4fdc4f329dcbbac89e0822d8552b3c39b25f9"
+    },
+    {
+      "path": "assets/campus/logos/uni-22.svg",
+      "sha256": "af7f1342863c116efb4e876927628d8e7062d76200b9238a469d08695609f84f"
+    },
+    {
+      "path": "assets/campus/logos/uni-23.svg",
+      "sha256": "4885814673243b5423b65d90d6c92b7619d88200f817827ba02fa5de3c07458d"
+    },
+    {
+      "path": "assets/campus/logos/uni-24.svg",
+      "sha256": "a80e4d6213f488272f56f7d4e46bfcb12bf3453d745e16d56c96342332e51b37"
+    },
+    {
+      "path": "assets/campus/logos/uni-25.svg",
+      "sha256": "fd68bb62b0e846ef8805cca6161b5962566113430b0697f8a3a7055de0c9ad13"
+    },
+    {
+      "path": "assets/campus/logos/uni-28.svg",
+      "sha256": "1f4228df795afdde1f27b9329bf5fa941c83be98cb90f87fecca477fa4d7ef17"
+    },
+    {
+      "path": "assets/campus/ruc-course-map.svg",
+      "sha256": "0739d4d9bc3b32d2c67e75ffee5fedbb1b109e72e61c56e9e470218f82376236"
+    },
+    {
+      "path": "assets/campus/tinder-team.jpg",
+      "sha256": "19fc4fbc0ea8317bb28934660d00b034397c57b24e1747ef68666a0b41f0f426"
+    },
+    {
+      "path": "assets/curated/2050-2024-kv.jpg",
+      "sha256": "53b4b13438bf8e38800a241c4fd7cd7ae351d889ce0ed5266c51a4306aeee8eb"
+    },
+    {
+      "path": "assets/curated/2050-2025-lawn.jpg",
+      "sha256": "cb83530a1586edd8ef9a813b462651feb0caa825a81ad1055b705e48b8410104"
+    },
+    {
+      "path": "assets/curated/2050-2026-booth.jpg",
+      "sha256": "f883b6e036b08f5c50435eaeeac43958acb06d754d66a7ff1741d43dad45f2b2"
+    },
+    {
+      "path": "assets/curated/2050-2026-kv.jpg",
+      "sha256": "415c21dc8b17bcc0aee6a78ccd70dceb4185b51c210594924a1590f10c5f9e27"
+    },
+    {
+      "path": "assets/curated/agi-builder-community.jpg",
+      "sha256": "9fda1df25ad882371d5940bcb3ac903b60d4108b163811486bbc3cbc7f6f23c8"
+    },
+    {
+      "path": "assets/curated/agi-builder-opening.jpg",
+      "sha256": "ae28c0410d67f64490986187240aebe788b1bf5366df9bafe7602a49c0ccd219"
+    },
+    {
+      "path": "assets/curated/aipo-2024-kv.jpg",
+      "sha256": "83a09ea6d591d93837b7f7d747a47fe9178c4ae6913c684970616cde721246f0"
+    },
+    {
+      "path": "assets/curated/aipo-2025-class.jpg",
+      "sha256": "4bc404701c573e1a4d4d72e8f423c8247b1d5ffdc9663bc0a6bcde951aced13e"
+    },
+    {
+      "path": "assets/curated/calendar-2025-physical.png",
+      "sha256": "493928516f778e18b3943d98209e742c713f3f750b24623825f8b0ae3fe26d46"
+    },
+    {
+      "path": "assets/curated/calendar-2027-kv.png",
+      "sha256": "5b0f4119079e4e34be6821db67ff4ef1ddda86da8178b157353a4d24054464eb"
+    },
+    {
+      "path": "assets/curated/camp-enter-official.png",
+      "sha256": "7c0697ad6608a53d2d69883284857a40917710a01c246b150480400165304255"
+    },
+    {
+      "path": "assets/curated/coding-2026-atmosphere.jpg",
+      "sha256": "cd0ba2200dcb75872013ddc11058ebd8d4d73c46b399eea77a5e9ac18203462b"
+    },
+    {
+      "path": "assets/curated/coding-2026-site.jpg",
+      "sha256": "fd4735acab4d79d1f0782a5626265d729728a2637e5eafc6466cbe8371b90372"
+    },
+    {
+      "path": "assets/curated/gala-2024-countdown.jpg",
+      "sha256": "bcc3da13a4824d04d38b2d02e93ff48197b2a17aa0a3aae96197ccefa4d67aeb"
+    },
+    {
+      "path": "assets/curated/gala-2024-poster.jpg",
+      "sha256": "6d382bcd4e372b95cda29f7575ea23310560150c32523a825e55ae44f1084a78"
+    },
+    {
+      "path": "assets/curated/global36-kv.png",
+      "sha256": "646bb51ffd916220ec00461488cfe19b16ec677161798ed1511fab8a7207df18"
+    },
+    {
+      "path": "assets/curated/global36-site.png",
+      "sha256": "15c02cf30e4268c3ab2f916629b1fd8896334a34ed5bb6aae911b1f34366618f"
+    },
+    {
+      "path": "assets/curated/hackathon-anker-kv.png",
+      "sha256": "eeabad78b5a19a131d77a2b8a3e7adb88ceb3ab786588b686129448bb0f29915"
+    },
+    {
+      "path": "assets/curated/hackathon-charity-kv.png",
+      "sha256": "e9af1d47d9698cd36e994c0d942e5ac51806c44c9372c4329a3ab16859ba10cf"
+    },
+    {
+      "path": "assets/curated/hackathon-lingma-kv.png",
+      "sha256": "ee603a285706e644a066638beca7c98d73427cb0db8335b130b416b0d60547a5"
+    },
+    {
+      "path": "assets/curated/jam-lobster-venue.png",
+      "sha256": "839662a1abd7085a2a867ce2923a8960a97366db289b3833bf2784ef9b0eeeba"
+    },
+    {
+      "path": "assets/curated/jam19-miaoda-poster.png",
+      "sha256": "cf189482756abb6f7a7d835cdc67f8cd11a70126e002cc1db50c18c9ec4ad8c3"
+    },
+    {
+      "path": "assets/curated/jam24-official-kv.png",
+      "sha256": "7257e0907a244d5696a2a27671b4ca2384386d10868ae770d4d2b2091966cec4"
+    },
+    {
+      "path": "assets/curated/kemeng-interior.jpg",
+      "sha256": "18e2a35a2f49d16922440c7c0d6e9d42d4621ed45ff765999105f23f42902408"
+    },
+    {
+      "path": "assets/curated/lipu-concert-kv.jpg",
+      "sha256": "f2c3d2f8b3a1a273db6c268e8e899d81dc36fa481a8451ee37cba6dbf6c71ae4"
+    },
+    {
+      "path": "assets/curated/lipu-mit-certificate.jpg",
+      "sha256": "82c3cc0594775876351fa4fb988b26f65b39ac00a9c439ce8bda0dbec389f516"
+    },
+    {
+      "path": "assets/curated/logo-sensetime-official.png",
+      "sha256": "7708d37d4b2367d866aee732020be22d2f5086f5c85869a01221ef722f068001"
+    },
+    {
+      "path": "assets/curated/logo-youmind-official.png",
+      "sha256": "939f5e9f7336c9c3d19249ca4d566135e60d4beef8d9111c433f1ba35785670c"
+    },
+    {
+      "path": "assets/curated/media-bjd-kv.png",
+      "sha256": "6f76419a8272175c3654fcb74e28855740400b7488c78f580eda8221bfb27cd2"
+    },
+    {
+      "path": "assets/curated/media-bjd-metro.png",
+      "sha256": "e715040f9bd3bc77788afdf4d573e8a7753e16a486d906299bd0ef5b0f596665"
+    },
+    {
+      "path": "assets/curated/media-phoenix-kv.png",
+      "sha256": "48df1027ff496d75ea8e54d9e249b645b26832d4e5b618fda672b8461043c10c"
+    },
+    {
+      "path": "assets/curated/media-phoenix-live.png",
+      "sha256": "e29ed8ee2b6b0781483d6f94e4eb7595c0c1878fb2a2cdb3fffbc21cbdb16a61"
+    },
+    {
+      "path": "assets/curated/media-xuexi-launch.png",
+      "sha256": "d459db57b7b916708f66b5763da2dc603b5ab74075e8facc7341dcd3817799cf"
+    },
+    {
+      "path": "assets/curated/media-xuexi-speech.png",
+      "sha256": "e138c927c29bf174dc7ecc7559edaaf7e8716f4eb287bd2753ef901bf8221ef3"
+    },
+    {
+      "path": "assets/curated/moshu-exterior.jpg",
+      "sha256": "6f6e34c8ef515c7be531ede4e1194efce9582663b6b98611b3da599bff6fe6ca"
+    },
+    {
+      "path": "assets/curated/moshu-night.jpg",
+      "sha256": "d17d896684cd643c7af71686b985051209e579b62767d907aa7f7fecc7bb025a"
+    },
+    {
+      "path": "assets/curated/pku-original.jpg",
+      "sha256": "597eb7849a124514a388a91e28de528d3b16a2a2afde3ae6c10703a0bfc9d728"
+    },
+    {
+      "path": "assets/curated/qianwen-community-test-scores.png",
+      "sha256": "38ca111a75e57560fef02fb68d6239d10a93524efa40c148815e543ded5cad0d"
+    },
+    {
+      "path": "assets/curated/seed2-community-demo.jpg",
+      "sha256": "ac174fda96b7e74b3f2dba54b3afbc42709bfae76a99c136d83bc4e7f4b06402"
+    },
+    {
+      "path": "assets/curated/shortdrama-awards.png",
+      "sha256": "81d7d2a7d77c98fdf3ce4c48d473fc026e99567e0c350a9a083ccf6eaae49693"
+    },
+    {
+      "path": "assets/curated/shortdrama-main-kv.png",
+      "sha256": "35d52ecbd62954c56b7bee1f87d1569843b94b6df892a609b1065152db29fa17"
+    },
+    {
+      "path": "assets/curated/stepx-awards.png",
+      "sha256": "5e238b85409d8705ad4a1d47d6bacbc8f1cb85c8bc0c8f9f7ad66b57b2462980"
+    },
+    {
+      "path": "assets/curated/stepx-kv.png",
+      "sha256": "8cfc2d61d121e1c5283fc64f989052ea12a2ee16aa4487fc55e0078ca6dbf342"
+    },
+    {
+      "path": "assets/curated/stepx-live.png",
+      "sha256": "fcb211021bccabf57d91b18e2abd10f460210a2e42612dfe0d87c8286044ffe2"
+    },
+    {
+      "path": "assets/curated/study-amazon-case.jpg",
+      "sha256": "08c41c62465e3b98bce29abcfe4eb75b923e73bfce2c51078dbcaa2bfcb97dc0"
+    },
+    {
+      "path": "assets/curated/study-anker-case.jpg",
+      "sha256": "922a133ca3768f5807bb874d69daa3837147b8bf8db4b4c918066fd7956c3b7a"
+    },
+    {
+      "path": "assets/curated/study-bailian-case.jpg",
+      "sha256": "3686f8733cf8b879705d6d513cdb8ac94c263d42c46ea2761c78ffe101fa9f50"
+    },
+    {
+      "path": "assets/curated/study-sensetime-case.jpg",
+      "sha256": "b7ff31c0a2a050e24b9560416ffb2db90b099437f5ac6af69292320349a3ffd1"
+    },
+    {
+      "path": "assets/curated/study-waterfall-screenshot.jpg",
+      "sha256": "5cf61a61d00532d8ac86bf2eb9163fa1af8c7d2acfdb058904050e7ff37da1de"
+    },
+    {
+      "path": "assets/curated/study-youmind-case.jpg",
+      "sha256": "f2422bea82feb96e8e7c83b509ae3608c55bd9f315b4618f73c8fac750c95129"
+    },
+    {
+      "path": "assets/curated/study-zhipu-case.png",
+      "sha256": "edb608ff7cde6fd292e0fc86bae0f716692a577263e8982940560a326fd1e25e"
+    },
+    {
+      "path": "assets/curated/tencent-kv.jpg",
+      "sha256": "2d7ffd3b95a765d3c3b62431d333605218a103501fb0a2e11f825d04ce0b4e56"
+    },
+    {
+      "path": "assets/curated/tinder-journey-kv.png",
+      "sha256": "48fe8e7196151b163b246809231f50cc8c7356e9dc7416ed54935fdc832623e6"
+    },
+    {
+      "path": "assets/douyin-course.jpg",
+      "sha256": "267ec89206d5d530d3a18e4857ebc881b64ee0b663eef0ace402ce0ffdf37306"
+    },
+    {
+      "path": "assets/drama-awards/award-03.jpg",
+      "sha256": "dc2cf0a345b687664f473cb479d289b3c8d2642dfe3dd3e22dca957db3d9346b"
+    },
+    {
+      "path": "assets/drama-awards/award-07.jpg",
+      "sha256": "ea5e63c65732da951f739a67eed5ccb1a104a74338b5c613ee617403493040b5"
+    },
+    {
+      "path": "assets/drama-awards/award-09.jpg",
+      "sha256": "77f6d1308a60b54fe597b21f4e50b1aa213d04e7b9e727c2857fc0760089387f"
+    },
+    {
+      "path": "assets/drama-awards/award-10.jpg",
+      "sha256": "960202b2d28e0a5b1b1bbc7d1afc9a73d5d4e6a17e3c8d4b54f8b18484ddd185"
+    },
+    {
+      "path": "assets/drama-awards/award-12.jpg",
+      "sha256": "8b2f0330c330af540f762ed7c5a08679722afb3f51c490d4c4b7b58823da7a28"
+    },
+    {
+      "path": "assets/drama-awards/award-14.jpg",
+      "sha256": "c47cafa0b7e09ed5507a1d0a355b4ec2c519bde651589e6e026934a14ed80956"
+    },
+    {
+      "path": "assets/drama-awards/award-16.jpg",
+      "sha256": "f9f989ba649be6413346c9f26ddce264e6f7ef8ce259328a1ad10fb177b10edc"
+    },
+    {
+      "path": "assets/drama-awards/award-17.jpg",
+      "sha256": "ca08eaa31a46e0d529077ef4591f250e96f50e527f9aa51b8c41da5a1e60045b"
+    },
+    {
+      "path": "assets/drama-awards/award-18.jpg",
+      "sha256": "31f6330c56427ad09de65753ba2dfaeb50f5e03ed50b6a7138ac2864c3e055d7"
+    },
+    {
+      "path": "assets/drama-awards/award-19.jpg",
+      "sha256": "9ca0168a161cb3283f16835ac1631b4807d359a8de62d52da963a99772bc1914"
+    },
+    {
+      "path": "assets/drama-awards/award-20.jpg",
+      "sha256": "e24e487a508b7fb966232c62e5ee9d858484e087e42acd70f29088deb35fb4bf"
+    },
+    {
+      "path": "assets/drama-awards/award-25.jpg",
+      "sha256": "e6a8ed5873ac9316203956812bba7f37576cd8ac66da635a0ed8da41e86005b6"
+    },
+    {
+      "path": "assets/drama-awards/award-26.jpg",
+      "sha256": "7a2f23934b8ba901272d7ce6f06848b08e1c69063ce70fd81873f8abeac9869c"
+    },
+    {
+      "path": "assets/drama-awards/award-27.jpg",
+      "sha256": "76b0bc36216daebf9ec7201a5221944b35537461f9e516ced4c2cdf2e2c38242"
+    },
+    {
+      "path": "assets/drama-awards/award-28.jpg",
+      "sha256": "f191111914b61d1a071192998b6f950d69e8f5ca106a3f2df4208421aa8869ac"
+    },
+    {
+      "path": "assets/drama-awards/award-29.jpg",
+      "sha256": "9563079ba37b859c343bb8e1c9d9c26cf17c0bdd4ccb9518152d5b4cf5614f79"
+    },
+    {
+      "path": "assets/evaluation-brands/qianwen-app.png",
+      "sha256": "cd9390bc4209c319121d111f3a1f535b3c7dd909b8f860d41acc9744138d58df"
+    },
+    {
+      "path": "assets/evaluation-brands/quark.png",
+      "sha256": "824e079d7d987305f2a0d15de5b1dfe0dc8cb7131afe1dbdaf1ea3ae3dd2d740"
+    },
+    {
+      "path": "assets/evaluation-brands/xiaoyunque.png",
+      "sha256": "7b6a23d234a704486afb896f1e64bb7856f95ab4ce8325a6de4e26b772ea22d1"
+    },
+    {
+      "path": "assets/expo/ccs-tokyo-reference.png",
+      "sha256": "b602908d44f3c58a45b6d55e75be98d6f79ec625a3e9ed17935b7db971fa4b36"
+    },
+    {
+      "path": "assets/expo/gdps.jpg",
+      "sha256": "fdc98c610161f61d8b3c589419d6b4786dfff2ca0b01f5c1a859bf7144d82c9b"
+    },
+    {
+      "path": "assets/expo/s-tron.jpg",
+      "sha256": "9b2c873e7ed83c459c55613a4b6983045d0ac288ba4d44cb3439cbbc33f600d7"
+    },
+    {
+      "path": "assets/expo/tokyo.jpg",
+      "sha256": "d66ea2ae80afb93dd628a1ba995b28079d75396f1209295ec3fd42550d5d420e"
+    },
+    {
+      "path": "assets/expo/waic-hk.jpg",
+      "sha256": "8275b758f646e89876c947c4f2d646651298eed87cf9a8de101263464ada2ecc"
+    },
+    {
+      "path": "assets/expo/waic.jpg",
+      "sha256": "acf2b342eeed7af8384266a3e2008e927cb5d858c02cbd093de14445d81005b7"
+    },
+    {
+      "path": "assets/expo/wenbo-c.jpg",
+      "sha256": "25aab78e8432edf8a5f0cca9e86b045f35495ccf5174a6e6a18d3a579d88f85c"
+    },
+    {
+      "path": "assets/expo/yunqi.jpg",
+      "sha256": "d18edad523a35f5d34cd3efc3788bda7354a7310221c2d129f10fb9897c35f76"
+    },
+    {
+      "path": "assets/fudan-camp.jpg",
+      "sha256": "dffe0b69d57486532830589adc059952d4a5111ab0952eecb8500dec0e7e42e2"
+    },
+    {
+      "path": "assets/gala-2025-live.png",
+      "sha256": "5f56c5b89be7f1fdbdcc9d3d851d8ae044dd2df00bd24971ead8e8c5d99b4379"
+    },
+    {
+      "path": "assets/gala-2025-poster.png",
+      "sha256": "fcddf4c77073724fd567f4df6df6f9a0ca3b31156d8665ce3a2db252996266c1"
+    },
+    {
+      "path": "assets/gala-2025-program.png",
+      "sha256": "d896e28d5087a35bfa7f6c03fec7ed9f70a5856644c8aee6985a759cb327c150"
+    },
+    {
+      "path": "assets/gala-2026-hero.png",
+      "sha256": "a2cb0c87f1a811330e2b7f844f8122d2ce4a7466293ca79a72fbd44bfd390bfe"
+    },
+    {
+      "path": "assets/jam-partners/OpenDev.png",
+      "sha256": "873450ad449bacb01e5a8c19c8bbdd2c640fc1301ebd9793d8cea81a823e43e3"
+    },
+    {
+      "path": "assets/jam-partners/Toklens.png",
+      "sha256": "400329e4e15626cf09931b77cd27f0870970bdd98b579edf92cf8838b2139632"
+    },
+    {
+      "path": "assets/jam-partners/Trae.png",
+      "sha256": "ae21a86a291f61328205e910006186fa87071c0d34cc8ab7a7c796a903e97ae0"
+    },
+    {
+      "path": "assets/jam-partners/WaveSpeedAI.png",
+      "sha256": "f545937011b0c54f57204986aefe77a503ac6e098d7760265751a878f8548af3"
+    },
+    {
+      "path": "assets/jam-partners/WorkBuddy.png",
+      "sha256": "1415ff8f1d6b43eab0c599c9371442af5e79e04b26c0499f5bbffd9bb78c7966"
+    },
+    {
+      "path": "assets/jam-partners/aiznt.png",
+      "sha256": "6bdb369337ac2496761c6f063bffea0aa6a91d4662279c399071a468251f51f0"
+    },
+    {
+      "path": "assets/jam-partners/apimart.png",
+      "sha256": "3c83abba3fc9376400975b7e75a09392fb98eeaf800c77bdf4f8a926b05188d4"
+    },
+    {
+      "path": "assets/jam-partners/evolink.png",
+      "sha256": "8d56fc9e796ebc104b952ca947b96d782dc19345013f15ebba3df604faf71cd2"
+    },
+    {
+      "path": "assets/jam-partners/gmi.png",
+      "sha256": "b4d91d47b5cb36f0e60a43a2a7a55d179ef725f00e13869cfc1ac9927a48a8bc"
+    },
+    {
+      "path": "assets/jam-partners/memos.svg",
+      "sha256": "a5cfee41512cf09378c9ff7bf02528562d441f42708b58ba45f6c48113581e83"
+    },
+    {
+      "path": "assets/jam-partners/minara.png",
+      "sha256": "ba380c8d2481cdb461766d882b66ad88b150b58ce517d89a4ec244c68febce49"
+    },
+    {
+      "path": "assets/jam-partners/ppai.png",
+      "sha256": "619f0ef8e3ced86a12fc1edceb1c21fcbda85d135c9f686ff0f2429406a0abd1"
+    },
+    {
+      "path": "assets/jam-partners/sophnet.png",
+      "sha256": "90388e4ab3d7154c3b4a3ed69b6e050e2ad9e7515d4569cff966e03a1020eeda"
+    },
+    {
+      "path": "assets/jam-partners/ucloud.png",
+      "sha256": "45a450680310db4a6ee758fb9c564b5deb52f1fcbbd2e5afc0ec9b95c001976f"
+    },
+    {
+      "path": "assets/jam-partners/京东.png",
+      "sha256": "1e385406a8878886994e5ff84f0bd2944587232743683197e35c0dccac86d3d3"
+    },
+    {
+      "path": "assets/jam-partners/元宝搜索.png",
+      "sha256": "04cd78aa8f2e0630e745b92aadfd7d7a2ac2ba3a21979766347311293f777313"
+    },
+    {
+      "path": "assets/jam-partners/北京博观芯智.png",
+      "sha256": "8aa708504232bc0ea8ddde5591aafa3993b3d975cbdd9a520bf56bed21e260ee"
+    },
+    {
+      "path": "assets/jam-partners/扣子.png",
+      "sha256": "7cba698837faac5053fd541e2086d81dcfda341bdd6211a0727baf83682d1fc1"
+    },
+    {
+      "path": "assets/jam-partners/百度.png",
+      "sha256": "1c86ffa29c53b50781d573b2d6e30fd56ef04f6a30efb8bcb5417e1c55952467"
+    },
+    {
+      "path": "assets/jam-partners/豆包工作.png",
+      "sha256": "198020bb1a542d9d6dfbc03560d046a2b7cf4ed3540809d1530ef5c2cdd4c1f0"
+    },
+    {
+      "path": "assets/jam-partners/麦当劳.png",
+      "sha256": "2fa02d2d54f7ca74788ac8335e9241fa5ab581cc3a0d97356b3a3ff703fe0a59"
+    },
+    {
+      "path": "assets/journey-2024-ticket.png",
+      "sha256": "66c3105a82ea041f0d95d332749713c14eb965c3331f195ce7ac75f28a5f473d"
+    },
+    {
+      "path": "assets/journey-early-community.png",
+      "sha256": "7900c672f4275781ee3ae4a918e71b1b8a6aa35cd9af287ffa4e44af7821035e"
+    },
+    {
+      "path": "assets/journey-tokyo-awards.png",
+      "sha256": "7c291e8c8850ac69eb44d4019f20ad4bccd21c8196fdd98b5f9aaa839676d293"
+    },
+    {
+      "path": "assets/knowledge-cover-completed.png",
+      "sha256": "d27dc0478c322d9a259520d966af5f17d127486fd4b75f7a9540ca6b69a3f412"
+    },
+    {
+      "path": "assets/knowledge.webp",
+      "sha256": "0c3af0407e2bf84b5c1f5a5bdf9e7bfc80c5082ec0f0df0c70aa9c2af8fc313b"
+    },
+    {
+      "path": "assets/learning-hardware-camp.jpg",
+      "sha256": "867acbd2906268aa914da6bff50436762fea927682ca716f9dff117c9fbe40fa"
+    },
+    {
+      "path": "assets/lipu-concert-live.png",
+      "sha256": "61a4873e3008dca1240a83b1c859df37b407501032823352a1bb88bf70d2cb90"
+    },
+    {
+      "path": "assets/maps/tinder-yunnan-route.svg",
+      "sha256": "e5bc34f55224c8fb28c82f71020077e9c43a750678eb4bc09892394d0b88d806"
+    },
+    {
+      "path": "assets/opc-chengdu-exterior.jpg",
+      "sha256": "403e9d9ee6450ec5aa6f3170214db229063b99e6e8e213bf480ee3991b4f0cba"
+    },
+    {
+      "path": "assets/partners/partner-000.png",
+      "sha256": "249796cf65f468238a62df202a39fabef6fa38ecff70ff3d967b4cf77d92a72a"
+    },
+    {
+      "path": "assets/partners/partner-001.png",
+      "sha256": "4df7ecd967c94c4ac111d95a5c169a228a813d07831a2a8264b86e7ff33d1670"
+    },
+    {
+      "path": "assets/partners/partner-002.png",
+      "sha256": "edcc78e3b31f33d42e7d4b2bbd29dd57a43308f7e6ec083e43222c9ced2bbc5a"
+    },
+    {
+      "path": "assets/partners/partner-005.png",
+      "sha256": "80008f8bb3a2b450bb14332f1e81f17c584bb49e8716391d84ce5a6f17f6984d"
+    },
+    {
+      "path": "assets/partners/partner-008.png",
+      "sha256": "14cac699574c559962504bdf1f6742c30853b670c5d34ad656eacef360ff912b"
+    },
+    {
+      "path": "assets/partners/partner-009.png",
+      "sha256": "19abe72fb79b94a2583531612b0961f0b48cbe1819e6e9d6fbda986d10effe9a"
+    },
+    {
+      "path": "assets/partners/partner-019.png",
+      "sha256": "6adf7ebfccb21b2808e6914eeaa8ac3d6d5d9991c52676c673378a8a3c5ae714"
+    },
+    {
+      "path": "assets/partners/partner-021.png",
+      "sha256": "a18434752c39fa32b5c629c362273417882af9582467b4f1561dc8a467078c57"
+    },
+    {
+      "path": "assets/partners/partner-022.png",
+      "sha256": "7c8748b6eae026d9154bf3cfdfee12b8fe5ee24f5577a1a05856a8db842b55bf"
+    },
+    {
+      "path": "assets/partners/partner-023.png",
+      "sha256": "71067f98f048f891e70a13b61db6ad7abfd6def1d16ee213eab44258c43d33c6"
+    },
+    {
+      "path": "assets/partners/partner-026.png",
+      "sha256": "698bb453d8f22c373de382110722f5b5faf76ac6b3e7eeca7469355003bf25fa"
+    },
+    {
+      "path": "assets/partners/partner-030.png",
+      "sha256": "0630a7e55bddaafbba4c9a27638e4a260a8d1e4425118665e5ddc56b4a1714a5"
+    },
+    {
+      "path": "assets/partners/partner-037.png",
+      "sha256": "e89cf0fdca4cc646a4400cc113438640289068676c49027aea2b618a01fcf96c"
+    },
+    {
+      "path": "assets/partners/partner-040.png",
+      "sha256": "ae21a86a291f61328205e910006186fa87071c0d34cc8ab7a7c796a903e97ae0"
+    },
+    {
+      "path": "assets/partners/partner-041.png",
+      "sha256": "7cba698837faac5053fd541e2086d81dcfda341bdd6211a0727baf83682d1fc1"
+    },
+    {
+      "path": "assets/partners/partner-047.png",
+      "sha256": "9940ef3e2b59394f192042951fd0850bcaca415d0a53b89c97c402a28292d97e"
+    },
+    {
+      "path": "assets/partners/partner-055.svg",
+      "sha256": "08c22d903bbdc0a3525762ea8d0f0f197269227f67cddf8912f796066ebbadc6"
+    },
+    {
+      "path": "assets/partners/partner-068.png",
+      "sha256": "1c86ffa29c53b50781d573b2d6e30fd56ef04f6a30efb8bcb5417e1c55952467"
+    },
+    {
+      "path": "assets/partners/partner-072.png",
+      "sha256": "e6850c1f28f3e278912b7d709845e76a7a28ca0e052c087fb42e8644d420f102"
+    },
+    {
+      "path": "assets/project-lipu-poster.png",
+      "sha256": "470e0220b655d255e6101b8451086ff21b275dedb1296ee7e4e0e1d2462afb41"
+    },
+    {
+      "path": "assets/report-xinhua-five-phoenix.jpg",
+      "sha256": "01870cc0475fde7d5b70be398552eca66cb01fa0ff849209a43db4dc69aee185"
+    },
+    {
+      "path": "assets/report-xinhua-opc.jpg",
+      "sha256": "fd7d0f1e2893072a09e610b1f10dd4ed69ffba403f15332787e3ac9ff5a2b16d"
+    },
+    {
+      "path": "assets/service-cases/coding1024.jpg",
+      "sha256": "9b805859653affd8439d771f51699381b247384de42365272e24f63cacace827"
+    },
+    {
+      "path": "assets/service-cases/libtv.jpg",
+      "sha256": "4969253da3298062a16ed42f5c8f5bbbd648db640fadf75b4552f08f3446c82b"
+    },
+    {
+      "path": "assets/talent/TT-Wang.jpg",
+      "sha256": "696a2e8099c70b1fbf0e86570f0b539cbbdb287043f3f06787aebcdc31149309"
+    },
+    {
+      "path": "assets/talent/foru17.jpg",
+      "sha256": "9ed54b1fe3d470e1d1c73c09dfe2d1b9fb1c8f6e36d06592de577ba1ca4b8e90"
+    },
+    {
+      "path": "assets/talent/friends/friend-00.jpg",
+      "sha256": "94626b56a2f796ce01f280f0d8caf3b7d2495392f5da64a58e8baf59bfe7f2c2"
+    },
+    {
+      "path": "assets/talent/friends/friend-01.jpg",
+      "sha256": "9e3cd67086bbb0b55ed220169fd89c7d9622bf6fdcad7d800e6b1d7dcb0df611"
+    },
+    {
+      "path": "assets/talent/friends/friend-02.jpg",
+      "sha256": "fca6ac4b819d60ef96175a7b1b5be03d7f50d5d0b1250c2be36d362024a7c380"
+    },
+    {
+      "path": "assets/talent/friends/friend-03.jpg",
+      "sha256": "a04e6cef8e76eb6e15d760233013e70088f92772da9ada80fef9d4f238e26895"
+    },
+    {
+      "path": "assets/talent/friends/friend-04.jpg",
+      "sha256": "c8d02bff1fb7c1d960dcbaf4eb36e9943f2dcaa273edc3c8d50eceff5db4488b"
+    },
+    {
+      "path": "assets/talent/friends/friend-05.jpg",
+      "sha256": "ab81451fd944a43e0122930d8cb5d086c21dd4eec46fc66dc4221306d9ce0862"
+    },
+    {
+      "path": "assets/talent/friends/friend-06.jpg",
+      "sha256": "3f4067047ebf5a15651e6c344f97a2d6fc2efd2c8bcfae9c866f2dee1026c1b1"
+    },
+    {
+      "path": "assets/talent/friends/friend-08.jpg",
+      "sha256": "9422d3b1af776c605130fb75671e1885a5021422480634bdfb4c4f52f6333f57"
+    },
+    {
+      "path": "assets/talent/friends/friend-09.jpg",
+      "sha256": "5fa76d980f875b0b347427f4bc47b9674d988de9d41932f6cb95c77ceb26291c"
+    },
+    {
+      "path": "assets/talent/friends/friend-10.jpg",
+      "sha256": "3406801b13b49b23329b8bdd3ee782e2ec6c0191734052274a72fd3ef7ced11d"
+    },
+    {
+      "path": "assets/talent/friends/friend-11.jpg",
+      "sha256": "bede9c6025044a4f79c9b89732d51b0eff3692d15f19037bc874cdfc1675e8b1"
+    },
+    {
+      "path": "assets/talent/friends/friend-12.jpg",
+      "sha256": "7dfc8c43cbbca90e971f402a6517f7d04e2bb9dde8b4c3925c8c55fe870abae7"
+    },
+    {
+      "path": "assets/talent/friends/friend-13.jpg",
+      "sha256": "62f0b6aeade4b0ee44ac622ac495173d9d51b781fe1cd50b84933a8208b107ed"
+    },
+    {
+      "path": "assets/talent/friends/friend-14.jpg",
+      "sha256": "5e572d4243bf9a457206725be00beb1f9f4738503da8f9b179f65c1ccb0baeb2"
+    },
+    {
+      "path": "assets/talent/friends/friend-15.jpg",
+      "sha256": "fd9fe2803f7e2c522aa7383a70b19533a7f7fdd24af80ce1940d85baa9bb79fd"
+    },
+    {
+      "path": "assets/talent/friends/friend-16.jpg",
+      "sha256": "cdfa62dc64b28165c2f1a8934846528a4d32b4c266fd602cca38ae96358d8eca"
+    },
+    {
+      "path": "assets/talent/friends/friend-17.jpg",
+      "sha256": "214870c11712a55ab9d70fcf486a0f9e02e97ed954a8508f51472ef198f1424f"
+    },
+    {
+      "path": "assets/talent/friends/friend-18.jpg",
+      "sha256": "4396397e15e61ea6db8578cb5835337fb72c6468fe2bcf6a8d18f3bd289d9d56"
+    },
+    {
+      "path": "assets/talent/friends/friend-19.jpg",
+      "sha256": "1d7ea19b53a283b816e7ad126279be026c35b03e7b9e3378f096c7f420e3b2e6"
+    },
+    {
+      "path": "assets/talent/friends/friend-20.jpg",
+      "sha256": "f880885d41dfae8bfa7123fc0c864d195313182c31bb08443fb530be8b7cc0f4"
+    },
+    {
+      "path": "assets/talent/friends/friend-22.jpg",
+      "sha256": "c36faeb615e06a2e3c5e559507ec1e9b3978cc51944364039e4b2b26dc708bab"
+    },
+    {
+      "path": "assets/talent/friends/friend-23.jpg",
+      "sha256": "ab219df45e5b7e339f9e6a8d0180e1b4d6c67a9184db876e38cb76da7191930f"
+    },
+    {
+      "path": "assets/talent/friends/friend-24.jpg",
+      "sha256": "f19953ff57a8250a26f97122da46dc2afb10d2b885d7f1209e7c0633386c16c3"
+    },
+    {
+      "path": "assets/talent/friends/friend-25.jpg",
+      "sha256": "306162a3636bad450fa91834197a7a8345a8a7c95044ccc1feddb31b8b35c741"
+    },
+    {
+      "path": "assets/talent/friends/friend-27.jpg",
+      "sha256": "9846e727a8c061d0afa62aad1778b129b7f828e8e5d6793544510ca79b835d01"
+    },
+    {
+      "path": "assets/talent/friends/friend-28.jpg",
+      "sha256": "1b22a0371443dc6db8c1e5ad8f85c768f7f798ec7f3941eba0e25b59d1ae9260"
+    },
+    {
+      "path": "assets/talent/friends/friend-29.jpg",
+      "sha256": "88df8d201251fe74e19ed0e2e430e6d218008bb40393dc4b83ef744f329fbdf0"
+    },
+    {
+      "path": "assets/talent/friends/friend-30.jpg",
+      "sha256": "bab02e875968c5997b300f26c14228063a83b88ab3873c4b1977049da859037e"
+    },
+    {
+      "path": "assets/talent/friends/friend-32.jpg",
+      "sha256": "b0f1fad762960b8e3eac32b0cc69dc5093b07963f7135f1e9322cd7807d8034c"
+    },
+    {
+      "path": "assets/talent/lxfater.jpg",
+      "sha256": "b918b65fe5dc0c5016050f5db9ebd3fd0494f4fd22eaac830eec7f8165001979"
+    },
+    {
+      "path": "assets/talent/mentor-ct.svg",
+      "sha256": "ac91b4a252da2c50828a876491a7168d7256c28706da1424e05ee03bb62c8715"
+    },
+    {
+      "path": "assets/talent/mentor-cy.png",
+      "sha256": "b28b068877594b932b9f9b17513099bf19267c5e697489f3f9dbaf28c3c6e4b4"
+    },
+    {
+      "path": "assets/talent/mentor-gaoyan.png",
+      "sha256": "09d7abcf2e936228495ae2fe2371b11b407c6683d5aeabcb274c68ef7081ca8e"
+    },
+    {
+      "path": "assets/talent/x-HiTw93.jpg",
+      "sha256": "d69408ea2e43143df340b0a40325a4b9befefd9bb5d7c2d3aca711602452e1e7"
+    },
+    {
+      "path": "assets/tinder-class.jpg",
+      "sha256": "c4e279986ca987c1992799d901da8001a27409f159fcf021960b4164d5213655"
+    },
+    {
+      "path": "assets/tsinghua-poster.jpg",
+      "sha256": "aadab436566e52588cd6dcd4d0097922a94d716be7d838360917df78cf210209"
+    },
+    {
+      "path": "assets/waytoagi.svg",
+      "sha256": "aeec5d2f19b9c763ad80a37335e9031fca5716d228ae13c4f5d2ed6235826ef8"
+    },
+    {
+      "path": "assets/website-home.jpg",
+      "sha256": "dc4cacea37781b2eb541ab74d15d635201c623cfda24f74bca8437b5ed00d6d5"
+    },
+    {
+      "path": "brand/HelveticaNowDisplay-Bold.woff2",
+      "sha256": "14c1ffb09a54ed27d9600490a8ba241b794b1851baf9fdf09538bb34cc8b099b"
+    },
+    {
+      "path": "brand/HelveticaNowDisplay-Medium.woff2",
+      "sha256": "69f3123f289823f8e9163c14ff8a7fd1ad2ab8a81ace12f9b049a78e9da22e90"
+    },
+    {
+      "path": "brand/HelveticaNowDisplay-Regular.woff2",
+      "sha256": "8eba18902139b49880aa4ded34fc0929aa837b55912a98fabde4ea7f6634b794"
+    },
+    {
+      "path": "brand/IBMPlexSansSC-Bold.woff2",
+      "sha256": "2df01c096d93a7205e85f9e813eddcdcb7785b66bf86083b7062a3af00907b72"
+    },
+    {
+      "path": "brand/IBMPlexSansSC-Medm.woff2",
+      "sha256": "704aabf3afccc42468e72390ea78ceb82bae89e73dc228edae838babf68f98c4"
+    },
+    {
+      "path": "brand/IBMPlexSansSC-SmBld.woff2",
+      "sha256": "2c9988de4de8007a56ee7d3e94d1c664700279008d951a19a0dd0123200e9705"
+    },
+    {
+      "path": "brand/IBMPlexSansSC.woff2",
+      "sha256": "e5d72dca8cd4f6c6f4d153cd82038117a00ad2a4c2a1989785704c5cfb12da68"
+    },
+    {
+      "path": "brand/cover-rainbow-blocks.svg",
+      "sha256": "8f7a3b84652da381deba9d3147fda9e147d21795615cff4d29da0fb0e05321b5"
+    },
+    {
+      "path": "brand/logo-horizontal.svg",
+      "sha256": "aeec5d2f19b9c763ad80a37335e9031fca5716d228ae13c4f5d2ed6235826ef8"
+    },
+    {
+      "path": "brand/partner-aholo.png",
+      "sha256": "db7143150d2f9e7ab1279f8a7d4390b6d4631429aadeab8054b7249e6a878e15"
+    },
+    {
+      "path": "brand/partner-douyin.svg",
+      "sha256": "c463b886cfe1999996a73420addc1fb3cb1026b0900dfbce4f469c6101397e10"
+    },
+    {
+      "path": "brand/partner-volcengine.svg",
+      "sha256": "30b84f5159c02bb4e6b4d0d5ef8a731e58e7cff8b3b3edff72d6a5f903a1724b"
+    },
+    {
+      "path": "brand/steps-cyan.svg",
+      "sha256": "d7b40dd90794e3a228352861ed09d2a9dbf7f48c8d27674ad65c1730cc64cd6c"
+    },
+    {
+      "path": "brand/steps-multicolor-standard.svg",
+      "sha256": "e6d8fa83e6b3bd5211aa6a1d80affbf663b47fd6cdcb34bd94e3f0a0c26d43df"
+    },
+    {
+      "path": "brand/wordmark.svg",
+      "sha256": "91c1bcc2340772727bbb3a0587ce941b95bd0166c68b19912b50fa4a3b318ddc"
+    },
+    {
+      "path": "index.html",
+      "sha256": "dfc5c1f4c376783be8efb038bf1cb72e5e3977c3109d221dbf7d4200efde16ff"
+    },
+    {
+      "path": "slides-v4.css",
+      "sha256": "0925af471a37e2efb8aa14da8f1f383f4b11ea7187b7abe06cfef5ed8d387355"
+    },
+    {
+      "path": "slides-v4.js",
+      "sha256": "1f1465f2b2dfd524454d3b08d4b22ceb50c1408678dfe93c6169f7926e598c40"
+    }
+  ]
+}
