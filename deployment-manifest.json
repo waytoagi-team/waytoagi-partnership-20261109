@@ -1,6 +1,6 @@
 {
   "created_at": "20261109-133418",
-  "slides": 50,
+  "slides": 49,
   "entry": "index.html",
   "files": [
     {
@@ -917,7 +917,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "b3a5ed5a38e2ae388689f5ff3c137711dfc8fb1bc2283634bc16ea450bc23b44"
+      "sha256": "63fc978882e2192147569cf90b7e7bdc041b916685793b972a96f74574837613"
     },
     {
       "path": "slides-v4.css",
