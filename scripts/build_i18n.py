@@ -13,7 +13,7 @@ from html.parser import HTMLParser
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 BASE_URL = "https://www.waytoagi.com/partnership/"
-LANGS = ("ko",)
+LANGS = ("en", "ja", "ko")
 
 VOID_TAGS = {
     "area", "base", "br", "col", "embed", "hr", "img", "input",
@@ -349,7 +349,7 @@ def build_yunnan_svg(lang: str, cfg: dict) -> str:
         ),
         (
             '<text x="35" y="307" font-size="14" fill="#626262">云南省 · 区域位置</text>',
-            f'<text x="35" y="307" font-size="13" fill="#626262">{esc_xml(cfg["minimap"])}</text>',
+            f'<text x="35" y="307" font-size="11.5" fill="#626262">{esc_xml(cfg["minimap"])}</text>',
         ),
         (
             '<text x="226" y="426" font-size="14" fill="#626262">点位按所在区县示意；连线表示到访顺序，不代表实际行车道路。</text>',
@@ -551,6 +551,8 @@ def build_locale(lang: str, css_hash: str, js_hash: str) -> None:
             n.set_attr("aria-label", esc_attr(chrome["lang_switch_aria"]))
             lang_hrefs = {
                 "zh": "../",
+                "en": "./" if lang == "en" else "../en/",
+                "ja": "./" if lang == "ja" else "../ja/",
                 "ko": "./" if lang == "ko" else "../ko/",
             }
             for child in n.children:
@@ -592,12 +594,22 @@ def build_locale(lang: str, css_hash: str, js_hash: str) -> None:
         attr_map: dict[str, str] = sdata.get("attrs", {})
 
         html_nodes, attr_targets = collect_slide_units(slide)
+        matched_nodes: set[int] = set()
         for node in html_nodes:
             key = node.inner_html()
             if key not in html_map:
                 missing.append(f"{lang}/{sid} missing html key: {key!r}")
             else:
                 node.set_inner_html(html_map[key])
+                matched_nodes.add(id(node))
+        # Also apply explicit non-Chinese formatting overrides (e.g. 3000 -> 3,000)
+        extra_keys = {k for k in html_map if not CN_RE.search(k)}
+        if extra_keys:
+            for node in walk(slide):
+                if node.tag and node.tag not in CONTAINER_TAGS and id(node) not in matched_nodes:
+                    key = node.inner_html()
+                    if key in extra_keys:
+                        node.set_inner_html(html_map[key])
         for node, attr in attr_targets:
             if node is slide and attr == "aria-label":
                 continue
@@ -667,9 +679,11 @@ def update_deployment_manifest() -> None:
         "created_at": old.get("created_at", "20261109-133418"),
         "slides": 49,
         "entry": "index.html",
-        "locales": ["zh-CN", "ko"],
+        "locales": ["zh-CN", "en", "ja", "ko"],
         "entries": {
             "zh-CN": "index.html",
+            "en": "en/index.html",
+            "ja": "ja/index.html",
             "ko": "ko/index.html",
         },
         "files": files,

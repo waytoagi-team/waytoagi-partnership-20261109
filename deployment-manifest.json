@@ -4,10 +4,14 @@
   "entry": "index.html",
   "locales": [
     "zh-CN",
+    "en",
+    "ja",
     "ko"
   ],
   "entries": {
     "zh-CN": "index.html",
+    "en": "en/index.html",
+    "ja": "ja/index.html",
     "ko": "ko/index.html"
   },
   "files": [
@@ -136,8 +140,16 @@
       "sha256": "1f4228df795afdde1f27b9329bf5fa941c83be98cb90f87fecca477fa4d7ef17"
     },
     {
+      "path": "assets/campus/ruc-course-map-en.svg",
+      "sha256": "f8ab5e38970514ae48fd0ed6afed4f37367eec6a9fe6803dbf161334da571cad"
+    },
+    {
+      "path": "assets/campus/ruc-course-map-ja.svg",
+      "sha256": "113a1660e5692a058ae14b865d82e7ac3e475951b5072760383a13d591d4c11b"
+    },
+    {
       "path": "assets/campus/ruc-course-map-ko.svg",
-      "sha256": "0d337862c4d400558a73bb549d96bfdf6a8b31318e464232de9c43466e5ed26b"
+      "sha256": "1612a71744df24232158ed487b79736616050875d1230f84922dab817d11e58a"
     },
     {
       "path": "assets/campus/ruc-course-map.svg",
@@ -296,8 +308,16 @@
       "sha256": "597eb7849a124514a388a91e28de528d3b16a2a2afde3ae6c10703a0bfc9d728"
     },
     {
+      "path": "assets/curated/qianwen-community-test-scores-en.svg",
+      "sha256": "88ca9a5cf95c55f1d3db5863fa00145fc6106f19918daa28dc58fb8dafd61099"
+    },
+    {
+      "path": "assets/curated/qianwen-community-test-scores-ja.svg",
+      "sha256": "55a81d7b9989a9465068889c63ae92784e72527e56eec5410182e21efffdc3a6"
+    },
+    {
       "path": "assets/curated/qianwen-community-test-scores-ko.svg",
-      "sha256": "11361ce2c5e1079881e7baf8be59579eac4685fd4140bd4f6db2d669329e026b"
+      "sha256": "64b4451a3109c969dee71baae1cd9480ea0957c2ef27cc2652d90077f92f70ba"
     },
     {
       "path": "assets/curated/qianwen-community-test-scores.png",
@@ -608,8 +628,16 @@
       "sha256": "61a4873e3008dca1240a83b1c859df37b407501032823352a1bb88bf70d2cb90"
     },
     {
+      "path": "assets/maps/tinder-yunnan-route-en.svg",
+      "sha256": "4aba2d67765e931dedf00f7b50a3b138c3b3e1ccba0c0489ef7ae34a89fc0e0f"
+    },
+    {
+      "path": "assets/maps/tinder-yunnan-route-ja.svg",
+      "sha256": "0deb739aeea6489d46752f6cc062307b67f753d0e17f0a0777a91e6eb299f12b"
+    },
+    {
       "path": "assets/maps/tinder-yunnan-route-ko.svg",
-      "sha256": "73929fa9a85666ceb3bdb73e3b8676affc9af6ba9604443d27f792faab984e83"
+      "sha256": "0b13570a720ea90b23167b958592b9077f16cd74da01f865e484f830816f5e26"
     },
     {
       "path": "assets/maps/tinder-yunnan-route.svg",
@@ -936,20 +964,28 @@
       "sha256": "91c1bcc2340772727bbb3a0587ce941b95bd0166c68b19912b50fa4a3b318ddc"
     },
     {
+      "path": "en/index.html",
+      "sha256": "a75aae3e4b9ed6a034443339630bf9573e07cb430144ffea4516c464528467df"
+    },
+    {
       "path": "index.html",
-      "sha256": "73975a6013f9f523b8c6d2dc60da1d7ccc1b324a9872e0e914a7855c44701e38"
+      "sha256": "2dfe6150cf77b3a3be7f9674866b0c8348ddd00ef87733d9774c9370f7daf210"
+    },
+    {
+      "path": "ja/index.html",
+      "sha256": "4b4dc6f574481906a17c4e20985d9734a8262a3c55716db5cab321c6d67d3280"
     },
     {
       "path": "ko/index.html",
-      "sha256": "4b71bc8038a2f28af85cf1021589dac8a9dab872240df92658ad0bafc2f6c5f9"
+      "sha256": "98df9d4fc29e3d6edfcc92c74120e72801fb2ab41324d9251c40f5c12ba273ae"
     },
     {
       "path": "slides-v4.css",
-      "sha256": "facc9d110b3af7bc35ca07e0516dd71a29c475e85a1e1bcc9aa9034d6267774c"
+      "sha256": "a4430c7bf607e205d8f8e0144df9ad4fa05ac504272ccc9238516e507cd3aba1"
     },
     {
       "path": "slides-v4.js",
-      "sha256": "beef45bb5b9738e19f8024a207a80a0bad80d105fb666795b7d50d09341ceebb"
+      "sha256": "867228fac067d871c04a15ef97e2490fc8447447eb9f294bd9638f5ed18e448b"
     }
   ]
 }

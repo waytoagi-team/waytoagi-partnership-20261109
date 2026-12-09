@@ -1,0 +1,1984 @@
+{
+  "lang": "en",
+  "html_lang": "en",
+  "og_locale": "en_US",
+  "meta": {
+    "title": "WaytoAGI | Partnership Deck",
+    "description": "WaytoAGI Partnership Overview: AI-native co-creation community, enterprise growth solutions, education programs, and collaboration models."
+  },
+  "chrome": {
+    "skip": "Skip to presentation controls",
+    "deck_aria": "WaytoAGI Partnership Presentation",
+    "controls_aria": "Presentation controls",
+    "prev_aria": "Previous slide",
+    "next_aria": "Next slide",
+    "overview": "All Slides",
+    "details": "Slide Notes",
+    "fullscreen": "Fullscreen",
+    "print": "Print",
+    "lang_switch_aria": "Switch language",
+    "key_hint": "← → Navigate · Swipe · F Fullscreen",
+    "toc_title": "All Slides",
+    "toc_close_aria": "Close contents",
+    "detail_close_aria": "Close slide notes",
+    "viewer_close_aria": "Close image",
+    "close_btn": "Close ×"
+  },
+  "assets": {
+    "assets/campus/ruc-course-map.svg": "assets/campus/ruc-course-map-en.svg",
+    "assets/maps/tinder-yunnan-route.svg": "assets/maps/tinder-yunnan-route-en.svg",
+    "assets/curated/qianwen-community-test-scores.png": "assets/curated/qianwen-community-test-scores-en.svg"
+  },
+  "links": {
+    "https://www.waytoagi.com/zh": "https://www.waytoagi.com/en",
+    "https://moshuopc.com/?lang=zh": "https://moshuopc.com/?lang=en"
+  },
+  "svgs": {
+    "ruc_course_map": {
+      "font": "Helvetica Neue, Helvetica, Arial, sans-serif",
+      "kicker": "Renmin University of China × WaytoAGI · Curriculum Design",
+      "title": "Build Your AI Startup Digital Twin",
+      "title_size": 39,
+      "subtitle": "From Opportunity Discovery to Business Plan & Working Demo",
+      "subtitle_size": 22,
+      "footer": "Structured from the 5-session project syllabus · Program in progress",
+      "cards": [
+        {
+          "lines": [
+            "Vision &",
+            "Delegation"
+          ],
+          "font_size": 21
+        },
+        {
+          "lines": [
+            "Equip AI",
+            "Skills"
+          ],
+          "font_size": 21
+        },
+        {
+          "lines": [
+            "Spot Real",
+            "Opportunities"
+          ],
+          "font_size": 21
+        },
+        {
+          "lines": [
+            "Complete",
+            "Research"
+          ],
+          "font_size": 21
+        },
+        {
+          "lines": [
+            "Business Plan",
+            "& Live Demo"
+          ],
+          "font_size": 20
+        }
+      ]
+    },
+    "tinder_yunnan_route": {
+      "title": "AI Education Spark Van Inaugural Yunnan Outreach Route",
+      "desc": "November 2025: Changjiazhuang Primary School (Yiliang), Taiping School (Anning), Taiping Town Central Primary School (Yao'an), Guantun Central Primary School (Yao'an), Nujiang Experimental Primary School, and Yinjie Junior High School (Midu). County-level schematic showing visit order.",
+      "header": "Central & Western Yunnan · Outreach Route",
+      "label_size": 17,
+      "stops": [
+        "Kunming · Yiliang",
+        "Kunming · Anning",
+        "Chuxiong · Yao'an",
+        "Nujiang · Lushui",
+        "Dali · Midu"
+      ],
+      "minimap": "Yunnan Province · Location",
+      "footnote": "County-level markers; connecting lines indicate visit order, not actual driving roads.",
+      "footnote_size": 12.5
+    },
+    "qianwen_scores": {
+      "font": "Helvetica Neue, Helvetica, Arial, sans-serif",
+      "aria": "Qwen App Community Evaluation Four-Dimension Score Table",
+      "header_size": 22,
+      "name_size": 24,
+      "headers": [
+        "Product",
+        "Accuracy",
+        "Logical Flow",
+        "Step Clarity",
+        "Constraint Fit",
+        "Overall"
+      ],
+      "rows": [
+        "Qwen",
+        "DeepSeek",
+        "Yuanbao",
+        "Doubao"
+      ]
+    }
+  },
+  "common_attrs": {
+    "WaytoAGI 官方 Logo": "WaytoAGI Official Logo"
+  },
+  "slides": {
+    "cover": {
+      "aria": "1 · WaytoAGI Partnership Overview",
+      "html": {
+        "<span>让更多人因AI而强大。</span>": "<span>Empower More People Through AI.</span>"
+      },
+      "attrs": {
+        "WaytoAGI 彩色山景，完整山顶与相连的探索道路": "WaytoAGI vibrant mountain landscape with connected exploration paths"
+      }
+    },
+    "scale": {
+      "aria": "2 · Global AI-Native Co-Creation Community",
+      "html": {
+        "全球AI原生共创社区": "Global AI-Native Co-Creation Community",
+        "<mark>连接人、产品与机会，让更多人因AI而强大</mark>": "<mark>Connecting people, products, and opportunities to empower more through AI</mark>",
+        "开源知识库": "Open Knowledge Base",
+        "社区共创": "Community Co-Creation",
+        "生态连接": "Ecosystem Network",
+        "创业孵化": "Venture Incubation",
+        "<span>1000</span><small>万+</small>": "<span>10</span><small>M+</small>",
+        "人工智能学习者": "AI Learners",
+        "<span>1</span><small>亿次+</small>": "<span>100</span><small>M+</small>",
+        "知识库访问": "Knowledge Base Visits",
+        "600<small>场+</small>": "600<small>+</small>",
+        "主题活动": "Themed Events",
+        "120<small>个+</small>": "120<small>+</small>",
+        "合作品牌": "Brand Partners",
+        "180<small>所</small>": "180",
+        "合作高校": "Partner Universities",
+        "52<small>座</small>": "52",
+        "覆盖城市": "Cities Reached",
+        "8<small>个</small>": "8",
+        "覆盖国家": "Countries Reached"
+      },
+      "attrs": {
+        "品牌标志": "WaytoAGI Brand Logo",
+        "四个共创方向": "Four core co-creation pillars"
+      }
+    },
+    "journey": {
+      "aria": "3 · From One Document to an Ecosystem",
+      "html": {
+        "开放知识": "Open Knowledge",
+        "知识库 · 日更共建<br>线下交流": "Daily-updated knowledge base<br>Offline meetups",
+        "建立学习者连接与知识信任": "Building learner trust &amp; shared knowledge",
+        "共创成形": "Co-Creation Takes Shape",
+        "AI 春晚 · 离谱村<br>AI 切磋大会": "AI Spring Gala · LiPu Village<br>AI Jam Series",
+        "组织创作者，共同完成作品": "Mobilizing creators to ship real works together",
+        "网络拓展": "Network Expansion",
+        "DeepSeek 23城共学<br>AIPO 72所校园路演<br>东京 AI 大会 · 全球黑客松": "DeepSeek 23-City Co-Study<br>AIPO 72-Campus Roadshow<br>Tokyo AI Summit · Global Hackathon",
+        "跨校园、跨城、跨国组织实践": "Operating across campuses, cities, and countries",
+        "产业共建": "Industry Co-Building",
+        "52城分站<br>北京/成都 OPC空间<br>AI生态服务完整": "52 City Chapters<br>Beijing &amp; Chengdu OPC Spaces<br>Full-Stack AI Ecosystem Services",
+        "连接项目、企业与产业需求": "Connecting projects, enterprises, and industry",
+        "红杉 · AGI Builder": "HongShan · AGI Builder",
+        "成都 · 科梦 OPC": "Chengdu · Kemeng OPC",
+        "从一份文档，到一个生态": "From One Document to an Ecosystem"
+      },
+      "attrs": {
+        "知识库截图": "WaytoAGI Knowledge Base screenshot",
+        "早期社区线下合影": "Early WaytoAGI community offline meetup photo",
+        "2024首届AI春晚倒计时龙年主视觉": "2024 1st AI Spring Festival Gala Year of the Dragon countdown visual",
+        "2024首届AI春晚正式倒计时海报": "2024 1st AI Spring Festival Gala official countdown poster",
+        "2025年东京大会颁奖合影": "2025 Tokyo AI Conference awards group photo",
+        "2025 AIPO校园共学课程主视觉": "2025 AIPO campus co-study program key visual",
+        "WaytoAGI与红杉中国联合打造的2026 AGI Builder活动": "2026 AGI Builder camp co-hosted by WaytoAGI and HongShan",
+        "成都科梦OPC内部共创空间与开园交流": "Chengdu Kemeng OPC interior co-creation space and opening exchange"
+      }
+    },
+    "ecosystem-map": {
+      "aria": "4 · WaytoAGI Community Ecosystem",
+      "html": {
+        "WaytoAGI <strong>社区生态</strong>": "WaytoAGI <strong>Ecosystem</strong>",
+        "人与组织网络": "People &amp; Org Network",
+        "<i aria-hidden=\"true\"></i>开发者": "<i aria-hidden=\"true\"></i>Developers",
+        "<i aria-hidden=\"true\"></i>创作者": "<i aria-hidden=\"true\"></i>Creators",
+        "<i aria-hidden=\"true\"></i>资深导师": "<i aria-hidden=\"true\"></i>Senior Mentors",
+        "<i aria-hidden=\"true\"></i>校园大师": "<i aria-hidden=\"true\"></i>Campus Leads",
+        "<i aria-hidden=\"true\"></i>城市主理人": "<i aria-hidden=\"true\"></i>City Organizers",
+        "<i aria-hidden=\"true\"></i>1000个百人社群": "<i aria-hidden=\"true\"></i>1,000+ Active Groups",
+        "开放知识": "Open Knowledge",
+        "共学实践": "Co-Learning &amp; Practice",
+        "创作者生态": "Creator Ecosystem",
+        "品牌与产品增长": "Brand &amp; Product Growth",
+        "让更多人<br>因 AI 而强大": "Empower More People<br>Through AI",
+        "创业与产业连接": "Ventures &amp; Industry",
+        "教育与公益": "Education &amp; Impact",
+        "媒体与内容传播": "Media &amp; Content Reach",
+        "OPC 空间共创": "OPC Co-Creation Spaces",
+        "城市与全球网络": "City &amp; Global Network",
+        "<i aria-hidden=\"true\"></i>城市分站": "<i aria-hidden=\"true\"></i>City Chapters",
+        "<i aria-hidden=\"true\"></i>跨城活动": "<i aria-hidden=\"true\"></i>Multi-City Events",
+        "<i aria-hidden=\"true\"></i>校园节点": "<i aria-hidden=\"true\"></i>Campus Nodes",
+        "<i aria-hidden=\"true\"></i>海外社区": "<i aria-hidden=\"true\"></i>Global Hubs",
+        "<i aria-hidden=\"true\"></i>全球大会": "<i aria-hidden=\"true\"></i>Global Summits",
+        "<i aria-hidden=\"true\"></i>全球媒体": "<i aria-hidden=\"true\"></i>Global Media"
+      },
+      "attrs": {
+        "人与组织网络、城市与全球网络共同连接和支撑八大生态板块": "People & Organization Network and City & Global Network jointly connect and power all eight ecosystem pillars"
+      }
+    },
+    "community-business": {
+      "aria": "5 · B2B Commercial Value",
+      "html": {
+        "社区B端<br>商业价值": "B2B Commercial<br>Value",
+        "与真正的AI用户<br>共创下一代产品": "Co-create next-generation products<br>with real AI power users",
+        "AI模型": "AI Models",
+        "AI应用": "AI Apps",
+        "AI硬件": "AI Hardware",
+        "消费品牌": "Consumer Brands",
+        "产品发布<br>与用户测评": "Product Launch &amp;<br>User Evaluation",
+        "黑客松及赛事": "Hackathons &amp;<br>Competitions",
+        "整合营销<br>与用户增长": "Integrated Marketing<br>&amp; User Growth",
+        "创作者<br>与生态合作": "Creator &amp; Ecosystem<br>Partnerships",
+        "AI人才<br>与项目匹配": "AI Talent &amp;<br>Project Matching"
+      },
+      "attrs": {
+        "五类合作方向": "Five enterprise partnership tracks"
+      }
+    },
+    "services": {
+      "aria": "6 · Full-Lifecycle AI Product Growth Solutions",
+      "html": {
+        "AI产品全周期<mark>增长解决方案</mark>": "Full-Lifecycle AI Product <mark>Growth Solutions</mark>",
+        "内测期": "Closed Beta",
+        "核心目标": "Core Objective",
+        "定邀与测试，产出Demo，<br>向产研提供有效反馈": "Targeted testing &amp; demos delivering<br>actionable feedback to R&amp;D teams",
+        "推荐合作": "Recommended Programs",
+        "产品测试包": "Product Testing Pack",
+        "体验官共创": "Pioneer Tester Co-Creation",
+        "Demo共创": "Demo Co-Creation",
+        "闭门黑客松": "Closed-Door Hackathon",
+        "公测期": "Public Beta",
+        "扩大真实体验规模，<br>获得用户、作品和使用案例": "Scale real-world usage to generate<br>users, showcases, and case studies",
+        "公测体验增长": "Public Beta Adoption Sprint",
+        "创作者作品增长": "Creator Showcase Growth",
+        "行业AI应用工坊": "Industry AI Workshops",
+        "推广期": "Market Launch",
+        "形成市场声量，完成产品教育、<br>首发传播和品牌影响": "Build market momentum through user<br>education, launch reach, and brand impact",
+        "产品内容教育": "Product Education Content",
+        "首发直播": "Launch Livestreams",
+        "媒介增量包": "Media Amplification Pack",
+        "切磋大会植入": "AI Jam Brand Integration"
+      },
+      "attrs": {
+        "内测期、公测期、推广期的三阶段流程": "Three-stage lifecycle: Closed Beta, Public Beta, and Market Launch"
+      }
+    },
+    "evaluation-service": {
+      "aria": "7 · Product Evaluation | Service Scope",
+      "html": {
+        "产品测评 <mark>从模型能力，到真实场景。</mark>": "Product Evaluation <mark>From benchmarks to real use.</mark>",
+        "定向招募": "Targeted Recruiting",
+        "任务设计": "Task Design",
+        "实测共创": "Hands-On Co-Testing",
+        "反馈交付": "Feedback Delivery",
+        "内容传播": "Content Reach",
+        "基础大模型": "Foundation LLMs",
+        "复杂指令与推理表现<br>多轮对话、长文档与多模态理解": "Complex instructions &amp; reasoning<br>Multi-turn chat, long-context &amp; multimodal",
+        "视频生成模型": "Video Generation",
+        "动作、运镜与主体一致性<br>短剧、电商与品牌内容实测": "Motion, camera control &amp; subject consistency<br>Short drama, e-commerce &amp; brand testing",
+        "图像生成模型": "Image Generation",
+        "提示词理解与生成质量<br>风格一致性、编辑与设计场景": "Prompt adherence &amp; visual quality<br>Style consistency, editing &amp; design workflows",
+        "3D / 空间模型": "3D &amp; Spatial Models",
+        "资产生成与可交互场景<br>游戏、教育与空间 Demo 共创": "Asset generation &amp; interactive scenes<br>Gaming, education &amp; spatial demos",
+        "语音 / 音乐模型": "Voice &amp; Music Models",
+        "音色表现与生成自然度<br>配音、音乐与内容制作流程": "Timbre fidelity &amp; natural delivery<br>Voiceover, music &amp; production pipelines",
+        "Agent / AI 应用": "Agents &amp; AI Apps",
+        "任务完成与工具调用<br>真实工作流、稳定性与易用性": "Task completion &amp; tool calling<br>Real workflows, stability &amp; usability",
+        "测评与共创品牌": "Evaluation Partners",
+        "千问APP": "Qwen App",
+        "夸克": "Quark",
+        "小云雀": "Xiaoyunque"
+      },
+      "attrs": {
+        "六类模型与产品测评": "Six categories of AI model and product evaluation",
+        "通义千问": "Qwen",
+        "千问APP": "Qwen App",
+        "豆包": "Doubao",
+        "夸克": "Quark",
+        "小云雀": "Xiaoyunque",
+        "腾讯混元": "Tencent Hunyuan",
+        "可灵AI": "Kling AI",
+        "即梦AI": "Jimeng AI"
+      }
+    },
+    "product-evaluation": {
+      "aria": "8 · Product Evaluation | Brand Cases",
+      "html": {
+        "产品测评 <span>品牌合作案例</span>": "Product Evaluation <span>Brand Case Studies</span>",
+        "测评合作品牌": "Evaluation Partner",
+        "阿里 · 千问APP": "Alibaba · Qwen App",
+        "合作模型": "Model Tested",
+        "千问APP / 通义千问 Qwen": "Qwen App / Qwen",
+        "测评目标": "Objective",
+        "通过真实任务与专业考试，评估准确性、逻辑连贯性、步骤清晰度和约束遵循度。": "Evaluate accuracy, logical flow, step clarity, and constraint adherence via real tasks &amp; exams.",
+        "21<small>位</small>": "21",
+        "测评参与人数": "Active Evaluators",
+        "1<small>份</small>": "1",
+        "深度众测报告": "In-Depth Report",
+        "72<small>小时</small>": "72<small>h</small>",
+        "集中测试周期": "Focused Sprint",
+        "其他测评价值": "Additional Value",
+        "沉淀四维评估方法与专业考试案例，为产品使用场景、能力表现和改进方向提供真实用户反馈。": "Built a 4-dimension rubric &amp; exam benchmarks delivering real user insights for product iteration.",
+        "字节跳动": "ByteDance",
+        "豆包 Seed 2.0": "Doubao Seed 2.0",
+        "围绕视觉理解、代码生成与 Agent 工作流实测，验证模型在真实业务中的能力与使用边界。": "Test vision understanding, code generation, and Agent workflows to validate real-world boundaries.",
+        "18<small>位</small>": "18",
+        "已记录反馈者": "Logged Reviewers",
+        "汇总反馈报告": "Consolidated Report",
+        "17<small>条</small>": "17",
+        "公开测评内容": "Published Reviews",
+        "产出视频分析、故障检修与交互游戏案例，反馈响应延迟、代码能力及工程可用性问题。": "Delivered video analysis, diagnostics, and game demos highlighting latency, coding &amp; engineering gaps."
+      },
+      "attrs": {
+        "放大：千问APP社区众测四维独立评分记录": "Zoom: Qwen App community 4-dimension evaluation scores",
+        "千问APP社区众测四维独立评分记录": "Qwen App community 4-dimension evaluation score table",
+        "放大：豆包Seed2.0社区众测交互游戏实测记录": "Zoom: Doubao Seed 2.0 community interactive game test demo",
+        "豆包Seed2.0社区众测交互游戏实测记录": "Doubao Seed 2.0 community interactive game test screenshot"
+      }
+    },
+    "hackathon-events": {
+      "aria": "9 · Hackathons & Competitions",
+      "html": {
+        "黑客松<span>/</span>赛事": "Hackathons <span>&amp;</span> Competitions",
+        "应用与 Agent 开发": "Apps &amp; AI Agents",
+        "通义灵码应用开发挑战赛": "Tongyi Lingma App Dev Challenge",
+        "AI 影像与视频创作": "AI Film &amp; Video",
+        "LibTV AI影像狂飙季": "LibTV AI Visual Sprint",
+        "AI 硬件与场景创新": "AI Hardware &amp; Devices",
+        "Anker 首届黑客松": "Anker 1st AI Hackathon",
+        "多城联动黑客松": "Multi-City Hackathons",
+        "WaytoAGI 全球黑客松": "WaytoAGI Global Hackathon",
+        "品牌文创与公益赛事": "Brand Culture &amp; Impact",
+        "时光印记 AI公益挑战赛": "Timeless Imprint AI Charity Challenge",
+        "赛事全案设计与落地": "End-to-End Event Design &amp; Execution",
+        "赛题与赛制策划": "Track &amp; Format Design",
+        "选手招募与组队": "Recruiting &amp; Teaming",
+        "工具共学与带练": "Tool Workshops",
+        "线上线下执行": "Hybrid Operations",
+        "评审与成果沉淀": "Judging &amp; Showcase",
+        "品牌整合传播": "Integrated PR &amp; Reach"
+      },
+      "attrs": {
+        "放大：通义灵码应用开发挑战赛官方赛事主KV": "Zoom: Tongyi Lingma App Dev Challenge official key visual",
+        "通义灵码应用开发挑战赛官方赛事主KV": "Tongyi Lingma App Dev Challenge official key visual",
+        "放大：LibTV AI影像狂飙季官方赛事主KV": "Zoom: LibTV AI Visual Sprint official key visual",
+        "LibTV AI影像狂飙季官方赛事主KV": "LibTV AI Visual Sprint official key visual",
+        "放大：Anker 首届黑客松官方赛事主KV": "Zoom: Anker 1st AI Hackathon official key visual",
+        "Anker 首届黑客松官方赛事主KV": "Anker 1st AI Hackathon official key visual",
+        "放大：WaytoAGI 全球黑客松官方赛事主KV": "Zoom: WaytoAGI Global Hackathon official key visual",
+        "WaytoAGI 全球黑客松官方赛事主KV": "WaytoAGI Global Hackathon official key visual",
+        "放大：时光印记 AI公益挑战赛官方赛事主KV": "Zoom: Timeless Imprint AI Charity Challenge official key visual",
+        "时光印记 AI公益挑战赛官方赛事主KV": "Timeless Imprint AI Charity Challenge official key visual"
+      }
+    },
+    "hackathon-cases": {
+      "aria": "10 · Viral Short Drama Competition",
+      "html": {
+        "爆款短剧大赛": "Viral AI Short Drama Competition",
+        "WaytoAGI「爆款开场计划」<br>AI短片大赛": "WaytoAGI \"Viral Opening Project\"<br>AI Short Film Competition",
+        "联合 AniShort，以 AI 短片与系列剧创作为核心，串联赛事官网、工具积分、导师直播、线上组队与北京、成都线下交流。": "Co-hosted with AniShort, centered on AI short films &amp; episodic series—integrating event portal, tool credits, mentor streams, online teaming, and Beijing &amp; Chengdu meetups.",
+        "报名团队及个人": "Registered Teams &amp; Creators",
+        "3000<small>+件</small>": "3,000<small>+</small>",
+        "收录参赛作品": "Submissions Collected",
+        "20<small>万元</small>": "¥200K",
+        "赛事奖金池": "RMB Prize Pool",
+        "5<small>大</small>": "5",
+        "创作赛道": "Creative Tracks",
+        "6<small>轮</small>": "6",
+        "每周作品评选": "Weekly Jury Rounds",
+        "3000<small>+</small>": "3,000<small>+</small>"
+      },
+      "attrs": {
+        "放大：爆款开场计划官方活动Logo": "Zoom: Viral Opening Project official event logo",
+        "爆款开场计划官方活动Logo": "Viral Opening Project official event logo",
+        "30张获奖及优秀作品封面": "30 award-winning and featured entry covers",
+        "放大：获奖作品《大明司南局》封面": "Zoom: Winning entry cover — Ming Compass Bureau",
+        "官方获奖公告中的《大明司南局》封面": "Official award list cover — Ming Compass Bureau",
+        "放大：获奖作品《钱梦》封面": "Zoom: Winning entry cover — Money Dream",
+        "官方获奖公告中的《钱梦》封面": "Official award list cover — Money Dream",
+        "放大：获奖作品《后室物业》封面": "Zoom: Winning entry cover — Backrooms Property Management",
+        "获奖作品《后室物业》封面": "Winning entry cover — Backrooms Property Management",
+        "放大：获奖作品《磐石领的黎明》封面": "Zoom: Winning entry cover — Dawn of Rockhold",
+        "官方获奖公告中的《磐石领的黎明》封面": "Official award list cover — Dawn of Rockhold",
+        "放大：获奖作品《蝶女-Face to fate》封面": "Zoom: Winning entry cover — Butterfly Girl: Face to Fate",
+        "官方获奖公告中的《蝶女-Face to fate》封面": "Official award list cover — Butterfly Girl: Face to Fate",
+        "放大：获奖作品《成人礼》封面": "Zoom: Winning entry cover — Coming of Age",
+        "官方获奖公告中的《成人礼》封面": "Official award list cover — Coming of Age",
+        "放大：获奖作品《铃兰开在葬礼后》封面": "Zoom: Winning entry cover — Lilies After the Funeral",
+        "获奖作品《铃兰开在葬礼后》封面": "Winning entry cover — Lilies After the Funeral",
+        "放大：大赛优秀作品《陪伴》封面": "Zoom: Featured entry cover — Companionship",
+        "官方名单中的优秀作品《陪伴》封面": "Official featured entry cover — Companionship",
+        "放大：获奖作品《余烬之上》封面": "Zoom: Winning entry cover — Above the Embers",
+        "获奖作品《余烬之上》封面": "Winning entry cover — Above the Embers",
+        "放大：获奖作品《替嫁王妃是战神》封面": "Zoom: Winning entry cover — The Substitute Princess Is a War God",
+        "获奖作品《替嫁王妃是战神》封面": "Winning entry cover — The Substitute Princess Is a War God",
+        "放大：获奖作品《警号重启》封面": "Zoom: Winning entry cover — Badge Reboot",
+        "官方获奖公告中的《警号重启》封面": "Official award list cover — Badge Reboot",
+        "放大：获奖作品《聊斋新语：小倩》封面": "Zoom: Winning entry cover — Strange Tales Reimagined: Xiaoqian",
+        "获奖作品《聊斋新语：小倩》封面": "Winning entry cover — Strange Tales Reimagined: Xiaoqian",
+        "放大：获奖作品《摆渡人7号》封面": "Zoom: Winning entry cover — Ferryman No. 7",
+        "官方获奖公告中的《摆渡人7号》封面": "Official award list cover — Ferryman No. 7",
+        "放大：获奖作品《低头》封面": "Zoom: Winning entry cover — Looking Down",
+        "获奖作品《低头》封面": "Winning entry cover — Looking Down",
+        "放大：获奖作品《禁止飞行》封面": "Zoom: Winning entry cover — No Flying Allowed",
+        "官方获奖公告中的《禁止飞行》封面": "Official award list cover — No Flying Allowed",
+        "放大：获奖作品《The Last Lap》封面": "Zoom: Winning entry cover — The Last Lap",
+        "获奖作品《The Last Lap》封面": "Winning entry cover — The Last Lap",
+        "放大：获奖作品《哦豁》封面": "Zoom: Winning entry cover — Uh-Oh",
+        "获奖作品《哦豁》封面": "Winning entry cover — Uh-Oh",
+        "放大：获奖作品《地球重启日The Reset》封面": "Zoom: Winning entry cover — The Reset",
+        "获奖作品《地球重启日The Reset》封面": "Winning entry cover — The Reset",
+        "放大：获奖作品《昨天》封面": "Zoom: Winning entry cover — Yesterday",
+        "获奖作品《昨天》封面": "Winning entry cover — Yesterday",
+        "放大：获奖作品《仙界最后一条真龙》封面": "Zoom: Winning entry cover — The Last True Dragon",
+        "获奖作品《仙界最后一条真龙》封面": "Winning entry cover — The Last True Dragon",
+        "放大：大赛优秀作品《龙行千年》封面": "Zoom: Featured entry cover — Dragon Across a Millennium",
+        "官方名单中的优秀作品《龙行千年》封面": "Official featured entry cover — Dragon Across a Millennium",
+        "放大：获奖作品《耿夫人》封面": "Zoom: Winning entry cover — Lady Geng",
+        "官方获奖公告中的《耿夫人》封面": "Official award list cover — Lady Geng",
+        "放大：大赛优秀作品《鱼与雨》封面": "Zoom: Featured entry cover — Fish and Rain",
+        "官方名单中的优秀作品《鱼与雨》封面": "Official featured entry cover — Fish and Rain",
+        "放大：大赛优秀作品《照见人间》封面": "Zoom: Featured entry cover — Illuminating the Mortal World",
+        "官方名单中的优秀作品《照见人间》封面": "Official featured entry cover — Illuminating the Mortal World",
+        "放大：获奖作品《钢铁绅士》封面": "Zoom: Winning entry cover — Iron Gentleman",
+        "获奖作品《钢铁绅士》封面": "Winning entry cover — Iron Gentleman",
+        "放大：获奖作品《雨停了》封面": "Zoom: Winning entry cover — When the Rain Stops",
+        "获奖作品《雨停了》封面": "Winning entry cover — When the Rain Stops",
+        "放大：获奖作品《原来有门》封面": "Zoom: Winning entry cover — There Was a Door",
+        "获奖作品《原来有门》封面": "Winning entry cover — There Was a Door",
+        "放大：获奖作品《我是你奶奶》封面": "Zoom: Winning entry cover — I Am Your Grandma",
+        "获奖作品《我是你奶奶》封面": "Winning entry cover — I Am Your Grandma",
+        "放大：获奖作品《人类保护区 THE HUMAN PROTECTION ACT》封面": "Zoom: Winning entry cover — The Human Protection Act",
+        "获奖作品《人类保护区 THE HUMAN PROTECTION ACT》封面": "Winning entry cover — The Human Protection Act",
+        "放大：大赛优秀作品《冰封归途》封面": "Zoom: Featured entry cover — Frozen Road Home",
+        "官方名单中的优秀作品《冰封归途》封面": "Official featured entry cover — Frozen Road Home"
+      }
+    },
+    "hackathon-anker-case": {
+      "aria": "11 · Anker Hackathon Challenge",
+      "html": {
+        "安克挑战赛": "Anker Hackathon Challenge",
+        "Anker 首届黑客松挑战赛": "Anker Inaugural AI Hackathon Challenge",
+        "围绕智能录音、智能安防、充电储能、智能服务四类真实业务命题，支持社区选手招募、赛事解读、直播共学与优秀项目分享。": "Centered on 4 real business briefs—smart audio, smart security, charging &amp; storage, and smart services—spanning community recruiting, briefings, live co-study, and winning showcases.",
+        "精准招募": "Targeted Recruiting",
+        "产品共学": "Product Co-Study",
+        "业务命题": "Real Business Briefs",
+        "项目沉淀": "Project Archive",
+        "235<small>人</small>": "235",
+        "社区渠道赛事报名": "Community Registrations",
+        "10<small>位</small>": "10",
+        "社区参赛者进入决赛": "Community Finalists",
+        "4<small>大</small>": "4",
+        "真实业务赛道": "Real Business Tracks"
+      },
+      "attrs": {
+        "放大：Anker首届黑客松挑战赛官方主KV": "Zoom: Anker 1st AI Hackathon official key visual",
+        "Anker首届黑客松挑战赛官方主KV": "Anker 1st AI Hackathon official key visual",
+        "放大：Anker首届黑客松挑战赛活动现场": "Zoom: Anker 1st AI Hackathon live venue",
+        "Anker首届黑客松挑战赛活动现场": "Anker 1st AI Hackathon live event scene"
+      }
+    },
+    "hackathon-stepx-case": {
+      "aria": "12 · StepFun STEPX Neo Maker Program",
+      "html": {
+        "阶跃 STEPX Neo创客计划": "StepFun STEPX Neo Maker Program",
+        "智能体手机闭门共创": "Agentic Phone Closed-Door Sprint",
+        "成都科梦OPC社区 · 2026.08.15—16": "Chengdu Kemeng OPC · Aug 15–16, 2026",
+        "WaytoAGI与阶跃联合举办，围绕智能终端真实场景，组织开发者现场组队、开发Agent、展示成果。阶跃技术团队全程支持，帮助创意推进到可演示原型。": "Co-hosted by WaytoAGI &amp; StepFun around real smart-device scenarios. Developers teamed up on-site to build and demo AI Agents with hands-on StepFun engineering support.",
+        "开发者招募": "Developer Recruiting",
+        "现场组队共创": "On-Site Teaming",
+        "技术支持": "Tech Mentorship",
+        "路演与评选": "Demo &amp; Awards",
+        "50+<small>位</small>": "50<small>+</small>",
+        "现场参与者": "On-Site Builders",
+        "19<small>支</small>": "19",
+        "共创队伍": "Co-Creation Teams",
+        "1.5<small>天</small>": "1.5<small>d</small>",
+        "集中开发": "Focused Sprint",
+        "10<small>个</small>": "10",
+        "现场奖项": "On-Site Awards"
+      },
+      "attrs": {
+        "放大：阶跃STEPX Neo创客计划成都站官方KV": "Zoom: StepFun STEPX Neo Maker Program Chengdu official visual",
+        "阶跃STEPX Neo创客计划成都站官方KV": "StepFun STEPX Neo Maker Program Chengdu official visual",
+        "放大：科梦OPC现场组队与Agent开发": "Zoom: On-site teaming and Agent development at Kemeng OPC",
+        "科梦OPC社区开发者现场共创": "Developers co-creating on-site at Kemeng OPC",
+        "放大：阶跃创客计划获奖团队": "Zoom: StepFun Maker Program winning teams",
+        "阶跃创客计划成都站获奖团队合影": "StepFun Maker Program Chengdu winning teams group photo"
+      }
+    },
+    "jam-model": {
+      "aria": "13 · AI Jam | Multi-City Co-Creation Model",
+      "html": {
+        "AI切磋大会 <mark>多城齐开，线上线下整合营销</mark>": "AI Jam <mark>Multi-city simultaneous co-creation &amp; OMO marketing</mark>",
+        "统一主题": "Unified Theme",
+        "发布共创任务，连接产品与真实场景": "Launch co-creation briefs tying products to real scenarios",
+        "城市组队": "City Teaming",
+        "城市组织者招募，线上线下找到伙伴": "City organizers recruit builders and match teams online &amp; locally",
+        "现场共创": "Live Building",
+        "工具实操、限时制作，把想法做成作品": "Hands-on timed sprints turning ideas into working builds",
+        "路演传播": "Demo &amp; Reach",
+        "展示、评选与复盘，持续分享优秀作品": "Showcase, judging, and recaps amplifying standout entries",
+        "主题 KV · 将品牌与共创任务带到城市": "Theme KV · Bringing brand briefs to local cities",
+        "活动现场 · 全国连线，城市在地共创": "Live Venues · Nationwide link-up &amp; local co-creation",
+        "品牌如何参与": "How Brands Join",
+        "赛道命题": "Track Challenges",
+        "工具 / 算力支持": "Tool &amp; Compute Credits",
+        "导师与共学": "Mentors &amp; Workshops",
+        "联合传播": "Co-Marketing"
+      },
+      "attrs": {
+        "放大：1024超能Coding周末官方KV": "Zoom: 1024 Super Coding Weekend official visual",
+        "1024超能Coding周末官方KV": "1024 Super Coding Weekend official key visual",
+        "放大：1024超能Coding周末多城市连线与现场共创": "Zoom: 1024 Super Coding Weekend multi-city link-up and live sprint",
+        "1024超能Coding周末多城市连线与现场共创": "1024 Super Coding Weekend multi-city live co-creation"
+      }
+    },
+    "jam-cases": {
+      "aria": "14 · Global 36-City Hackathon",
+      "html": {
+        "全球36城黑客松": "Global 36-City Hackathon",
+        "36<small>城</small>": "36",
+        "全球同步举办": "Cities Worldwide",
+        "1000<small>+人</small>": "1,000<small>+</small>",
+        "参与共创": "Participants",
+        "197<small>件</small>": "197",
+        "已收录作品": "Archived Projects",
+        "14<small>家</small>": "14",
+        "赞助品牌": "Sponsor Brands",
+        "赞助与合作品牌": "Sponsors &amp; Partners",
+        "扣子": "Coze",
+        "百度秒哒": "Baidu Miaoda",
+        "爱智特": "AIZNT",
+        "演道": "Yandao",
+        "演道（矩量无限）": "Yandao"
+      },
+      "attrs": {
+        "放大：全球36城黑客松官方主KV": "Zoom: Global 36-City Hackathon official key visual",
+        "全球36城黑客松官方主KV": "Global 36-City Hackathon official key visual",
+        "放大：全球36城黑客松活动现场": "Zoom: Global 36-City Hackathon live event",
+        "全球36城黑客松活动现场": "Global 36-City Hackathon live event photo",
+        "扣子品牌标识": "Coze logo",
+        "百度秒哒品牌标识": "Baidu Miaoda logo",
+        "SophNet品牌标识": "SophNet logo",
+        "爱智特品牌标识": "AIZNT logo",
+        "APIMart品牌标识": "APIMart logo",
+        "MemOS品牌标识": "MemOS logo",
+        "UCloud品牌标识": "UCloud logo",
+        "GMI Cloud品牌标识": "GMI Cloud logo",
+        "PPAI品牌标识": "PPAI logo",
+        "EvoLink.AI品牌标识": "EvoLink.AI logo",
+        "Minara品牌标识": "Minara logo",
+        "WaveSpeedAI品牌标识": "WaveSpeedAI logo",
+        "TRAE品牌标识": "TRAE logo"
+      }
+    },
+    "jam-cases-1024": {
+      "aria": "15 · 1024 Super Coding Weekend",
+      "html": {
+        "1024 · 超能 Coding 周末": "1024 · Super Coding Weekend",
+        "400<small>万元+</small>": "¥4M<small>+</small>",
+        "综合奖池": "RMB Total Prize Pool",
+        "42<small>城</small>": "42",
+        "全国落地城市": "Host Cities Nationwide",
+        "1625<small>人</small>": "1,625",
+        "核验参赛人数": "Verified Participants",
+        "910<small>件</small>": "910",
+        "有效提交作品": "Valid Submissions",
+        "8<small>家</small>": "8",
+        "全国合作伙伴": "National Partners",
+        "赞助与合作品牌": "Sponsors &amp; Partners",
+        "麦当劳": "McDonald's",
+        "元宝搜索": "Yuanbao Search",
+        "豆包工作": "Doubao Work",
+        "京东": "JD.com",
+        "北京博观芯智": "Boguan Xinzhi"
+      },
+      "attrs": {
+        "放大：1024 · 超能 Coding 周末官方主KV": "Zoom: 1024 Super Coding Weekend official visual",
+        "1024 · 超能 Coding 周末官方主KV": "1024 Super Coding Weekend official key visual",
+        "放大：1024 · 超能 Coding 周末活动现场": "Zoom: 1024 Super Coding Weekend live event",
+        "1024 · 超能 Coding 周末活动现场": "1024 Super Coding Weekend live event scene",
+        "WorkBuddy品牌标识": "WorkBuddy logo",
+        "麦当劳品牌标识": "McDonald's logo",
+        "元宝搜索品牌标识": "Yuanbao Search logo",
+        "豆包工作品牌标识": "Doubao Work logo",
+        "OpenDev品牌标识": "OpenDev logo",
+        "toklens品牌标识": "toklens logo",
+        "京东品牌标识": "JD.com logo",
+        "北京博观芯智品牌标识": "Beijing Boguan Xinzhi logo"
+      }
+    },
+    "jam-brand-cases": {
+      "aria": "16 · AI Jam Brand Editions",
+      "html": {
+        "切磋大会 <span>品牌专场合作</span>": "AI Jam <span>Brand Special Editions</span>",
+        "第24期": "Edition #24",
+        "Codex 轻造物局": "Codex Rapid Maker Jam",
+        "扣子账号抽奖与品牌露出融入签到和现场互动，参与者用 Codex 完成90分钟作品共创与展示。": "Integrated Coze giveaways and branding into check-in and engagement as builders shipped and demoed Codex projects in 90 minutes.",
+        "扣子": "Coze",
+        "第22期": "Edition #22",
+        "OpenClaw 龙虾街区": "OpenClaw Lobster District",
+        "国内40余城与海外5城联动，以装机、Skill挑战和路演组织OpenClaw主题共创。": "Linked 40+ cities in China and 5 overseas hubs around OpenClaw setup sessions, Skill challenges, and live demos.",
+        "通义万相": "Tongyi Wanxiang",
+        "第19期": "Edition #19",
+        "秒哒 AI脑洞开发赛": "Miaoda Creative AI Build Jam",
+        "秒哒赞助秒点，30余城用秒哒制作个人主页和脑洞应用，并完成路演、投稿与现场抽奖。": "Powered by Miaoda credits across 30+ cities, where participants built personal pages and creative apps with demos and prizes.",
+        "百度秒哒": "Baidu Miaoda"
+      },
+      "attrs": {
+        "放大：Codex轻造物局官方活动海报": "Zoom: Codex Rapid Maker Jam official poster",
+        "Codex轻造物局官方活动海报": "Codex Rapid Maker Jam official event poster",
+        "放大：龙虾街区布置完成的活动场地空境": "Zoom: OpenClaw Lobster District venue setup",
+        "龙虾街区布置完成的活动场地空境": "OpenClaw Lobster District event venue",
+        "放大：秒哒联名Nano Banana创作营官方活动海报": "Zoom: Miaoda × Nano Banana Creative Camp official poster",
+        "秒哒联名Nano Banana创作营官方活动海报": "Miaoda × Nano Banana Creative Camp official poster"
+      }
+    },
+    "study-model": {
+      "aria": "17 · 8 PM Live Study | Format & Curriculum Matrix",
+      "html": {
+        "晚<strong>8</strong>点共学 <mark>深度解析品牌产品，链接目标用户</mark>": "<strong>8</strong> PM Live Study <mark>Deep product walkthroughs reaching target users</mark>",
+        "在窗口内上下滚动，浏览课程与回放": "Scroll inside the window to browse sessions &amp; replays",
+        "打开完整网页 ↗": "Open Full Archive ↗",
+        "457<small>条</small>": "457",
+        "飞书资料库收录 · 截至 11 月 15 日": "Lark Archive Records · As of Nov 15",
+        "主题与嘉宾": "Topic &amp; Speakers",
+        "共创选题 · 组织讲师": "Co-curate topics &amp; speakers",
+        "实操与互动": "Live Demos &amp; Q&amp;A",
+        "直播演示 · 在线答疑": "Hands-on walkthroughs &amp; Q&amp;A",
+        "回放与资料": "Replays &amp; Docs",
+        "文档沉淀 · 持续共学": "Archived notes for ongoing reuse",
+        "栏目 / 系列课程": "Flagship Columns &amp; Series",
+        "未来硅世界": "Future Silicon World",
+        "鹿演": "LuYan Roadshow",
+        "AI产品先锋说": "AI Product Pioneers",
+        "GEO公开课": "GEO Open Class",
+        "秒哒时间": "Miaoda Time",
+        "安克创新AI全景课": "Anker AI Panorama",
+        "AIPO校园共学": "AIPO Campus Study",
+        "AI训练营": "AI Bootcamp",
+        "ComfyUI共学": "ComfyUI Study",
+        "Prompt共学快闪": "Prompt Flash Study",
+        "AI音乐共学": "AI Music Study",
+        "品牌产品专场": "Brand Product Specials",
+        "课程分类标签 <small>公开网页分类示例</small>": "Topic Tags <small>Sample public archive categories</small>",
+        "AI视频": "AI Video",
+        "AI编程": "AI Coding",
+        "未分类": "General",
+        "AI绘画": "AI Image",
+        "多维表格": "Base / Tables",
+        "安克创新企业AI全景课": "Anker Enterprise AI",
+        "AI基础": "AI Basics",
+        "AI模型": "AI Models",
+        "飞书CLI": "Lark CLI",
+        "AI音乐": "AI Music",
+        "AI学习": "AI Learning",
+        "AI游戏": "AI Gaming",
+        "AI创作": "AI Creation",
+        "AI播客": "AI Podcast",
+        "AI教育": "AI Education",
+        "AI资讯": "AI News",
+        "AI数字人": "AI Avatars",
+        "AI短剧": "AI Short Drama",
+        "少儿AI春晚": "Youth AI Gala",
+        "飞书多维表格": "Lark Base",
+        "AI比赛": "AI Contests",
+        "Ai自媒体": "AI Creator Media",
+        "纳米AI": "Nami AI"
+      },
+      "attrs": {
+        "晚8点共学课程资料库，可上下滚动浏览": "8 PM Live Study course archive — scrollable preview",
+        "晚8点共学课程瀑布流打印截图": "8 PM Live Study course archive print fallback screenshot"
+      }
+    },
+    "study-cases": {
+      "aria": "18 · 8 PM Live Study | Brand Special Livestreams",
+      "html": {
+        "晚8点共学 品牌专场直播": "8 PM Live Study · Brand Special Livestreams",
+        "抖音 AI 夜校": "Douyin AI Night School",
+        "平台连续课程": "Platform Series",
+        "AI 开窍计划": "AI Breakthrough Series",
+        "7 节实战课": "7 Hands-On Sessions",
+        "组织讲师、直播与资料，持续带学 AI 协作与创作。": "Curated instructors, livestreams, and guides for AI creation.",
+        "商汤 SenseTime": "SenseTime",
+        "产品能力实操": "Product Walkthrough",
+        "四大办公技能": "4 Core Office Skills",
+        "算法研究员演示作图、PPT、数据分析与行业报告。": "Researchers demoed visuals, slides, analytics, and reports.",
+        "产品系列共学": "Product Series",
+        "产品思考与创作实战": "Product Craft &amp; Creation",
+        "创始人与产品团队分享": "Founder &amp; Product Team",
+        "覆盖 1.0、Skills、移动端与桌面端的功能和真实场景。": "Covered v1.0, Skills, mobile &amp; desktop workflows.",
+        "亚马逊云科技": "AWS",
+        "AI编程实操": "AI Coding Lab",
+        "用 AI 打造创意项目": "Build Creative Projects",
+        "从工具入门到现场开发，带学完成可提交的项目创意。": "From onboarding to live coding submittable project builds.",
+        "阿里云 · 百炼": "Alibaba Cloud Bailian",
+        "场景化教学": "Scenario Workshop",
+        "新春营销内容实战": "CNY Marketing Lab",
+        "视频 / 语音 / 文案": "Video / Voice / Copy",
+        "手把手演示模板与工作流，让用户完成内容制作。": "Step-by-step templates guiding users to ship campaign assets.",
+        "腾讯 · 混元 3D": "Tencent Hunyuan 3D",
+        "赛事教学答疑": "Contest Q&amp;A",
+        "生肖鹅 × 混元3D": "Zodiac Penguin × 3D",
+        "产品与技术联合答疑": "Product &amp; Eng Q&amp;A",
+        "讲解赛事与创作案例，帮助用户完成参赛作品。": "Walked through contest rules and showcases to help creators submit.",
+        "安克创新": "Anker Innovations",
+        "企业系列课程": "Enterprise Series",
+        "AI 正在重构你": "AI Is Reshaping You",
+        "6 期 AI 全景共学": "6-Part AI Panorama",
+        "企业实践者拆解产研、组织、数据与 AI 硬件。": "Practitioners unpacked R&amp;D, orgs, data, and AI hardware.",
+        "智谱 AI": "Zhipu AI",
+        "大模型应用共学": "LLM App Study",
+        "BigModel 共学营": "BigModel Study Camp",
+        "微信 AI 助手实战": "WeChat AI Assistant Lab",
+        "搭建微信知识助手，实操多Agent工作流与音视频交互。": "Built WeChat knowledge bots with multi-Agent &amp; AV workflows.",
+        "直播合作与共学品牌": "Livestream &amp; Co-Study Partners",
+        "平台课程 · 产品首发 · 团队分享 · 场景实操": "Platform Courses · Product Launches · Team Talks · Live Labs",
+        "抖音": "Douyin",
+        "商汤": "SenseTime",
+        "扣子": "Coze",
+        "阿里云": "Alibaba Cloud",
+        "通义千问": "Qwen",
+        "腾讯混元": "Hunyuan",
+        "百度": "Baidu",
+        "飞书": "Lark",
+        "火山引擎": "Volcano Engine"
+      },
+      "attrs": {
+        "放大：抖音 AI 夜校合作课程海报": "Zoom: Douyin AI Night School course poster",
+        "抖音 AI 夜校合作课程官方海报": "Douyin AI Night School official course poster",
+        "放大：商汤 SenseTime合作课程海报": "Zoom: SenseTime course poster",
+        "商汤 SenseTime合作课程官方海报": "SenseTime official course poster",
+        "放大：YouMind合作课程海报": "Zoom: YouMind course poster",
+        "YouMind合作课程官方海报": "YouMind official course poster",
+        "放大：亚马逊云科技共学课程海报": "Zoom: AWS co-study course poster",
+        "亚马逊云科技共学课程官方海报": "AWS co-study official course poster",
+        "放大：阿里云 · 百炼合作课程海报": "Zoom: Alibaba Cloud Bailian course poster",
+        "阿里云 · 百炼合作课程官方海报": "Alibaba Cloud Bailian official course poster",
+        "放大：腾讯 · 混元 3D合作课程海报": "Zoom: Tencent Hunyuan 3D course poster",
+        "腾讯 · 混元 3D合作课程官方海报": "Tencent Hunyuan 3D official course poster",
+        "放大：安克创新合作课程海报": "Zoom: Anker Innovations course poster",
+        "安克创新合作课程官方海报": "Anker Innovations official course poster",
+        "放大：智谱 AI共学课程海报": "Zoom: Zhipu AI course poster",
+        "智谱 AI共学课程官方海报": "Zhipu AI official course poster",
+        "抖音官方Logo": "Douyin Official Logo",
+        "商汤官方Logo": "SenseTime Official Logo",
+        "YouMind官方Logo": "YouMind Official Logo",
+        "扣子官方Logo": "Coze Official Logo",
+        "阿里云官方Logo": "Alibaba Cloud Official Logo",
+        "通义千问官方Logo": "Qwen Official Logo",
+        "腾讯混元官方Logo": "Tencent Hunyuan Official Logo",
+        "百度官方Logo": "Baidu Official Logo",
+        "安克创新官方Logo": "Anker Innovations Official Logo",
+        "TRAE官方Logo": "TRAE Official Logo",
+        "飞书官方Logo": "Lark Official Logo",
+        "火山引擎官方Logo": "Volcano Engine Official Logo",
+        "亚马逊云科技官方Logo": "AWS Official Logo",
+        "智谱 AI官方Logo": "Zhipu AI Official Logo",
+        "ListenHub官方Logo": "ListenHub Official Logo",
+        "MiniMax官方Logo": "MiniMax Official Logo",
+        "Liblib / LibTV官方Logo": "Liblib / LibTV Official Logo",
+        "MyShell官方Logo": "MyShell Official Logo"
+      }
+    },
+    "learning-practice": {
+      "aria": "19 · AI Bootcamp",
+      "html": {
+        "AI训练营 <mark>从入门，到作品交付</mark>": "AI Bootcamp <mark>From onboarding to shipped work</mark>",
+        "免费、开放的社区实战训练营。以系统课程、导师陪伴和作业评审，带学员独立完成AI项目。": "Free, open community bootcamps guiding learners to ship complete AI projects through structured lessons, mentorship, and peer reviews.",
+        "7<small>期</small>": "7",
+        "系列训练营": "Bootcamp Cohorts",
+        "2,304<small>份</small>": "2,304",
+        "第七期作业记录": "Cohort 7 Submissions",
+        "系统课程<br>实战项目 · 导师陪伴": "Structured Curriculum<br>Real Projects · Mentors",
+        "n8n 自动化工作流": "n8n Automation",
+        "Agent 智能体": "AI Agents",
+        "AI短剧": "AI Short Drama",
+        "IP影视创作": "AI Film &amp; IP",
+        "AI硬件": "AI Hardware",
+        "系统课程": "Structured Lessons",
+        "班级与导师陪伴": "Cohort Mentorship",
+        "任务实战与作业": "Hands-On Assignments",
+        "评审与成果展示": "Reviews &amp; Demo Day",
+        "<span>第七期实战案例</span>AI硬件基础训练营": "<span>Cohort 7 Case</span>AI Hardware Fundamentals Bootcamp",
+        "围绕 EasyInput V2.0 AI键盘开发板，用AI开发智能体完成需求拆解、固件修改与真机验证。": "Built around the EasyInput V2.0 AI keyboard dev board—using AI coding agents for spec breakdown, firmware edits, and on-device testing.",
+        "8<small>节</small>": "8",
+        "实践课程": "Lab Sessions",
+        "4<small>节</small>": "4",
+        "自习室": "Study Rooms",
+        "从自然语言开发<br>走向真实硬件作品": "From natural language<br>to working hardware",
+        "需求拆解": "Spec Breakdown",
+        "AI修改固件": "AI Firmware Edits",
+        "烧录与调试": "Flash &amp; Debug",
+        "真机验证": "Hardware Test"
+      },
+      "attrs": {
+        "放大：AI硬件基础训练营官方海报": "Zoom: AI Hardware Fundamentals Bootcamp official poster",
+        "第七期AI硬件基础训练营官方海报": "Cohort 7 AI Hardware Fundamentals Bootcamp official poster"
+      }
+    },
+    "opc-camp-case": {
+      "aria": "20 · OPC Creator Camp",
+      "html": {
+        "创投指导": "Venture Incubation",
+        "OPC创造营 <mark>WaytoAGI × Enter.pro</mark>": "OPC Creator Camp <mark>WaytoAGI × Enter.pro</mark>",
+        "把产品想法，做成可上线的AI应用": "Turn product ideas into live, launch-ready AI apps",
+        "围绕 Enter.pro 全栈开发平台，结合直播带学、线上实操挑战与作品评选，让学员交付真实可访问的商业产品。": "Built around the Enter.pro full-stack platform, combining live instruction, online build sprints, and judging to help learners ship real commercial products.",
+        "从0到1完成第一款产品": "Ship your first 0-to-1 product",
+        "探索网页与浏览器插件": "Build web apps &amp; browser extensions",
+        "Money Day 展示与商业验证": "Money Day pitch &amp; commercial validation",
+        "作品评选、证书与项目展示": "Judging, certificates &amp; showcase",
+        "3<small>次</small>": "3",
+        "直播教学": "Live Workshops",
+        "6<small>个</small>": "6",
+        "获奖项目": "Winning Projects",
+        "获奖作品": "Winning Builds",
+        "逐梦AI · 中国胃地图 · AI漫剧素材库<br>苏超网页版 · OPC搭子 · 字里行间": "DreamAI · Rice Radar · AI Comic-Drama Asset Hub<br>SuChao Web · OPC Buddy · Between the Lines"
+      },
+      "attrs": {
+        "放大：OPC创造营官方活动海报": "Zoom: OPC Creator Camp official poster",
+        "WaytoAGI与Enter.pro联合主办的OPC创造营官方海报": "OPC Creator Camp official poster co-hosted by WaytoAGI and Enter.pro"
+      }
+    },
+    "agi-builder": {
+      "aria": "21 · AGI Builder · VC Ecosystem Co-Building",
+      "html": {
+        "创投指导": "Venture Incubation",
+        "AGI Builder 联合孵化营 <mark>WaytoAGI × 红杉中国</mark>": "AGI Builder Joint Incubator <mark>WaytoAGI × HongShan</mark>",
+        "2026.06.15—06.28 · 上海＋线上": "Jun 15–28, 2026 · Shanghai + Online",
+        "让创业想法，<br>找到一起做的人。": "Match bold ideas<br>with co-builders.",
+        "人才与项目匹配": "Talent &amp; Project Matching",
+        "连接代码、设计、产品与增长能力": "Bridging engineering, design, product &amp; growth",
+        "14天共创加速": "14-Day Co-Build Sprint",
+        "导师分享、中期评审与持续迭代": "Mentor sessions, mid-point reviews &amp; iteration",
+        "路演与商业验证": "Demo Day &amp; Validation",
+        "线上线下同步，接受真实反馈": "Hybrid showcase with real market feedback",
+        "联合孵化营 · 项目共创现场": "Joint Incubator · Live Co-Creation",
+        "社区专场 · 创业者与开发者相遇": "Community Mixer · Founders Meet Builders",
+        "14<span>天</span>": "14<span>d</span>",
+        "集中孵化周期": "Intensive Sprint",
+        "806<span>位</span>": "806",
+        "平台注册用户": "Registered Builders",
+        "324<span>个</span>": "324",
+        "平台汇聚项目": "Submitted Projects",
+        "350<span>个</span>": "350",
+        "项目需求获承接": "Matched Requests"
+      },
+      "attrs": {
+        "放大：2026 AGI Builder第一期孵化营现场主视觉": "Zoom: 2026 AGI Builder Cohort 1 on-site key visual",
+        "2026 AGI Builder第一期孵化营现场主视觉，WaytoAGI与红杉中国联合打造": "2026 AGI Builder Cohort 1 co-hosted by WaytoAGI and HongShan",
+        "放大：AGI Builder上海AGI Bar社区专场交流现场": "Zoom: AGI Builder Shanghai AGI Bar community mixer",
+        "AGI Builder上海AGI Bar社区专场，创业者与开发者面对面交流": "AGI Builder Shanghai AGI Bar mixer connecting founders and developers"
+      }
+    },
+    "expo-presence": {
+      "aria": "22 · Global AI Expos & Flagship Events",
+      "html": {
+        "全球AI行业展会/盛事 <mark>深度合作</mark>": "Global AI Expos &amp; Summits <mark>Deep Partnerships</mark>",
+        "内容共建 · 黑客松 · 嘉宾邀约 · 联合宣发": "Co-Curated Content · Hackathons · Speaker Lineups · Joint PR",
+        "WAIC世界人工智能大会": "WAIC World AI Conference",
+        "上海 · 2024": "Shanghai · 2024",
+        "主舞台鸣谢 · AI春晚联合发起单位": "Main-Stage Credit · AI Gala Co-Initiator",
+        "云栖大会": "Apsara Conference",
+        "杭州 · 2026": "Hangzhou · 2026",
+        "3号馆 · 职业Skill答案墙": "Hall 3 · Career Skill Answer Wall",
+        "S创 S-Tron": "S-Tron Shanghai",
+        "上海 · 2026": "Shanghai · 2026",
+        "组委会邀展 · 社区展位与现场交流": "Invited Exhibitor · Community Booth",
+        "WAIC UP!全球年终盛会": "WAIC UP! Global Gala",
+        "中国香港 · 2026": "Hong Kong · 2026",
+        "Free Talk分享 · 现场品牌露出": "Free Talk Session · Brand Showcase",
+        "深圳文博会": "ICIF Shenzhen",
+        "深圳 · 2026": "Shenzhen · 2026",
+        "11号馆核心区 · 全球AI切磋盛典": "Hall 11 Core · Global AI Jam Showcase",
+        "全球开发者先锋大会": "GDC Global Developers Conf",
+        "上海 · 2025": "Shanghai · 2025",
+        "青年AI创新版块 · 论坛与市集": "Youth AI Track · Forum &amp; Market",
+        "全球AI大会 · 东京": "Global AI Summit · Tokyo",
+        "日本东京 · 2026": "Tokyo · 2026",
+        "联合主办 · 会场品牌展示": "Co-Host · On-Site Brand Showcase",
+        "ComfyUI全球社区峰会": "ComfyUI Global Summit",
+        "日本东京 · 2024": "Tokyo · 2024",
+        "联合主办 · 开源技术与艺术共创": "Co-Host · Open-Source Tech &amp; Art"
+      },
+      "attrs": {
+        "WAIC世界人工智能大会：WaytoAGI真实现场": "WAIC World AI Conference: WaytoAGI on-site",
+        "云栖大会：WaytoAGI真实现场": "Apsara Conference: WaytoAGI on-site",
+        "S创S-Tron展会WaytoAGI展位空境": "S-Tron Shanghai: WaytoAGI exhibition booth",
+        "WAIC UP!全球年终盛会：WaytoAGI真实现场": "WAIC UP! Global Gala: WaytoAGI on-site",
+        "深圳文博会：WaytoAGI真实现场": "ICIF Shenzhen: WaytoAGI on-site",
+        "全球开发者先锋大会：WaytoAGI真实现场": "Global Developers Conference: WaytoAGI on-site",
+        "全球AI大会 · 东京：WaytoAGI真实现场": "Global AI Summit Tokyo: WaytoAGI on-site",
+        "2024 ComfyUI全球社区峰会东京站现场合影": "2024 ComfyUI Global Community Summit Tokyo group photo"
+      }
+    },
+    "media-xuexi-case": {
+      "aria": "23 · Media Ecosystem Partnership · Xuexi Qiangguo",
+      "html": {
+        "媒体生态合作": "Media Ecosystem Partnership",
+        "学习强国": "Xuexi Qiangguo",
+        "学习强国AI频道<br>生态合作伙伴": "Xuexi Qiangguo AI Channel<br>Ecosystem Partner",
+        "2025年12月23日 · 北京<br>“智汇中国”AI频道上线发布会": "Dec 23, 2025 · Beijing<br>AI Channel Official Launch Event",
+        "WaytoAGI正式成为学习强国AI频道生态合作伙伴。社区发起人AJ（孙歌）受邀分享《用开源精神推动AI知识普惠》，将社区共建实践带到国家级平台。": "WaytoAGI became an official ecosystem partner of the Xuexi Qiangguo AI Channel. Founder AJ (Sun Ge) delivered a keynote on advancing open-source AI literacy, bringing community co-creation to a national platform."
+      },
+      "attrs": {
+        "放大：学习强国AI频道上线发布会": "Zoom: Xuexi Qiangguo AI Channel launch ceremony",
+        "学习强国AI频道上线发布会": "Xuexi Qiangguo AI Channel launch ceremony",
+        "放大：AJ分享用开源精神推动AI知识普惠": "Zoom: AJ keynote on advancing AI literacy through open source",
+        "AJ分享用开源精神推动AI知识普惠": "AJ keynote on advancing AI literacy through open source"
+      }
+    },
+    "media-phoenix-case": {
+      "aria": "24 · Co-Curated Media Event · Phoenix Art",
+      "html": {
+        "媒体联合策划活动": "Co-Curated Media Event",
+        "凤凰艺术": "Phoenix Art",
+        "未来已来<br>AI整策师体验课程": "The Future Is Here<br>AI Curator Workshop",
+        "陆蓉之教授 × WaytoAGI<br>凤凰中心 & 凤凰艺术": "Prof. Victoria Lu × WaytoAGI<br>Phoenix Center &amp; Phoenix Art",
+        "把艺术审美与AI工具结合，以名画赏析、风格识别和玩偶IP创作，带观众体验艺术与科技的跨界共创。": "Blending art curation with AI tools—guiding audiences through masterpiece analysis, style recognition, and custom AI collectible IP creation.",
+        "课程联合策划": "Co-Curated Curriculum",
+        "艺术家与讲师邀约": "Artist &amp; Speaker Lineup",
+        "现场AI玩偶共创": "Live AI IP Creation",
+        "媒体内容传播": "Media Amplification",
+        "50+<small>位</small>": "50<small>+</small>",
+        "到场观众": "Attendees",
+        "10+<small>位</small>": "10<small>+</small>",
+        "特邀嘉宾": "Special Guests",
+        "7—70+<small>岁</small>": "7–70<small>+</small>",
+        "现场观众年龄跨度": "Audience Age Span (Yrs)"
+      },
+      "attrs": {
+        "放大：凤凰艺术未来已来AI整策师体验课程官方海报": "Zoom: Phoenix Art AI Curator Workshop official poster",
+        "凤凰艺术未来已来AI整策师体验课程官方海报": "Phoenix Art AI Curator Workshop official poster",
+        "放大：凤凰艺术AI整策师体验课程现场合影": "Zoom: Phoenix Art AI Curator Workshop group photo",
+        "凤凰艺术AI整策师体验课程现场合影": "Phoenix Art AI Curator Workshop group photo"
+      }
+    },
+    "media-bjd-case": {
+      "aria": "25 · Co-Curated Media Campaign · Beijing Daily",
+      "html": {
+        "媒体联合策划活动": "Co-Curated Media Campaign",
+        "北京日报": "Beijing Daily",
+        "我AI北京<br>北京城市形象AI创作征集": "I AI Beijing<br>City Image AI Creative Open Call",
+        "北京日报社移动传媒主办<br>WaytoAGI社区协办": "Hosted by Beijing Daily Mobile Media<br>Co-organized by WaytoAGI",
+        "以北京为主题，组织AI视频与平面创作，让城市文化进入创作者的表达，并走向媒体传播与地铁公共展陈。": "Mobilized AI video and visual creators around Beijing's urban culture, amplifying winning works across major media and public subway lightbox exhibitions.",
+        "创作者招募与共学": "Creator Recruiting",
+        "视频与平面作品征集": "Video &amp; Visual Open Call",
+        "媒体联合传播": "Joint Media Reach",
+        "获奖作品地铁展出": "Subway Public Exhibition",
+        "2496<small>件</small>": "2,496",
+        "征集作品": "Submissions",
+        "1.3亿+<small></small>": "130M<small>+</small>",
+        "项目整体曝光": "Total Impressions",
+        "100+<small>家</small>": "100<small>+</small>",
+        "权威媒体报道": "Media Outlets",
+        "1200+<small>条</small>": "1,200<small>+</small>",
+        "活动报道与作品分享": "Articles &amp; Showcases"
+      },
+      "attrs": {
+        "放大：我AI北京北京城市形象AI创作征集官方主视觉": "Zoom: I AI Beijing official campaign key visual",
+        "我AI北京北京城市形象AI创作征集官方主视觉": "I AI Beijing official campaign key visual",
+        "放大：我AI北京获奖作品在北京地铁站点展出": "Zoom: I AI Beijing winning entries exhibited in Beijing Subway",
+        "我AI北京获奖作品在北京地铁站点展出": "I AI Beijing winning entries on display in Beijing Subway"
+      }
+    },
+    "talent-ecosystem": {
+      "aria": "26 · Community Talent Ecosystem",
+      "html": {
+        "社区的人才生态": "Community Talent Ecosystem",
+        "头部开发者": "Top Developers",
+        "1000+<small>位</small>": "1,000<small>+</small>",
+        "开源产品 · AI 应用 · Agent 与工作流": "Open Source · AI Apps · Agents &amp; Workflows",
+        "超级创作者": "Super Creators",
+        "视觉设计 · AI 影像 · 音乐与内容": "Visual Design · AI Film · Music &amp; Content",
+        "顶尖高校": "Top Universities",
+        "180<small>家</small>": "180",
+        "校园人才 · 学生组织 · 创新实践": "Campus Talent · Student Orgs · Innovation Labs",
+        "北京 OPC 入驻团队": "Beijing OPC Resident Teams",
+        "70+<small>家</small>": "70<small>+</small>",
+        "创业者 · 项目团队 · 产业协作": "Founders · Venture Teams · Industry Partners",
+        "城市主理人网络": "City Organizer Network",
+        "52<small>城</small>": "52",
+        "城市组织 · 线下共创 · 在地连接": "Local Chapters · Offline Jams · City Hubs"
+      },
+      "attrs": {}
+    },
+    "talent-creators": {
+      "aria": "27 · 1,000+ Super Creators",
+      "html": {
+        "1000+超级创作者": "1,000+ Super Creators",
+        "视觉设计": "Visual Design",
+        "影像": "Film &amp; Video",
+        "游戏": "Gaming",
+        "音乐与内容": "Music &amp; Content",
+        "归藏 · AIGC周刊": "Guizang · AIGC Weekly",
+        "万能的小七姐": "Xiaoqi",
+        "小互": "Xiaohu",
+        "野菩萨": "Ye Pusa",
+        "赛博禅心": "Cyber Zen",
+        "汗青": "Hanqing",
+        "麦橘": "Majic",
+        "Web3 天空之城": "Web3 Castle in the Sky",
+        "Ragnar 瑞哥那": "Ragnar",
+        "海辛": "Haixin",
+        "阿文": "Awen",
+        "三思": "Sansi",
+        "陈财猫": "Chen Caimao",
+        "白马少年": "Baima Shaonian",
+        "汤团猪": "Tangtuanzhu",
+        "锐童学": "Ruitongxue",
+        "唐百万": "Tang Baiwan",
+        "电子酒": "Dianzi Jiu",
+        "OU椰🥥冬": "OU Ye🥥Dong"
+      },
+      "attrs": {
+        "归藏 · AIGC周刊公开头像": "Guizang · AIGC Weekly avatar",
+        "万能的小七姐公开头像": "Xiaoqi avatar",
+        "小互公开头像": "Xiaohu avatar",
+        "野菩萨公开头像": "Ye Pusa avatar",
+        "赛博禅心公开头像": "Cyber Zen avatar",
+        "汗青公开头像": "Hanqing avatar",
+        "麦橘公开头像": "Majic avatar",
+        "Web3 天空之城公开头像": "Web3 Castle in the Sky avatar",
+        "Ragnar 瑞哥那公开头像": "Ragnar avatar",
+        "海辛公开头像": "Haixin avatar",
+        "阿文公开头像": "Awen avatar",
+        "三思公开头像": "Sansi avatar",
+        "INDIGO TALK公开头像": "INDIGO TALK avatar",
+        "陈财猫公开头像": "Chen Caimao avatar",
+        "白马少年公开头像": "Baima Shaonian avatar",
+        "汤团猪公开头像": "Tangtuanzhu avatar",
+        "锐童学公开头像": "Ruitongxue avatar",
+        "唐百万公开头像": "Tang Baiwan avatar",
+        "电子酒公开头像": "Dianzi Jiu avatar",
+        "OU椰🥥冬公开头像": "OU Ye🥥Dong avatar",
+        "orange公开头像": "orange avatar"
+      }
+    },
+    "talent-developers": {
+      "aria": "28 · 1,000+ Developers",
+      "html": {
+        "1000+开发者": "1,000+ Developers",
+        "开源产品": "Open Source",
+        "AI应用": "AI Apps",
+        "AI硬件与工作流": "AI Hardware &amp; Workflows",
+        "向阳乔木": "Qiaomu",
+        "铁锤人": "lxfater",
+        "罗磊": "Luo Lei",
+        "王桐焘（TT）": "TT Wang",
+        "云中江树": "Yunzhong Jiangshu",
+        "硬地骇客": "Indie Hacker",
+        "科林": "Colin",
+        "郭佑萌": "Guo Youmeng"
+      },
+      "attrs": {
+        "Tw93公开头像": "Tw93 avatar",
+        "向阳乔木公开头像": "Qiaomu avatar",
+        "铁锤人公开头像": "lxfater avatar",
+        "罗磊公开头像": "Luo Lei avatar",
+        "王桐焘（TT）公开头像": "TT Wang avatar",
+        "云中江树公开头像": "Yunzhong Jiangshu avatar",
+        "硬地骇客公开头像": "Indie Hacker avatar",
+        "科林公开头像": "Colin avatar",
+        "ZHO公开头像": "ZHO avatar",
+        "Snap公开头像": "Snap avatar",
+        "郭佑萌公开头像": "Guo Youmeng avatar",
+        "Rui公开头像": "Rui avatar"
+      }
+    },
+    "speaker-network": {
+      "aria": "29 · Senior Community Mentors",
+      "html": {
+        "社区资深导师": "Senior Community Mentors",
+        "企业AI应用": "Enterprise AI",
+        "高雁": "Gao Yan",
+        "WaytoAGI 企业服务负责人": "Head of Enterprise Services, WaytoAGI",
+        "数智万象合伙人 · AI实战教学": "Partner, Shuzhi Wanxiang · AI Practice",
+        "Agent开发": "Agent Dev",
+        "社区共学讲师": "Community Co-Study Instructor",
+        "智能体与轻量游戏开发实战": "AI Agents &amp; Lightweight Game Dev",
+        "AI硬件": "AI Hardware",
+        "WaytoAGI AI硬件负责人": "Head of AI Hardware, WaytoAGI",
+        "AI硬件开发 · OpenClaw 实战": "AI Hardware Dev · OpenClaw Practice",
+        "产品与应用": "Product &amp; Apps",
+        "向阳乔木": "Qiaomu",
+        "前 TikTok 商业化 AI 产品经理": "Former TikTok Monetization AI PM",
+        "「未来硅世界」主持与产品实践分享": "Host of Future Silicon World · Product Talks",
+        "提示词": "Prompting",
+        "万能的小七姐": "Xiaoqi",
+        "连续创业者 · Prompt 版块共建者": "Serial Founder · Prompt Hub Co-Builder",
+        "Prompt 最佳实践与基础方法": "Prompt Best Practices &amp; Foundations",
+        "AI影像与音乐": "AI Film &amp; Music",
+        "汗青": "Hanqing",
+        "AI.TALK 创始人 · AI 歌手 Yuri 构建者": "Founder of AI.TALK · Creator of AI Singer Yuri",
+        "AI 审美、影像创作与虚拟歌手": "AI Aesthetics, Film &amp; Virtual Singers",
+        "AI视觉": "AI Visuals",
+        "麦橘": "Majic",
+        "麦乐园 MAILAND · majicMIX 模型作者": "MAILAND · Creator of majicMIX Models",
+        "《AI 美人指南》与 AI 视觉创作": "AI Visual Creation &amp; Aesthetic Design",
+        "AI视频": "AI Video",
+        "野菩萨": "Ye Pusa",
+        "野神殿创始人 · AI 艺术探索者": "Founder of Wild Temple · AI Art Explorer",
+        "AI 视频创作实战与限时共创": "AI Video Production &amp; Timed Co-Creation",
+        "提示工程": "Prompt Eng",
+        "陈财猫": "Chen Caimao",
+        "提示工程师 ·《ChatGPT进阶》作者": "Prompt Engineer · Author of Advanced ChatGPT",
+        "提示词框架与复杂任务拆解": "Prompt Frameworks &amp; Complex Task Breakdown",
+        "建筑师 · ComfyUI 设计师": "Architect · ComfyUI Designer",
+        "ComfyUI 共学与工作流实践": "ComfyUI Co-Study &amp; Workflow Practice",
+        "工作流实战": "Workflows",
+        "郭佑萌": "Guo Youmeng",
+        "ComfyUI 设计师 · 共学课程讲师": "ComfyUI Designer · Co-Study Instructor",
+        "ComfyUI 入门、节点与进阶应用": "ComfyUI Essentials, Nodes &amp; Advanced Flows"
+      },
+      "attrs": {
+        "高雁公开头像": "Gao Yan avatar",
+        "CT姓名标识": "CT monogram badge",
+        "CY公开头像": "CY avatar",
+        "向阳乔木公开头像": "Qiaomu avatar",
+        "万能的小七姐公开头像": "Xiaoqi avatar",
+        "汗青公开头像": "Hanqing avatar",
+        "麦橘公开头像": "Majic avatar",
+        "野菩萨公开头像": "Ye Pusa avatar",
+        "陈财猫公开头像": "Chen Caimao avatar",
+        "ZHO公开头像": "ZHO avatar",
+        "郭佑萌公开头像": "Guo Youmeng avatar"
+      }
+    },
+    "media-matrix": {
+      "aria": "30 · WaytoAGI Online Media Matrix",
+      "html": {
+        "WaytoAGI <strong>线上媒体矩阵</strong>": "WaytoAGI <strong>Online Media Matrix</strong>",
+        "从全域传播，到深度共创。": "From omnichannel reach to deep co-creation.",
+        "自媒体账号矩阵": "Social Media Matrix",
+        "微信公众号": "WeChat Official",
+        "17万": "170K",
+        "粉丝": "Followers",
+        "深度内容 · 社区动态": "Deep Dives · Updates",
+        "微信视频号": "WeChat Channels",
+        "10万": "100K",
+        "视频传播 · 直播共学": "Video · Live Study",
+        "抖音": "Douyin",
+        "约5万": "~50K",
+        "短视频 · 创作展示": "Short Video · Showcases",
+        "B站": "Bilibili",
+        "教程分享 · 长视频": "Tutorials · Long Video",
+        "小红书": "Xiaohongshu",
+        "6.5万": "65K",
+        "图文种草 · 实践分享": "Guides · Case Posts",
+        "矩阵账号": "Affiliate Accounts",
+        "百个": "100+",
+        "官网及知识库及直播": "Web, Wiki &amp; Live",
+        "官方网站": "Official Website",
+        "开放知识库": "Open Knowledge Base",
+        "活动站": "Events Hub",
+        "社群阵地": "Community Groups",
+        "飞书社区": "Lark Community",
+        "200<small>个群</small>": "200<small> Groups</small>",
+        "60000<small>人</small>": "60K<small> Members</small>",
+        "微信社群": "WeChat Groups",
+        "300<small>个群</small>": "300<small> Groups</small>",
+        "90000<small>人</small>": "90K<small> Members</small>"
+      },
+      "attrs": {}
+    },
+    "learning-opc": {
+      "aria": "31 · OPC Venture Spaces & Incubators",
+      "html": {
+        "OPC空间创业场和孵化器": "OPC Venture Spaces &amp; Incubators",
+        "北京与成都的 OPC 空间，支持共同办公、学习交流、作品验证与产业合作。": "Physical OPC hubs in Beijing and Chengdu supporting co-working, co-learning, product validation, and industry partnerships.",
+        "北京 · 模数 OPC": "Beijing · Moshu OPC",
+        "首期3,000<span>㎡</span>": "Phase 1 · 3,000<span>㎡</span>",
+        "北京亦庄政府合作": "Partnered with Beijing E-Town Gov",
+        "在北京亦庄，共同办公、交流与创作，让AI创作者和创业者持续见面。": "Located in Beijing E-Town—a shared base for co-working, exchange, and creation where AI creators and founders meet daily.",
+        "成都 · 科梦 OPC": "Chengdu · Kemeng OPC",
+        "首期2,500<span>㎡+</span>": "Phase 1 · 2,500<span>㎡+</span>",
+        "成都红星传媒合作": "Partnered with Chengdu Red Star Media",
+        "红星传媒与WaytoAGI共建，落地成都传媒·白鹭湾科创园。围绕AIGC、数字IP、Agent，通过共学、切磋、路演和黑客松，连接真实用户、应用场景与产业需求。": "Co-built with Red Star Media at Bailuwan Sci-Tech Park, focusing on AIGC, Digital IP, and Agents via co-study, AI Jams, demos, and hackathons linking real users and industry."
+      },
+      "attrs": {
+        "北京亦庄WaytoAGI模数OPC建筑外观与品牌墙": "Beijing E-Town WaytoAGI Moshu OPC building exterior and brand wall",
+        "北京模数OPC之夜交流现场": "Beijing Moshu OPC Night community gathering",
+        "成都科梦OPC明亮开放的内部共创空间": "Chengdu Kemeng OPC bright open interior co-creation space",
+        "成都科梦OPC门前外景与KORMO标识": "Chengdu Kemeng OPC exterior entrance and KORMO signage"
+      }
+    },
+    "recognition": {
+      "aria": "32 · Recognized Community Value",
+      "html": {
+        "被看见的<mark>社区价值</mark>": "Recognized <mark>Community Value</mark>",
+        "新华每日电讯": "Xinhua Daily Telegraph",
+        "从“六小龙”到“五小凤”：<br>同一根藤上，又一串果": "From \"Six Little Dragons\" to \"Five Little Phoenixes\":<br>New Fruits on the Same Vine",
+        "杭州“五小凤”之一": "Named One of Hangzhou's \"Five Little Phoenixes\"",
+        "阅读原文 ↗": "Read Article ↗",
+        "报道将WaytoAGI列入杭州“五小凤”，关注社区连接AI人才与产业的价值。": "Highlighted WaytoAGI among Hangzhou's \"Five Little Phoenixes\" for bridging AI talent and industry ecosystems.",
+        "杭州：<br>“一人公司”风乍起": "Hangzhou:<br>The Rise of One-Person Companies (OPC)",
+        "连接OPC创业生态": "Powering the OPC Founder Ecosystem",
+        "报道提及引进WaytoAGI开源社区，通过社区运营支持OPC创业。": "Featured the introduction of WaytoAGI's open-source community to power OPC entrepreneurship through community operations."
+      },
+      "attrs": {
+        "从“六小龙”到“五小凤”：同一根藤上，又一串果报道原始网页截图": "Original webpage screenshot of Xinhua Daily Telegraph article on Hangzhou's Five Little Phoenixes",
+        "杭州：“一人公司”风乍起报道原始网页截图": "Original webpage screenshot of Xinhua Daily Telegraph article on Hangzhou's OPC wave"
+      }
+    },
+    "community-genes": {
+      "aria": "33 · How an AI Community Becomes a Collective",
+      "html": {
+        "<span>AI社区</span><strong>如何成就共同体</strong>": "<span>How an AI Community</span><strong>Becomes a Collective</strong>",
+        "灵魂基因": "Core Ethos",
+        "知识平权与纯粹的<br>“开源精神”": "Equal Access to Knowledge &amp;<br>Pure Open-Source Spirit",
+        "情感基因": "Emotional Bond",
+        "松弛的<br>“共学陪伴”与<br>去中心化的<br>归属感": "Warm Co-Learning<br>Companionship &amp;<br>Decentralized<br>Belonging",
+        "生长基因": "Growth Engine",
+        "项目驱动的<br>共创与<br>SOP 自运转": "Project-Driven<br>Co-Creation &amp;<br>Self-Running SOPs",
+        "动力基因": "Momentum Flywheel",
+        "个人影响力<br>放大与<br>生态闭环<br>的反哺": "Personal Impact<br>Amplification &amp;<br>Ecosystem<br>Give-Back"
+      },
+      "attrs": {}
+    },
+    "project-ai-gala": {
+      "aria": "34 · AI Spring Festival Gala · Three Editions",
+      "html": {
+        "AI春晚 · 三届共创": "AI Spring Festival Gala · Three Editions",
+        "从社区首创，到千人共创，再到与央视网共同开启新舞台。": "From a grassroots community first, to a 1,000-creator showcase, to a national stage co-produced with CCTV.com.",
+        "第一届 · 从零做出一场春晚": "1st · Built a Gala From Scratch",
+        "300+共创者 · 50+节目": "300+ Creators · 50+ Acts",
+        "相声、舞蹈、音乐、数字人……<br>把AI创作变成一场真正的晚会。": "Comedy, dance, music, digital humans—<br>turning AI creation into a full gala.",
+        "第二届 · 让创作规模跃升": "2nd · Scaling Up Co-Creation",
+        "近1000位共创者 · 49节目": "~1,000 Creators · 49 Acts",
+        "AI春晚之后，AI音乐春晚接力。<br>作品走向更大的舞台和更多观众。": "Followed by the AI Music Gala—<br>reaching larger stages and wider audiences.",
+        "第三届 · 走向国家级媒体平台": "3rd · Entering National Media",
+        "科技人文共振 · 全面AI共创": "Tech Meets Humanity · Full AI Co-Creation",
+        "新文化": "New Culture",
+        "新非遗": "New Heritage",
+        "新娱乐": "New Media",
+        "新技术": "New Tech",
+        "新青年": "New Youth",
+        "新生代": "Next Gen",
+        "央视网联合出品": "Co-Produced with CCTV.com",
+        "十余个AI社区共同参与。<br>WaytoAGI作为合作社区，继续共创。": "Over a dozen AI communities joined.<br>WaytoAGI continued co-creating as a partner."
+      },
+      "attrs": {
+        "放大：2024首届AI春晚正式宣传海报": "Zoom: 2024 1st AI Spring Gala official poster",
+        "2024首届AI春晚正式宣传海报": "2024 1st AI Spring Gala official poster",
+        "放大：2024首届AI春晚红色主视觉与电子入场券": "Zoom: 2024 1st AI Spring Gala key visual and digital ticket",
+        "2024首届AI春晚红色主视觉与电子入场券": "2024 1st AI Spring Gala key visual and digital ticket",
+        "放大：2025第二届AI春晚官方红色主视觉": "Zoom: 2025 2nd AI Spring Gala official key visual",
+        "2025第二届AI春晚官方红色主视觉": "2025 2nd AI Spring Gala official key visual",
+        "放大：2025 AI音乐春晚录制现场：社区创作者与节目舞台": "Zoom: 2025 AI Music Gala live recording stage",
+        "2025 AI音乐春晚录制现场：社区创作者与节目舞台": "2025 AI Music Gala live recording with community creators",
+        "放大：2025 AI音乐春晚《家与国》节目画面：AI生成的长城与群山": "Zoom: 2025 AI Music Gala visual — AI-generated Great Wall and mountains",
+        "2025 AI音乐春晚《家与国》节目画面：AI生成的长城与群山": "2025 AI Music Gala visual: AI-generated Great Wall and mountains",
+        "放大：央视网2026马上开新AI新春晚会官方主视觉": "Zoom: CCTV.com 2026 AI Spring Gala official key visual",
+        "央视网2026马上开新AI新春晚会官方主视觉": "CCTV.com 2026 AI Spring Gala official key visual"
+      }
+    },
+    "tinder": {
+      "aria": "35 · AI Education Spark Van",
+      "html": {
+        "AI教育<mark>火种车</mark>": "AI Education <mark>Spark Van</mark>",
+        "走过云南的乡村与边境，让每一站课堂都留下火种。": "Traveling across rural and border schools in Yunnan, sparking lasting AI curiosity at every stop.",
+        "由志愿讲师带着 AI 设备走进乡村与边境学校，面向学生开展启蒙与创作实践，与当地教师共备课程，让知识与方法持续留在学校。": "Volunteer instructors bring AI gear to rural and border schools, leading hands-on student workshops and co-designing lessons with local teachers so knowledge stays on campus.",
+        "学生启蒙": "Student Outreach",
+        "AI 体验与创作实践": "Hands-on AI creation",
+        "教师赋能": "Teacher Training",
+        "教学应用与培训交流": "Teaching tools &amp; exchange",
+        "资源共建": "Shared Resources",
+        "课程经验与志愿支持": "Curricula &amp; volunteers",
+        "首期云南行 · 支教足迹": "Inaugural Yunnan Tour · Route",
+        "宜良 · 常家庄小学": "Yiliang · Changjiazhuang Primary",
+        "安宁 · 太平学校": "Anning · Taiping School",
+        "姚安 · 太平镇中心小学": "Yao'an · Taiping Central Primary",
+        "姚安 · 官屯中心小学": "Yao'an · Guantun Central Primary",
+        "怒江 · 州实验小学": "Nujiang · Experimental Primary",
+        "弥渡 · 寅街初级中学": "Midu · Yinjie Junior High",
+        "6<small>所</small>": "6",
+        "深入学校": "Schools Reached",
+        "面对面启蒙学生": "Students Inspired",
+        "一线骨干教师": "Local Teachers",
+        "1073<small>公里</small>": "1,073<small>km</small>",
+        "累计行驶里程": "Total Distance",
+        "<b>9 位讲师 · 11 天</b><span>把 AI 学习与创造的机会，送进更远的课堂。</span>": "<b>9 Instructors · 11 Days</b><span>Bringing AI learning and creativity to remote classrooms.</span>",
+        "2000<small>+</small>": "2,000<small>+</small>"
+      },
+      "attrs": {
+        "放大：AI火种车官方主视觉：驶入群山的移动课堂与彩虹": "Zoom: AI Education Spark Van official visual",
+        "AI火种车官方主视觉：驶入群山的移动课堂与彩虹": "AI Education Spark Van official visual: mobile classroom in the mountains",
+        "放大：AI教育火种车云南课堂：学生动手实践现场": "Zoom: AI Education Spark Van Yunnan classroom session",
+        "AI教育火种车云南课堂：学生动手实践现场": "Students practicing AI hands-on during the Yunnan outreach",
+        "放大：AI教育火种车志愿团队合影": "Zoom: AI Education Spark Van volunteer team photo",
+        "AI教育火种车志愿团队合影": "AI Education Spark Van volunteer instructors group photo",
+        "云南支教路线地图：宜良、安宁、姚安、怒江泸水、弥渡": "Yunnan outreach route map: Yiliang, Anning, Yao'an, Lushui (Nujiang), and Midu"
+      }
+    },
+    "project-lipu": {
+      "aria": "36 · LiPu Village IP · From Co-Created World to Live Concert",
+      "html": {
+        "离谱村IP · 从共创世界到音乐现场": "LiPu Village IP · From Co-Created World to Live Stage",
+        "角色、故事、影像与音乐，由社区一起创造、持续生长。": "Characters, stories, films, and music co-created and continuously evolved by the community.",
+        "一个开放IP，长出很多人的表达。": "One open IP, countless creative voices.",
+        "从角色征集、共同叙事，到村歌、灯会、黑客松与音乐会。": "From character calls and shared lore to anthems, lantern fairs, hackathons, and concerts."
+      },
+      "attrs": {
+        "放大：《离谱村的故事》2024 MIT AI for Filmmaking最佳视频获奖证书": "Zoom: Tale of LiPu Village 2024 MIT AI for Filmmaking Best Video Certificate",
+        "《离谱村的故事》2024 MIT AI for Filmmaking最佳视频获奖证书": "Tale of LiPu Village 2024 MIT AI for Filmmaking Best Video Certificate",
+        "放大：离谱村音乐会：WAYTOAGI品牌环屏与观众共同参与现场": "Zoom: LiPu Village 360° wraparound concert live scene",
+        "离谱村音乐会：WAYTOAGI品牌环屏与观众共同参与现场": "LiPu Village concert featuring 360° WaytoAGI screen and live audience",
+        "放大：离谱音乐会与WaytoAGI三周年庆生官方主KV": "Zoom: LiPu Concert &amp; WaytoAGI 3rd Anniversary official visual",
+        "离谱音乐会与WaytoAGI三周年庆生官方主KV": "LiPu Concert &amp; WaytoAGI 3rd Anniversary official key visual",
+        "放大：离谱村IP熊角色官方获奖海报": "Zoom: Tale of LiPu Village official award-winning character poster",
+        "离谱村IP熊角色获奖海报 Tale of LiPu Village": "Tale of LiPu Village bear character award poster"
+      }
+    },
+    "project-calendar": {
+      "aria": "37 · Annual Co-Creation Calendar",
+      "html": {
+        "年度共创日历": "Annual Co-Creation Calendar",
+        "把社区伙伴的 AI 创作汇成一本年度日历，让每一天都有一份共同创造的灵感。": "Compiling community AI artworks into a yearly calendar—turning every day into shared inspiration.",
+        "389<small>位</small>": "389",
+        "2025 年入选共创艺术家": "2025 Featured Artists",
+        "生产机制": "Production Workflow",
+        "公开征集": "Open Call",
+        "面向社区征集 AI 视觉作品，围绕日期主题创作。": "Invite community AI visuals inspired by specific calendar dates.",
+        "日期分配": "Date Matching",
+        "按日期志愿与投稿顺序协调，让作品遇见专属的一天。": "Match each submission with its dedicated date by preference &amp; order.",
+        "统一审校排版": "Curation &amp; Layout",
+        "共建团队逐页核对、反馈修改，统一完成日历编排。": "Co-editors review page by page and finalize unified editorial layout.",
+        "印制与每日分享": "Print &amp; Daily Sharing",
+        "制作实体与电子日历，通过每日分享与打卡持续传播。": "Publish print &amp; digital editions with year-round daily shares.",
+        "2025 · 共创日历成品实拍": "2025 · Printed Edition Photo",
+        "2027 · 共创征集主视觉": "2027 · Open Call Key Visual"
+      },
+      "attrs": {
+        "放大：2025年度共创日历实体成品实拍": "Zoom: 2025 Annual Co-Creation Calendar physical edition photo",
+        "2025年度共创日历实体成品实拍": "2025 Annual Co-Creation Calendar physical edition photo",
+        "放大：2027年度共创日历征集计划官方主视觉": "Zoom: 2027 Annual Co-Creation Calendar open call key visual",
+        "2027年度共创日历征集计划官方主视觉": "2027 Annual Co-Creation Calendar open call key visual"
+      }
+    },
+    "project-2050": {
+      "aria": "38 · Community Anniversary × 2050 Conference",
+      "html": {
+        "社区周年庆×2050大会": "Community Anniversary × 2050 Conference",
+        "从一周年的知识共建，到二、三周年的2050现场。": "From 1st-year open knowledge roots to annual real-world reunions at the 2050 Conference.",
+        "一周年 · 从知识共建出发": "1st Year · Open Knowledge Roots",
+        "一周年档案 · 当年线下切磋": "Year 1 Archive · First Offline Jam",
+        "二周年 · 把热爱带到现场": "2nd Year · Bringing Passion On-Site",
+        "2050现场 · 论坛与圆桌": "2050 Live · Forums &amp; Roundtables",
+        "三周年 · 把相聚变成传统": "3rd Year · Reunion Becomes Tradition",
+        "三周年 · 官方庆生主视觉": "Year 3 · Official Anniversary Visual"
+      },
+      "attrs": {
+        "放大：2024年WaytoAGI@2050一周年活动主视觉": "Zoom: 2024 WaytoAGI@2050 1st Anniversary key visual",
+        "2024年WaytoAGI@2050一周年活动主视觉": "2024 WaytoAGI@2050 1st Anniversary key visual",
+        "放大：2024年4月首期AI视频切磋大会早期社区合影": "Zoom: April 2024 inaugural AI Video Jam community photo",
+        "2024年4月首期AI视频切磋大会早期社区合影": "April 2024 inaugural AI Video Jam community photo",
+        "放大：2025年2050二周年社区草坪合影": "Zoom: 2025 2050 Conference 2nd Anniversary lawn group photo",
+        "2025年2050二周年社区草坪合影": "2025 2050 Conference 2nd Anniversary lawn group photo",
+        "放大：2025年2050二周年AI论坛圆桌与社区知识库背景": "Zoom: 2025 2050 Conference AI forum roundtable",
+        "2025年2050二周年AI论坛圆桌与社区知识库背景": "2025 2050 Conference 2nd Anniversary AI forum stage",
+        "放大：2026年2050三周年展位大合影与品牌VI": "Zoom: 2026 2050 Conference 3rd Anniversary booth group photo",
+        "2026年2050三周年展位大合影与品牌VI": "2026 2050 Conference 3rd Anniversary booth group photo",
+        "放大：2026年WaytoAGI三周年正式主视觉": "Zoom: 2026 WaytoAGI 3rd Anniversary official visual",
+        "2026年WaytoAGI三周年正式主视觉": "2026 WaytoAGI 3rd Anniversary official visual"
+      }
+    },
+    "education": {
+      "aria": "39 · Community Education Ecosystem",
+      "html": {
+        "社区<br><span>教育产业布局</span>": "Community<br><span>Education Ecosystem</span>",
+        "连接高校、研究机构与学校，<br>让AI知识走进真实的<br>教学与实践场景。": "Connecting universities, research institutes,<br>and K–12 schools to bring AI into real<br>classrooms and hands-on practice.",
+        "知识资源": "Knowledge",
+        "社区实践者": "Practitioners",
+        "项目组织": "Program Ops",
+        "高校 · 创新人才培养": "Universities · Innovation Talent",
+        "180<small>家</small>": "180",
+        "社区连接高校": "Connected Universities",
+        "课程共学": "Co-Study Courses",
+        "开发实训": "Dev Bootcamps",
+        "创新创业": "Venture Practice",
+        "研究机构 · 跨学科应用探索": "Research Institutes · Cross-Disciplinary AI",
+        "跨学科": "Cross-Field",
+        "专业问题与AI实践连接": "Domain problems meet AI practice",
+        "专业问题": "Domain Challenges",
+        "团队共创": "Team Co-Creation",
+        "应用原型": "Working Prototypes",
+        "基础教育与公益 · AI走进课堂": "K–12 &amp; Public Impact · AI in Classrooms",
+        "200<small>+位师生</small>": "200<small>+ Teachers &amp; Students</small>",
+        "公益科普参与": "Public Science Outreach",
+        "6<small>所学校</small>": "6<small> Schools</small>",
+        "首期乡村教育实践覆盖": "Inaugural Rural Outreach"
+      },
+      "attrs": {}
+    },
+    "aipo-project": {
+      "aria": "40 · AIPO Campus AI Venture Program · Two Editions",
+      "html": {
+        "AIPO <mark>校园AI创投</mark>": "AIPO <mark>Campus AI Venture</mark>",
+        "两届校园实践，从AI通识共学，到编程创作与产品路演。": "Two campus editions evolving from AI literacy co-study to AI coding and product roadshows.",
+        "第一届 · 2024.10": "1st Edition · Oct 2024",
+        "AI通识 × 模拟创投": "AI Literacy × Mock Venture Pitch",
+        "以AI通识、建站、模型训练与视频创作为共学内容，<br>由各高校自发组织，把学习接到线下模拟创业路演。": "Covered AI fundamentals, web building, model training, and video—<br>student-led across campuses into offline venture pitch sessions.",
+        "175<small>所</small>": "175",
+        "海内外高校参与": "Global Universities",
+        "11<small>节</small>": "11",
+        "线上共学课程": "Online Sessions",
+        "25<small>个</small>": "25",
+        "线下活动场地": "Offline Venues",
+        "第二届 · 2025.03 · × TRAE": "2nd Edition · Mar 2025 · × TRAE",
+        "AI编程 × 产品路演": "AI Coding × Product Roadshows",
+        "联合TRAE组织AI编程共学、作业打卡与校园路演，<br>帮助学生把创意做成产品，在全国展示与交流。": "Co-hosted with TRAE for AI coding co-study, project sprints, and roadshows—<br>helping students turn ideas into showcased products nationwide.",
+        "29<small>城</small>": "29",
+        "全国联动": "Host Cities",
+        "72<small>所</small>": "72",
+        "确认参与学校": "Confirmed Campuses",
+        "学生参与": "Students Joined",
+        "优秀项目团队": "Awarded Teams",
+        "线上共学": "Online Co-Study",
+        "作品实践": "Project Building",
+        "线下路演": "Campus Roadshows",
+        "从学习者，走向能做出作品的创造者。": "Empowering learners to become builders who ship.",
+        "3000<small>+</small>": "3,000<small>+</small>"
+      },
+      "attrs": {
+        "放大：2024第一届AIPO校园AI创投活动官方主KV": "Zoom: 2024 1st AIPO Campus AI Venture official visual",
+        "2024第一届AIPO校园AI创投活动官方主KV": "2024 1st AIPO Campus AI Venture official key visual",
+        "放大：第二届AIPO × TRAE武汉大学路演现场": "Zoom: 2nd AIPO × TRAE Wuhan University roadshow",
+        "第二届AIPO × TRAE武汉大学路演现场": "2nd AIPO × TRAE Wuhan University roadshow scene"
+      }
+    },
+    "tsinghua": {
+      "aria": "41 · Tsinghua University · Indie AI App Dev Bootcamp",
+      "html": {
+        "清华大学": "Tsinghua University",
+        "学生组织联合实训": "Joint Student-Org Bootcamp",
+        "独立开发 · AI应用开发实训营": "Indie Dev · AI Application Bootcamp",
+        "与清华大学学生创业协会、自动化系学生科协联合举办，连接产品设计、AI开发与应用增长。": "Co-hosted with Tsinghua Student Entrepreneurship Association &amp; Dept. of Automation SAST, bridging product design, AI development, and growth.",
+        "从需求出发，把一个想法推进为可演示的应用。": "Start from real user needs and take an idea to a live demo.",
+        "清华创协AI应用开发实训营课程官方海报": "Tsinghua SEA AI App Bootcamp official course poster",
+        "需求与产品": "Needs &amp; Product",
+        "分析需求，定义产品与最小功能": "Validate needs and scope the MVP",
+        "AI开发": "AI Engineering",
+        "后端、数据库、测试与部署": "Backend, database, testing &amp; deployment",
+        "应用增长": "App Growth",
+        "推广、商业化与运营方法": "Distribution, monetization &amp; operations",
+        "作品展示": "Demo Day",
+        "以应用成果与路演检验学习": "Validate learning through live product demos"
+      },
+      "attrs": {
+        "清华大学校徽": "Tsinghua University emblem",
+        "放大：清华创协AI应用开发实训营课程官方海报": "Zoom: Tsinghua AI App Dev Bootcamp official poster",
+        "清华创协AI应用开发实训营课程官方海报": "Tsinghua AI App Dev Bootcamp official poster"
+      }
+    },
+    "pku-case": {
+      "aria": "42 · Peking University · PKU Innovation Society AI Demo Day",
+      "html": {
+        "北京大学": "Peking University",
+        "学生社团工作坊与产业交流": "Campus Workshop &amp; Industry Exchange",
+        "北大创新学社 · AI DEMO DAY": "PKU Innovation Society · AI Demo Day",
+        "社区协助北大创新学社开展AI DEMO DAY与Coze工作坊，在北大斯坦福中心连接校园创作者与AI企业。": "Supported PKU Innovation Society in hosting AI Demo Day and a Coze workshop at the Stanford Center at PKU, connecting student builders with AI companies.",
+        "200+人到场 · 15家AI软硬件企业参与": "200+ Attendees · 15 AI Software &amp; Hardware Companies",
+        "北京大学创新学社活动原始合影": "PKU Innovation Society AI Demo Day group photo",
+        "产业交流": "Industry Dialogue",
+        "与AI软硬件企业面对面交流": "Direct exchange with AI companies",
+        "能力教学": "Skills Workshop",
+        "讲解智能体与Coze应用方法": "Hands-on AI Agent &amp; Coze methods",
+        "动手搭建": "Live Building",
+        "共同完成AI工作流实践": "Build real AI workflows together",
+        "项目展示": "Project Demos",
+        "通过Demo与交流连接创意": "Connect ideas through live showcases"
+      },
+      "attrs": {
+        "北京大学校徽": "Peking University emblem",
+        "放大：北京大学创新学社活动原始合影": "Zoom: PKU Innovation Society event group photo",
+        "北京大学创新学社活动原始合影": "PKU Innovation Society event group photo"
+      }
+    },
+    "research": {
+      "aria": "43 · Fudan University · Super-Individual AI Bootcamp",
+      "html": {
+        "复旦大学": "Fudan University",
+        "研究机构跨学科实践": "Interdisciplinary Research Lab",
+        "AI应用“超级个体”训练营": "AI \"Super-Individual\" Application Camp",
+        "复旦大学相关研究机构等联合主办，赛托邦 × WaytoAGI承办，面向真实专业问题开展AI应用实践。": "Co-sponsored by Fudan-affiliated research institutes and operated by Cytopian × WaytoAGI, applying AI hands-on to real disciplinary challenges.",
+        "2026年3月7日 · 上海复兴岛 · 一日短营": "Mar 7, 2026 · Fuxing Island, Shanghai · 1-Day Sprint",
+        "复旦相关研究机构复兴岛AI应用训练营课堂现场": "Fudan research institute AI Bootcamp session on Fuxing Island",
+        "专业问题": "Domain Problems",
+        "从学科背景与真实任务出发": "Start from academic &amp; real-world tasks",
+        "组队共创": "Team Co-Creation",
+        "跨学科交流，明确应用方向": "Cross-disciplinary ideation &amp; scoping",
+        "应用原型": "Prototyping",
+        "动手搭建与现场指导": "Hands-on building with live mentorship",
+        "路演反馈": "Pitch &amp; Critique",
+        "展示成果，交流与专家点评": "Present results for expert review"
+      },
+      "attrs": {
+        "复旦大学校徽": "Fudan University emblem",
+        "放大：复旦相关研究机构复兴岛AI应用训练营课堂现场": "Zoom: Fudan Fuxing Island AI Bootcamp classroom",
+        "复旦相关研究机构复兴岛AI应用训练营课堂现场": "Fudan Fuxing Island AI Bootcamp classroom"
+      }
+    },
+    "education-plan": {
+      "aria": "44 · Renmin University of China · Humanities & Social Sciences AI Program",
+      "html": {
+        "中国人民大学": "Renmin University of China",
+        "课程推进中": "Program In Progress",
+        "人文社科AI创新人才培养计划": "Humanities &amp; Social Sciences AI Talent Program",
+        "面向人文社科背景学生，以AI数字分身串联需求洞察、调研、BP与Demo，衔接创新创业实践。": "Designed for humanities &amp; social sciences students—using AI digital twins to link insight discovery, research, business plans, and demos.",
+        "公开课与训练营课程推进中；后续赛事与孵化按项目排期实施。": "Open lectures &amp; bootcamps underway; hackathon &amp; incubation follow on schedule.",
+        "课程设计配图 · 依据项目五节课课纲整理": "Curriculum roadmap · Based on the 5-session project syllabus",
+        "公开课": "Open Lectures",
+        "建立AI认知与应用视角": "Build AI literacy &amp; applied mindset",
+        "线上训练营": "Online Bootcamp",
+        "学习工具，完成调研与开发": "Master tools for research &amp; prototyping",
+        "AI黑客松": "AI Hackathon",
+        "组队完成作品与项目路演": "Team up to build &amp; pitch projects",
+        "后续支持": "Ongoing Support",
+        "展示交流与适合项目的跟进": "Showcases &amp; follow-up for top projects"
+      },
+      "attrs": {
+        "中国人民大学校徽": "Renmin University of China emblem",
+        "放大：课程设计配图 · 依据项目五节课课纲整理": "Zoom: 5-session curriculum roadmap diagram",
+        "课程设计配图 · 依据项目五节课课纲整理": "Curriculum roadmap diagram based on the 5-session syllabus"
+      }
+    },
+    "school": {
+      "aria": "45 · Beijing No.4 High School · CCF Public Welfare Day",
+      "html": {
+        "北京四中": "Beijing No.4 High School",
+        "公益科普 · 社区承办": "Public Outreach · Operated by WaytoAGI",
+        "CCF公益日 · 科普在行动": "CCF Public Welfare Day · AI Literacy in Action",
+        "2025年5月10日，中国计算机学会与北京四中主办，WaytoAGI作为指定承办方，把AI学习变成可以动手的体验。": "On May 10, 2025, hosted by China Computer Federation (CCF) &amp; Beijing No.4 High School with WaytoAGI as designated operator—turning AI into hands-on exploration.",
+        "200+位师生参与 · AI科普、工具体验与编程挑战": "200+ Teachers &amp; Students · AI Talks, Tool Labs &amp; Coding Challenges",
+        "CCF公益日走进北京四中 · 现场合影": "CCF Public Welfare Day at Beijing No.4 High School group photo",
+        "认知启蒙": "AI Discovery",
+        "介绍AI学习路径与应用场景": "Introduce AI pathways &amp; real use cases",
+        "工具体验": "Tool Exploration",
+        "通过演示认识AI的使用方法": "Learn practical AI use via live demos",
+        "编程挑战": "Coding Challenge",
+        "动手探索AI辅助编程": "Hands-on AI-assisted coding sprint",
+        "现场互动": "Live Exchange",
+        "师生交流与共同体验": "Interactive teacher-student discovery"
+      },
+      "attrs": {
+        "放大：CCF公益日走进北京四中 · 现场合影": "Zoom: CCF Public Welfare Day at Beijing No.4 High School",
+        "CCF公益日走进北京四中 · 现场合影": "CCF Public Welfare Day at Beijing No.4 High School group photo"
+      }
+    },
+    "university-network": {
+      "aria": "46 · University Partner Network",
+      "html": {
+        "高校<mark>合作网络</mark>": "University <mark>Partner Network</mark>",
+        "高校活动 · 学生组织 · 校园共学与项目实践": "Campus Events · Student Orgs · Co-Learning &amp; Project Labs",
+        "180<small>家</small>": "180",
+        "社区连接高校": "Connected Universities",
+        "清华大学": "Tsinghua Univ.",
+        "北京大学": "Peking Univ.",
+        "复旦大学": "Fudan Univ.",
+        "中国人民大学": "Renmin Univ.",
+        "北京理工大学": "BIT",
+        "中国科学技术大学": "USTC",
+        "上海交通大学": "SJTU",
+        "武汉大学": "Wuhan Univ.",
+        "华中科技大学": "HUST",
+        "中山大学": "Sun Yat-sen Univ.",
+        "南开大学": "Nankai Univ.",
+        "天津大学": "Tianjin Univ.",
+        "四川大学": "Sichuan Univ.",
+        "东北大学": "Northeastern Univ.",
+        "湖南大学": "Hunan Univ.",
+        "深圳大学": "Shenzhen Univ.",
+        "上海大学": "Shanghai Univ.",
+        "太原理工大学": "TYUT",
+        "山西大学": "Shanxi Univ.",
+        "南京邮电大学": "NJUPT",
+        "浙江工业大学": "ZJUT",
+        "暨南大学": "Jinan Univ.",
+        "华南师范大学": "SCNU",
+        "山东科技大学": "SDUST",
+        "南京工业大学": "Nanjing Tech",
+        "华南农业大学": "SCAU",
+        "部分参与校园项目的高校，包含院系、学生组织及校园站活动。": "Selected participating universities, including academic departments, student associations, and campus chapters."
+      },
+      "attrs": {
+        "清华大学校徽": "Tsinghua University emblem",
+        "北京大学校徽": "Peking University emblem",
+        "复旦大学校徽": "Fudan University emblem",
+        "中国人民大学校徽": "Renmin University of China emblem",
+        "北京理工大学校徽": "Beijing Institute of Technology emblem",
+        "中国科学技术大学校徽": "University of Science and Technology of China emblem",
+        "上海交通大学校徽": "Shanghai Jiao Tong University emblem",
+        "武汉大学校徽": "Wuhan University emblem",
+        "华中科技大学校徽": "Huazhong University of Science and Technology emblem",
+        "中山大学校徽": "Sun Yat-sen University emblem",
+        "南开大学校徽": "Nankai University emblem",
+        "天津大学校徽": "Tianjin University emblem",
+        "四川大学校徽": "Sichuan University emblem",
+        "东北大学校徽": "Northeastern University emblem",
+        "湖南大学校徽": "Hunan University emblem",
+        "深圳大学校徽": "Shenzhen University emblem",
+        "上海大学校徽": "Shanghai University emblem",
+        "太原理工大学校徽": "Taiyuan University of Technology emblem",
+        "山西大学校徽": "Shanxi University emblem",
+        "南京邮电大学校徽": "Nanjing University of Posts and Telecommunications emblem",
+        "浙江工业大学校徽": "Zhejiang University of Technology emblem",
+        "暨南大学校徽": "Jinan University emblem",
+        "华南师范大学校徽": "South China Normal University emblem",
+        "山东科技大学校徽": "Shandong University of Science and Technology emblem",
+        "南京工业大学校徽": "Nanjing Tech University emblem",
+        "华南农业大学校徽": "South China Agricultural University emblem"
+      }
+    },
+    "cooperation-goals": {
+      "aria": "47 · Your Goal Is Where Partnership Begins",
+      "html": {
+        "你的目标，是合作方案的<mark>起点。</mark>": "Your Goal Is Where <mark>Partnership Begins.</mark>",
+        "<span>验证产品</span><strong>需要有用的使用反馈</strong><em>内测验证 ↗</em>": "<span>Validate</span><strong>Need actionable product feedback</strong><em>Closed Beta Testing ↗</em>",
+        "<span>扩大使用</span><strong>希望用户动手，留下作品</strong><em>公测共创 ↗</em>": "<span>Grow Usage</span><strong>Turn users into active builders</strong><em>Public Beta Co-Creation ↗</em>",
+        "<span>讲清价值</span><strong>希望产品能力被理解</strong><em>内容与直播 ↗</em>": "<span>Tell the Story</span><strong>Make product capabilities clear</strong><em>Content &amp; Livestreams ↗</em>",
+        "<span>走进行业</span><strong>解决专业用户的具体任务</strong><em>行业工坊 ↗</em>": "<span>Go Vertical</span><strong>Solve real domain workflows</strong><em>Industry Workshops ↗</em>",
+        "<span>连接城市</span><strong>让共同主题在多地展开</strong><em>赛事与城市共创 ↗</em>": "<span>Activate Cities</span><strong>Run unified themes across regions</strong><em>Hackathons &amp; City Jams ↗</em>",
+        "<span>培养人才</span><strong>让课程走向实践与项目</strong><em>教育合作 ↗</em>": "<span>Build Talent</span><strong>Bridge curricula to real projects</strong><em>Education Partnerships ↗</em>",
+        "<span>长期共建</span><strong>持续连接空间、社区与产业</strong><em>生态合作 ↗</em>": "<span>Co-Build</span><strong>Connect spaces, community &amp; industry</strong><em>Ecosystem Partnerships ↗</em>",
+        "沟通从五项信息开始：目标人群 / 实际问题 / 期望成果 / 时间节点 / 预算与资源": "Start with 5 essentials: Target Audience / Core Challenge / Desired Outcomes / Timeline / Budget &amp; Resources"
+      },
+      "attrs": {}
+    },
+    "contact": {
+      "aria": "48 · Thank You — Let's Collaborate",
+      "html": {
+        "商务合作": "Business &amp; Partnerships",
+        "谢谢观看，<br><mark>期待合作。</mark>": "Thank You.<br><mark>Let's Collaborate.</mark>",
+        "市场与商务负责人": "Marketing &amp; Partnerships Lead",
+        "念舒Joy": "Joy",
+        "微信 / 钉钉 · <b>joyroll</b> <button id=\"copy-contact\">复制账号</button>": "WeChat / DingTalk · <b>joyroll</b> <button id=\"copy-contact\">Copy ID</button>",
+        "访问官网 ↗": "Official Website ↗",
+        "社区介绍 ↗": "About Community ↗",
+        "开放知识库 ↗": "Open Knowledge Base ↗"
+      },
+      "attrs": {
+        "WaytoAGI 标准阶梯图形": "WaytoAGI signature multicolor step graphic"
+      }
+    },
+    "learning-entry": {
+      "aria": "49 · Open Knowledge Gateways",
+      "html": {
+        "把 AI 知识，变成人人可用的入口。": "Turning AI Knowledge Into an Open Gateway for All.",
+        "先找到资料与方法，再遇见可以一起学习、交流和行动的人。": "Find structured guides first, then meet people to learn, build, and grow with.",
+        "开放知识库": "Open Knowledge Base",
+        "10,000+ 条可检索内容": "10,000+ Searchable Resources",
+        "学习路径、工具教程、真实案例与共创记录持续共建。<br>每个人都可以补充方法，让下一位学习者站在更高的起点。": "Learning paths, tool tutorials, real cases, and co-creation logs continuously maintained together.<br>Anyone can contribute methods so the next learner starts further ahead.",
+        "社区官网": "Community Portal",
+        "知识、工具、活动一站直达": "One-Stop Access to Knowledge, Tools &amp; Events",
+        "从工具发现、内容精选到活动报名，降低参与门槛。<br>与直播、社群和活动站相连，让一次访问成为一次参与。": "Lowering barriers from tool discovery and curated guides to event registration.<br>Connected with livestreams, groups, and event hubs—turning every visit into active participation."
+      },
+      "attrs": {
+        "通往AGI之路知识库首页与学习路径": "WaytoAGI Open Knowledge Base homepage and learning paths",
+        "WaytoAGI官网首页、工具与活动导航": "WaytoAGI official website homepage, tools, and events navigation"
+      }
+    }
+  },
+  "deck_content": {
+    "cover": {
+      "title": "WaytoAGI Partnership Overview",
+      "html": "<p>WaytoAGI connects AI learners, creators, developers, and enterprise practitioners—helping more people master AI and turn ideas into real works and applications through open knowledge, continuous co-learning, and hands-on projects.</p><p>In 2023, founder AJ began by organizing personal AI learning notes into a shared open knowledge base. As members continually contributed guides, methods, and events, WaytoAGI grew into an interconnected ecosystem spanning online learning, multi-city co-creation, campus initiatives, and physical innovation spaces.</p><p>Vision: Help every learner take fewer detours in AI, and empower more people through AI.</p><p>Philosophy: Altruism is the strongest growth engine. When experience is freely shared, newcomers start faster; when works receive feedback, the next collaboration follows naturally.</p><p>Culture: Open exploration, authentic co-creation.</p><p>Years of collective building have cultivated deep community trust and proven capabilities in creator matching, hands-on execution, user feedback, and case archiving—laying a solid foundation for enterprise, university, and institutional partnerships.</p>",
+      "part": "I. Community Overview",
+      "group": "Overview & Ecosystem Panorama"
+    },
+    "scale": {
+      "title": "Global AI-Native Co-Creation Community",
+      "html": "<p>10M+ AI learners and 100M+ knowledge base visits.</p><p>600+ themed events, 120+ brand partners, 180 partner universities, spanning 52 cities across 8 countries.</p><p>Connecting people, products, and opportunities to empower more people through AI.</p><p>Four core pillars: Open Knowledge Base, Community Co-Creation, Ecosystem Network, and Venture Incubation.</p>",
+      "part": "I. Community Overview",
+      "group": "Overview & Ecosystem Panorama"
+    },
+    "journey": {
+      "title": "From One Document to an Ecosystem",
+      "part": "I. Community Overview",
+      "html": "<p>2023 | Open Knowledge</p><p>Daily-updated knowledge base<br>Offline community meetups</p><p>Established learner connections and shared knowledge trust.</p><p>2024 | Co-Creation Takes Shape</p><p>AI Spring Festival Gala · LiPu Village<br>AI Jam Series</p><p>Mobilized creators to produce real collaborative works together.</p><p>2025 | Network Expansion</p><p>DeepSeek 23-City Co-Study<br>AIPO 72-Campus Roadshow<br>Tokyo AI Summit (June)<br>Global 36-City Hackathon (October)</p><p>Executed across campuses, cities, and international hubs.</p><p>2026 | Industry Co-Building</p><p>52 City Chapters<br>Beijing &amp; Chengdu OPC Spaces<br>Full-stack AI ecosystem services</p><p>Connecting projects, enterprises, and real industry demand.</p>",
+      "group": "Overview & Ecosystem Panorama"
+    },
+    "ecosystem-map": {
+      "title": "WaytoAGI Community Ecosystem",
+      "part": "I. Community Overview",
+      "html": "<p>Empower more people through AI.</p><p>Eight Ecosystem Pillars: Open Knowledge, Co-Learning &amp; Practice, Creator Ecosystem, Brand &amp; Product Growth, Ventures &amp; Industry, Education &amp; Impact, Media &amp; Content Reach, and OPC Co-Creation Spaces.</p><p>People &amp; Organization Network: Developers, Creators, Senior Mentors, Campus Leads, City Organizers, and 1,000+ active hundred-member groups.</p><p>City &amp; Global Network: City Chapters, Multi-City Events, Campus Nodes, Overseas Communities, Global Summits, and Global Media.</p><p>These two cross-cutting networks jointly power all eight pillars—coordinating grassroots participation while linking local chapters with multi-city and global initiatives.</p>",
+      "group": "Overview & Ecosystem Panorama"
+    },
+    "learning-entry": {
+      "title": "Open Knowledge Gateways",
+      "html": "<p>The Open Knowledge Base offers 10,000+ searchable resources, while the official community portal links tutorials, case studies, AI tools, livestreams, community groups, and event hubs. Open knowledge co-built by everyone turns every visit into active participation.</p><p>Source: <a href=\"https://about.waytoagi.com/\" target=\"_blank\" rel=\"noopener\">Official Community Introduction</a></p>",
+      "part": "IV. Partnership & Contact",
+      "group": "Partnership Overview"
+    },
+    "media-matrix": {
+      "title": "WaytoAGI Online Media Matrix",
+      "part": "II. Case Studies & Programs",
+      "html": "<p>Social Media Matrix: WeChat Official Account (170K followers), WeChat Channels (100K followers), Douyin (~50K followers), Bilibili, Xiaohongshu / RedNote (65K followers), plus 100+ affiliate accounts.</p><p>Web, Knowledge Base &amp; Live Platforms: Official Website, Open Knowledge Base, and Events Hub.</p><p>Community Groups: 200 Lark groups with 60,000 members; 300 WeChat groups with 90,000 members.</p>",
+      "group": "1. Flagship Content & Event IPs"
+    },
+    "learning-opc": {
+      "title": "OPC Venture Spaces & Incubators",
+      "html": "<p>Beijing E-Town Government Partnership: Beijing Moshu OPC, Phase 1 at 3,000㎡. A co-working, exchange, and creation hub in Beijing E-Town where AI creators and founders meet regularly.</p><p>Chengdu Red Star Media Partnership: Chengdu Kemeng OPC, Phase 1 at 2,500㎡+. Co-built with Red Star Media at Chengdu Media Bailuwan Sci-Tech Park, focusing on AIGC, Digital IP, and Agents via co-learning, AI Jams, demo days, and hackathons connecting real users and industry needs.</p><p>Sources: <a href=\"https://moshuopc.com/?lang=en\" target=\"_blank\" rel=\"noopener\">Beijing Moshu OPC</a> · <a href=\"https://www.waytoagi.com/kemengopc/\" target=\"_blank\" rel=\"noopener\">Chengdu Kemeng OPC</a></p>",
+      "part": "I. Community Overview",
+      "group": "Overview & Ecosystem Panorama"
+    },
+    "recognition": {
+      "title": "Recognized Community Value",
+      "html": "<p>Xinhua Daily Telegraph (Apr 28, 2026), \"From 'Six Little Dragons' to 'Five Little Phoenixes': New Fruits on the Same Vine\", named WaytoAGI among Hangzhou's five standout AI community-driven enterprises.</p><p>Xinhua Daily Telegraph (Jun 28, 2026), \"Hangzhou: The Rise of One-Person Companies\", highlighted the introduction of the WaytoAGI open-source community to support OPC entrepreneurship through community operations.</p>",
+      "part": "I. Community Overview",
+      "group": "Overview & Ecosystem Panorama"
+    },
+    "evaluation-service": {
+      "title": "Product Evaluation | Service Scope",
+      "part": "II. Case Studies & Programs",
+      "html": "<p>Connecting real users and specialist creators for in-depth hands-on testing and actionable feedback across real-world scenarios.</p><h3>Service Modules</h3><p>Targeted Recruiting: Match developers, creators, and vertical practitioners.</p><p>Task Design: Co-design realistic scenarios, evaluation rubrics, and user journeys.</p><p>Hands-On Co-Testing: Drive deep product trials generating working demos and showcases.</p><p>Feedback Delivery: Deliver issue logs, user interviews, and structured evaluation reports.</p><p>Content Reach: Package test walkthroughs and top showcases for distribution across the community media matrix.</p><h3>Evaluation Categories</h3><p>Foundation LLMs: Complex instructions and reasoning; multi-turn dialogue, long-document, and multimodal comprehension.</p><p>Video Generation Models: Motion, camera control, and subject consistency across short drama, e-commerce, and brand workflows.</p><p>Image Generation Models: Prompt fidelity, generation quality, style consistency, editing, and design tasks.</p><p>3D &amp; Spatial Models: Asset generation and interactive spatial demos for gaming and education.</p><p>Voice &amp; Music Models: Timbre quality, natural delivery, voiceover, music, and production pipelines.</p><p>Agents &amp; AI Apps: Task completion, tool calling, workflow reliability, and usability.</p><p>Selected Evaluation &amp; Co-Creation Partners: Qwen, Qwen App, Doubao, Quark, Xiaoyunque, Manycore Aholo World, Tencent Hunyuan, Kling AI, Jimeng AI, Vidu, LiblibAI, and Tripo3D.</p>",
+      "group": "1. Flagship Content & Event IPs"
+    },
+    "product-evaluation": {
+      "title": "Product Evaluation | Qwen App & ByteDance Seed 2.0",
+      "part": "II. Case Studies & Programs",
+      "html": "<h3>Alibaba · Qwen App</h3><p>Model Tested: Qwen App / Qwen.</p><p>Objective: Assess accuracy, logical flow, step clarity, and constraint adherence through real-world tasks and professional exams.</p><p>Active Evaluators: 21. In-Depth Report: 1. Focused Test Sprint: 72 hours.</p><p>Additional Value: Established a 4-dimension evaluation methodology and professional exam benchmark cases, delivering authentic user feedback on usage scenarios and product improvement.</p><h3>ByteDance</h3><p>Model Tested: Doubao Seed 2.0.</p><p>Objective: Validate real-world business capabilities and operational boundaries across visual understanding, code generation, and Agent workflows.</p><p>Logged Reviewers: 18. Consolidated Report: 1. Published Reviews: 17.</p><p>Additional Value: Produced video analysis, troubleshooting, and interactive game demos while surfacing concrete feedback on latency, coding precision, and engineering usability.</p>",
+      "group": "1. Flagship Content & Event IPs"
+    },
+    "learning-practice": {
+      "title": "AI Bootcamp",
+      "html": "<p>AI Bootcamp is a free, open hands-on community training program that helps learners independently complete AI projects through structured lessons, mentor guidance, assignments, and peer reviews. 7 cohorts have been delivered, with Cohort 7's graduation report recording 2,304 project submissions.</p><p>Cohort 7 AI Hardware Fundamentals Bootcamp: 8 practical labs, 4 study rooms, and expert masterclasses built around the EasyInput V2.0 AI keyboard dev board—using AI coding agents for requirements breakdown, firmware modification, flashing/debugging, and on-device verification. Hardware kit optional; all courses free.</p><p>Source: <a href=\"https://cohub.live/youyu/camp7-report-2026/w/camp7-report\" target=\"_blank\" rel=\"noopener\">Cohort 7 Graduation Report</a></p>",
+      "part": "II. Case Studies & Programs",
+      "group": "1. Flagship Content & Event IPs"
+    },
+    "jam-model": {
+      "title": "AI Jam | Co-Creation Model",
+      "part": "II. Case Studies & Programs",
+      "html": "<p>Our flagship monthly co-creation event: built around a unified theme and executed simultaneously by local city organizers.</p><p>Unified Theme → City Teaming → Live Building → Demo &amp; Reach.</p><p>How Brands Participate: Track challenges, tool &amp; compute sponsorship, mentor workshops, and co-marketing reach.</p>",
+      "group": "1. Flagship Content & Event IPs"
+    },
+    "jam-cases": {
+      "title": "AI Jam | Global 36-City Hackathon",
+      "part": "II. Case Studies & Programs",
+      "group": "1. Flagship Content & Event IPs",
+      "html": "<p>Held simultaneously across 36 cities worldwide.</p><p>Participants: 1,000+ builders. Archived Projects: 197. Sponsor Brands: 14.</p><p>Sponsors &amp; Partners: Coze, Baidu Miaoda, SophNet, AIZNT, APIMart, MemOS, UCloud, Yandao (JuLiang Infinite), GMI Cloud, PPAI, EvoLink.AI, Minara, WaveSpeedAI, and TRAE.</p>"
+    },
+    "hackathon-events": {
+      "title": "Hackathons & Competitions",
+      "part": "II. Case Studies & Programs",
+      "html": "<p>Competition Formats: App &amp; Agent Development, AI Film &amp; Video Creation, AI Hardware &amp; Scenario Innovation, Multi-City Hackathons, and Brand Culture &amp; Impact Challenges.</p><p>Featured Key Visuals: Tongyi Lingma App Dev Challenge, LibTV AI Visual Sprint, Anker 1st AI Hackathon, WaytoAGI Global Hackathon, and Timeless Imprint AI Charity Challenge.</p><p>End-to-End Execution: Track &amp; format design, recruiting &amp; teaming, tool workshops, hybrid operations, judging &amp; archiving, and integrated brand communications.</p>",
+      "group": "1. Flagship Content & Event IPs"
+    },
+    "agi-builder": {
+      "title": "Venture Incubation | AGI Builder Joint Incubator",
+      "part": "II. Case Studies & Programs",
+      "html": "<p>Partnership Type: VC Ecosystem Co-Building · Venture Incubation &amp; Acceleration.</p><p>WaytoAGI and HongShan co-created AGI Builder 2026 Summer Cohort 1 from June 15–28, 2026, running both on-site in Shanghai and online.</p><p>Through talent-to-project matching, mentor talks, mid-point reviews, and final demo days, teams sharpened products and validated business models. Closing records: 806 platform users, 324 projects, and 406 founder requests—350 of which were matched with Builders.</p><p>Sources: <a href=\"https://mp.weixin.qq.com/s/AsRXx6wGRse2XIHhyou9CQ\" target=\"_blank\" rel=\"noreferrer\">WaytoAGI AGI Builder Closing Recap</a>; <a href=\"https://mp.weixin.qq.com/s/EBuaQH2wYjaatybW6DuaWw\" target=\"_blank\" rel=\"noreferrer\">Opening &amp; Community Event Log</a>.</p>",
+      "group": "1. Flagship Content & Event IPs"
+    },
+    "expo-presence": {
+      "title": "Global AI Expos & Summits",
+      "html": "<p>Collaboration Formats: Co-curated content, hackathons, speaker curation, and joint promotion.</p><p>Highlighted Events: WAIC World AI Conference, Apsara Conference, S-Tron Shanghai, WAIC UP! Global Gala, ICIF Shenzhen, Global Developers Conference, Global AI Summit Tokyo, and ComfyUI Global Community Summit Tokyo.</p><p>S-Tron Shanghai: Sept 22–23, 2026 at West Bund Art Center Hall A—invited by the organizing committee for a major exhibition booth showcasing community projects and live exchange.</p><p>ComfyUI Global Community Summit Tokyo: Nov 16–17, 2024—WaytoAGI served as co-host community connecting open-source developers and AI creators alongside the New Art Manifesto exhibition.</p>",
+      "part": "II. Case Studies & Programs",
+      "group": "1. Flagship Content & Event IPs"
+    },
+    "talent-ecosystem": {
+      "title": "Community Talent Ecosystem",
+      "html": "<p>1,000+ top developers; 1,000+ super creators; 180 leading universities; 70+ resident teams at Beijing OPC; City Organizer network spanning 52 cities.</p>",
+      "part": "II. Case Studies & Programs",
+      "group": "1. Flagship Content & Event IPs"
+    },
+    "speaker-network": {
+      "title": "Senior Community Mentors",
+      "part": "II. Case Studies & Programs",
+      "html": "<p>Senior Community Mentors: Gao Yan, CT, CY, Qiaomu, Xiaoqi, Hanqing, Majic, Ye Pusa, Chen Caimao, ZHO, and Guo Youmeng.</p><p>CY: Head of AI Hardware at WaytoAGI; CT: Community Co-Study Instructor specializing in AI Agents and lightweight game development; Gao Yan: Head of Enterprise Services at WaytoAGI and Partner at Shuzhi Wanxiang.</p>",
+      "group": "1. Flagship Content & Event IPs"
+    },
+    "community-genes": {
+      "title": "How an AI Community Becomes a Collective",
+      "html": "<p>Core Ethos: Equal access to knowledge and pure open-source spirit.</p><p>Emotional Bond: Warm co-learning companionship and decentralized belonging.</p><p>Growth Engine: Project-driven co-creation and self-running SOPs.</p><p>Momentum Flywheel: Personal impact amplification and ecosystem give-back.</p>",
+      "part": "II. Case Studies & Programs",
+      "group": "2. Community Co-Creation Projects"
+    },
+    "project-ai-gala": {
+      "title": "AI Spring Festival Gala · Three Editions",
+      "html": "<p>2024 1st Edition: 300+ co-creators and 50+ acts. 2025 2nd Edition: Nearly 1,000 co-creators and 49 acts, followed by the AI Music Gala. 2026 3rd Edition: Co-produced with CCTV.com with over a dozen AI communities participating and WaytoAGI joining as partner community. Official visuals, show frames, and recording photos are presented by year with clear role attribution.</p>",
+      "part": "II. Case Studies & Programs",
+      "group": "2. Community Co-Creation Projects"
+    },
+    "tinder": {
+      "title": "AI Education Spark Van",
+      "part": "II. Case Studies & Programs",
+      "html": "<p>Volunteer instructors travel with AI hardware into rural and border schools, guiding hands-on student exploration and co-designing curricula with local teachers so knowledge and methods endure on campus.</p><p>Student Outreach: Hands-on AI discovery &amp; creation; Teacher Training: Classroom applications &amp; workshops; Shared Resources: Curricula &amp; volunteer support.</p><p>Inaugural Yunnan Tour (Nov 15–25, 2025): 9 instructors, 11 days, 1,073 km across 6 schools—inspiring 2,000+ students face-to-face and connecting with 150+ frontline teachers.</p><p>01 | Changjiazhuang Primary School · Kunming · Yiliang · Nov 16–17</p><p>02 | Taiping School · Kunming · Anning · Nov 18</p><p>03 | Taiping Town Central Primary School · Chuxiong · Yao'an · Nov 19–21</p><p>04 | Guantun Central Primary School · Chuxiong · Yao'an · Nov 19–21</p><p>05 | Nujiang Experimental Primary School · Nujiang · Lushui · Nov 24</p><p>06 | Yinjie Junior High School · Dali · Midu · Nov 25</p><p>Map markers are placed schematically by county; lines denote visit order rather than actual driving routes. Kunming served as departure hub and Dali as rest stop, not among the 6 teaching schools.</p>",
+      "group": "2. Community Co-Creation Projects"
+    },
+    "project-lipu": {
+      "title": "LiPu Village IP · From Co-Created World to Live Stage",
+      "html": "<p>LiPu Village evolved through open community calls for characters, collaborative storytelling, films, and music—spawning village anthems, lantern fairs, hackathons, and a 360° wraparound-screen live concert bringing co-created works onto the real stage.</p>",
+      "part": "II. Case Studies & Programs",
+      "group": "2. Community Co-Creation Projects"
+    },
+    "project-2050": {
+      "title": "Community Anniversary × 2050 Conference",
+      "html": "<p>2024 1st Anniversary: Knowledge base birthday visual and archival photo from the first AI Video Jam. 2025 2nd Anniversary: 2050 special exhibition and AI forum roundtables. 2026 3rd Anniversary: 2050 brand booth and on-site birthday reunion—tracing the community's journey from open knowledge to an annual offline tradition.</p>",
+      "part": "II. Case Studies & Programs",
+      "group": "2. Community Co-Creation Projects"
+    },
+    "education": {
+      "title": "Community Education Ecosystem",
+      "part": "II. Case Studies & Programs",
+      "html": "<p>Three Education Pillars: University Innovation Talent, Research Institute Cross-Disciplinary AI Exploration, and K–12 &amp; Public Welfare Outreach.</p><p>180 community-connected universities spanning co-study courses, engineering bootcamps, and venture practice.</p><p>Bridging real academic domain problems with team co-creation and working AI prototypes.</p><p>200+ teachers and students in public AI outreach events; 6 schools covered in the inaugural AI Education Spark Van rural tour.</p>",
+      "group": "3. University & Education Programs"
+    },
+    "education-plan": {
+      "title": "Renmin University of China | Humanities & Social Sciences AI Program",
+      "part": "II. Case Studies & Programs",
+      "html": "<p>Program In Progress</p><h3>Humanities &amp; Social Sciences AI Innovation Talent Program</h3><p>Tailored for humanities and social sciences students—using AI digital twins to connect user insight, field research, business plans, and working demos with entrepreneurship practice.</p><p>Open lectures and bootcamp sessions are currently underway; hackathon and follow-up incubation will proceed on schedule.</p><p>Open Lectures: Build AI literacy and applied perspectives.</p><p>Online Bootcamp: Master AI tools for research and development.</p><p>AI Hackathon: Team up to ship projects and pitch on demo day.</p><p>Ongoing Support: Showcases and tailored follow-up for promising teams.</p>",
+      "group": "3. University & Education Programs"
+    },
+    "university-network": {
+      "title": "University Partner Network",
+      "part": "II. Case Studies & Programs",
+      "html": "<p>180 community-connected universities across campus events, student associations, co-learning, and project labs. Selected participating institutions include Tsinghua University, Peking University, Fudan University, Renmin University of China, Beijing Institute of Technology, USTC, Shanghai Jiao Tong University, Wuhan University, HUST, Sun Yat-sen University, Nankai University, Tianjin University, Sichuan University, Northeastern University, Hunan University, Shenzhen University, Shanghai University, Taiyuan University of Technology, Shanxi University, NJUPT, Zhejiang University of Technology, Jinan University, South China Normal University, Shandong University of Science and Technology, Nanjing Tech University, and South China Agricultural University.</p>",
+      "group": "3. University & Education Programs"
+    },
+    "aipo-project": {
+      "title": "AIPO Campus AI Venture | Two Editions",
+      "part": "II. Case Studies & Programs",
+      "html": "<h3>1st Edition · October 2024</h3><p>AI Literacy &amp; Mock Venture Pitch: 175 domestic and overseas universities participating, 11 online co-study sessions, and 25 offline venues (per the WaytoAGI Campus Resource Report summary).</p><h3>2nd Edition · March 2025 · AIPO × TRAE</h3><p>AI Coding Co-Study &amp; Product Roadshows: 29 cities, 72 confirmed participating campuses, 3,000+ students, and 140+ teams awarded excellence certificates (per the March 26, 2025 closing recap).</p>",
+      "group": "3. University & Education Programs"
+    },
+    "tsinghua": {
+      "title": "Tsinghua University | Indie AI App Dev Bootcamp",
+      "part": "II. Case Studies & Programs",
+      "html": "<p>Joint Student-Organization Bootcamp</p><h3>Indie Dev · AI Application Development Bootcamp</h3><p>Co-hosted with Tsinghua University Student Entrepreneurship Association and Department of Automation SAST, linking product design, AI engineering, and app growth.</p><p>Start from real user needs and take a concept all the way to a demonstrable application.</p><p>Needs &amp; Product: Analyze user demand and define MVP scope.</p><p>AI Engineering: Backend, database, testing, and deployment.</p><p>App Growth: Distribution, monetization, and operations.</p><p>Demo Day: Validate outcomes through live product demos and pitches.</p>",
+      "group": "3. University & Education Programs"
+    },
+    "research": {
+      "title": "Fudan University | Super-Individual AI Bootcamp",
+      "part": "II. Case Studies & Programs",
+      "html": "<p>Interdisciplinary Research Practice</p><h3>AI \"Super-Individual\" Application Bootcamp</h3><p>Co-sponsored by Fudan University-affiliated research institutes and operated by Cytopian × WaytoAGI, focusing on hands-on AI solutions to real disciplinary problems.</p><p>March 7, 2026 · Fuxing Island, Shanghai · Intensive 1-Day Camp.</p><p>Domain Problems: Ground projects in academic depth and real tasks.</p><p>Team Co-Creation: Cross-disciplinary ideation and scoping.</p><p>Prototyping: Hands-on building with on-site mentoring.</p><p>Pitch &amp; Critique: Live presentations and expert feedback.</p>",
+      "group": "3. University & Education Programs"
+    },
+    "pku-case": {
+      "title": "Peking University | PKU Innovation Society AI Demo Day",
+      "part": "II. Case Studies & Programs",
+      "html": "<p>Student Society Workshop &amp; Industry Exchange</p><h3>PKU Innovation Society · AI Demo Day</h3><p>WaytoAGI supported PKU Innovation Society in hosting AI Demo Day and a Coze workshop at the Stanford Center at Peking University, bridging campus builders with AI enterprises.</p><p>200+ attendees · 15 participating AI software and hardware companies.</p><p>Industry Dialogue: Face-to-face exchange with AI enterprises.</p><p>Skills Workshop: Practical methods for AI Agents and Coze.</p><p>Live Building: Hands-on AI workflow creation.</p><p>Project Demos: Connecting student ideas via live showcases.</p>",
+      "group": "3. University & Education Programs"
+    },
+    "school": {
+      "title": "Beijing No.4 High School | CCF Public Welfare Day",
+      "part": "II. Case Studies & Programs",
+      "html": "<p>Public Science Outreach · Operated by WaytoAGI</p><h3>CCF Public Welfare Day · AI Literacy in Action</h3><p>On May 10, 2025, hosted by China Computer Federation (CCF) and Beijing No.4 High School with WaytoAGI as designated operator—turning AI learning into a hands-on experience.</p><p>200+ teachers and students participated across AI literacy talks, tool demos, and coding challenges.</p><p>AI Discovery: Introduce AI learning pathways and real-world applications.</p><p>Tool Exploration: Understand AI capabilities through live demonstrations.</p><p>Coding Challenge: Hands-on exploration of AI-assisted programming.</p><p>Live Exchange: Interactive co-learning between teachers and students.</p>",
+      "group": "3. University & Education Programs"
+    },
+    "community-business": {
+      "title": "B2B Commercial Value",
+      "html": "<p>Full-Lifecycle AI Product Growth Solutions.</p><p>Co-create next-generation products with real AI power users.</p><p>Real Users · Deep Co-Creation · Mutual Growth.</p><p>Five Partnership Tracks: Product Launch &amp; User Evaluation, Hackathons &amp; Competitions, Integrated Marketing &amp; User Growth, Creator &amp; Ecosystem Partnerships, and AI Talent &amp; Project Matching.</p><p>Core Partner Profiles: AI Models, AI Apps, AI Hardware, and Consumer Brands.</p>",
+      "part": "I. Community Overview",
+      "group": "Overview & Ecosystem Panorama"
+    },
+    "services": {
+      "title": "Full-Lifecycle AI Product Growth Solutions",
+      "html": "<p>Closed Beta: Targeted invites and testing to produce working demos and actionable R&amp;D feedback. Recommended: Product Testing Pack / Pioneer Tester Co-Creation / Demo Co-Creation / Closed-Door Hackathon.</p><p>Public Beta: Scale authentic user trials to acquire users, showcases, and use cases. Recommended: Public Beta Adoption Sprint / Creator Showcase Growth / Industry AI Workshops.</p><p>Market Launch: Build market awareness through product education, launch coverage, and brand impact. Recommended: Product Education Content / Launch Livestreams / Media Amplification Pack / AI Jam Brand Integration.</p>",
+      "part": "II. Case Studies & Programs",
+      "group": "1. Flagship Content & Event IPs"
+    },
+    "cooperation-goals": {
+      "title": "Your Goal Is Where Partnership Begins",
+      "html": "<p>In Closed Beta: Match pioneer testers for structured trials and actionable R&amp;D feedback.</p><p>Entering Public Beta: Scale real hands-on adoption through recruiting, tutorials, community ops, and creator showcases.</p><p>Preparing to Launch: Clarify product value and amplify reach via reviews, livestreams, and media packages.</p><p>Entering Industry Verticals: Run industry application workshops to validate professional workflows.</p><p>Connecting Across Cities: Join AI Jam tracks, themed challenges, and local offline experiences.</p><p>Campus &amp; Talent Programs: Co-build curricula, practical bootcamps, and themed innovation sprints.</p><p>Long-Term Ecosystem Co-Building: Combine physical OPC hubs, industry tracks, and community assets.</p><p>Start the conversation with 5 essentials: Target Audience, Core Challenge, Desired Outcomes, Timeline, and Budget &amp; Resources.</p>",
+      "part": "III. Partnership Packages",
+      "group": "Collaboration Options"
+    },
+    "contact": {
+      "title": "Thank You — Let's Collaborate",
+      "html": "",
+      "part": "IV. Partnership & Contact",
+      "group": "Partners & Contact"
+    },
+    "study-model": {
+      "title": "8 PM Live Study | Format & Curriculum Matrix",
+      "part": "II. Case Studies & Programs",
+      "group": "1. Flagship Content & Event IPs",
+      "html": "<p>Topic curation, live speaker demos, interactive Q&amp;A, and archived replay notes—turning every session into reusable learning assets.</p><p>As of November 15, 2026, the Lark archive indexes 457 dated co-study sessions, including 408 with replay links. The interactive window on the left previews synced categories and episodes.</p><p>Columns &amp; Series: Future Silicon World, LuYan Roadshow, AI Product Pioneers, Agent Talk, GEO Open Class, Miaoda Time, Anker AI Panorama, AIPO Campus Study, AI Bootcamp, Mini Camp, ComfyUI Study, Prompt Flash Study, AI Music Study, and Brand Product Specials.</p><p>Topic Tags: Agent, AI Video, AI Coding, General, AI Image, PROMPT, Future Silicon World, OpenClaw, Base / Tables, Anker Enterprise AI, MCP, AI Basics, AI Models, GEO, Lark CLI, Mini Camp, AI Music, AIPO, AI Learning, AI Gaming, AI Creation, AI Podcast, AI Education, GEO Open Class, AI Product Pioneers, JVS Claw, AI 3D, AI News, AI Avatars, AI Bootcamp, AI Short Drama, Youth AI Gala, Lark Base, AI Contests, APP, AI Creator Media, ComfyUI, and Nami AI.</p><p>Scroll inside the embedded window on the left to browse live sessions (static screenshot used for print).</p><p>Source: <a href=\"https://waytoagi.feishu.cn/wiki/UKqNw8Un0iaCsXkECfCcNkl0nGc?table=tbliNls1Wi1mV6bY&amp;view=vewcZAYD0u\" target=\"_blank\" rel=\"noopener\">8 PM Live Study Lark Archive</a></p>"
+    },
+    "study-cases": {
+      "title": "8 PM Live Study | Brand Special Livestreams",
+      "part": "II. Case Studies & Programs",
+      "group": "1. Flagship Content & Event IPs",
+      "html": "<h3>Douyin AI Night School · AI Breakthrough Series</h3><p>7 hands-on sessions organizing instructors, livestreams, and notes to teach AI collaboration and creation.</p><h3>SenseTime · SenseNova-Skills</h3><p>4 core office skills: algorithm researchers demonstrated image generation, slide decks, data analysis, and industry reports.</p><h3>YouMind · Product Craft &amp; Creation</h3><p>Founder and product team shared v1.0, Skills, and real mobile &amp; desktop workflows.</p><h3>AWS · Amazon Q Developer</h3><p>Build creative projects with AI: from onboarding to live development of submittable project ideas.</p><h3>Alibaba Cloud Bailian · CNY Marketing Lab</h3><p>Video, voice, and copywriting: step-by-step templates and workflows enabling end-to-end campaign creation.</p><h3>Tencent Hunyuan 3D · Zodiac Penguin × Hunyuan 3D</h3><p>Joint product and engineering Q&amp;A walking through competition briefs and showcases to help creators submit.</p><h3>Anker Innovations · AI Is Reshaping You</h3><p>6-part AI Panorama series where enterprise practitioners unpacked R&amp;D, organization, data, and AI hardware.</p><h3>Zhipu AI · BigModel Study Camp</h3><p>WeChat AI assistant lab building knowledge bots with multi-Agent workflows and audio-video interaction.</p><p>Livestream &amp; Co-Study Partners: Douyin, SenseTime, YouMind, Coze, Alibaba Cloud, Qwen, Tencent Hunyuan, Baidu, Anker Innovations, TRAE, Lark, Volcano Engine, AWS, Zhipu AI, ListenHub, MiniMax, Liblib / LibTV, and MyShell.</p>"
+    },
+    "talent-creators": {
+      "title": "1,000+ Super Creators",
+      "part": "II. Case Studies & Programs",
+      "group": "1. Flagship Content & Event IPs",
+      "html": "<p>Visual design, film &amp; video, gaming, music, and content creation.</p><p>Featured Creators &amp; Co-Builders: Guizang (AIGC Weekly), Xiaoqi, Xiaohu, Ye Pusa, Cyber Zen, Hanqing, Majic, Web3 Castle in the Sky, Ragnar, Haixin, Awen, Sansi, INDIGO TALK, Chen Caimao, Baima Shaonian, Tangtuanzhu, Ruitongxue, Tang Baiwan, Dianzi Jiu, OU Ye🥥Dong, and orange.</p>"
+    },
+    "talent-developers": {
+      "title": "1,000+ Developers",
+      "part": "II. Case Studies & Programs",
+      "group": "1. Flagship Content & Event IPs",
+      "html": "<p>Open-source products, AI applications, Agents, AI hardware, and workflows.</p><p>Selected community co-builders and guest speakers compiled from Lark records:</p><p>Tw93: Open-source tool creator and Future Silicon World guest speaker.</p><p>Qiaomu: Passionate sharer and organizer of high-signal AI communities.</p><p>lxfater (Tiechuiren): Indie developer and open-source project creator.</p><p>Luo Lei: Frontend engineer and AI developer.</p><p>TT Wang: Indie developer and AI Agent architect.</p><p>Yunzhong Jiangshu: AI algorithm engineer and creator of LangGPT.</p><p>Indie Hacker: Three 10+ year founders and creators of Podwise.</p><p>Colin: ComfyUI developer and designer.</p><p>ZHO: Architect and ComfyUI workflow designer.</p><p>Snap: ComfyUI workflow designer.</p><p>Guo Youmeng: ComfyUI designer and co-study instructor.</p><p>Rui: ComfyUI designer.</p>"
+    },
+    "project-calendar": {
+      "title": "Annual Co-Creation Calendar",
+      "part": "II. Case Studies & Programs",
+      "group": "2. Community Co-Creation Projects",
+      "html": "<p>Curating community AI artworks into a single yearly calendar so every day features a piece of shared creative inspiration.</p><h3>Production Workflow</h3><p>1. Open Call: Solicit AI visual artworks from the community themed around calendar dates.</p><p>2. Date Matching: Coordinate submissions by date preference and order so every work claims its own day.</p><p>3. Curation &amp; Layout: Co-builders review page by page, iterate, and complete unified print layout.</p><p>4. Print &amp; Daily Sharing: Produce physical and digital editions amplified through daily check-ins and shares.</p><p>Participants: 389 featured co-creating artists in 2025. Visuals: 2025 printed edition photo and 2027 open call key visual.</p>"
+    },
+    "hackathon-cases": {
+      "title": "Competition Case | Viral Short Drama",
+      "part": "II. Case Studies & Programs",
+      "group": "1. Flagship Content & Event IPs",
+      "html": "<h3>Viral AI Short Drama Competition</h3><p>WaytoAGI's \"Viral Opening Project\" AI Short Film Competition, co-hosted with AniShort, focused on AI short films and episodic series—integrating tool credits, mentor livestreams, online teaming, and offline meetups in Beijing and Chengdu.</p><p>RMB 200,000 prize pool, 5 creative tracks, and 6 weekly jury rounds.</p><p>Scale: 3,000+ registered teams and individuals, with 3,000+ competition entries collected.</p><p>Featured Award-Winning Covers: Ming Compass Bureau, Money Dream, Backrooms Property Management, Dawn of Rockhold, Butterfly Girl: Face to Fate, Coming of Age, Lilies After the Funeral, Companionship, Above the Embers, The Substitute Princess Is a War God, Badge Reboot, Strange Tales Reimagined: Xiaoqian, Ferryman No. 7, Looking Down, No Flying Allowed, The Last Lap, Uh-Oh, The Reset, Yesterday, The Last True Dragon, Dragon Across a Millennium, Lady Geng, Fish and Rain, Illuminating the Mortal World, Iron Gentleman, When the Rain Stops, There Was a Door, I Am Your Grandma, The Human Protection Act, and Frozen Road Home.</p>"
+    },
+    "jam-cases-1024": {
+      "title": "AI Jam | 1024 National Edition",
+      "part": "II. Case Studies & Programs",
+      "group": "1. Flagship Content & Event IPs",
+      "html": "<p>Host Cities Nationwide: 42.</p><p>Verified Participants: 1,625. Valid Submissions: 910. National Partners: 8.</p><p>Sponsors &amp; Partners: WorkBuddy, McDonald's, Yuanbao Search, Doubao Work, OpenDev, toklens, JD.com, and Beijing Boguan Xinzhi.</p><p>Total prize pool valued at over RMB 4M, covering cash, compute credits, memberships, and hardware rewards.</p>"
+    },
+    "hackathon-anker-case": {
+      "title": "Competition Case | Anker Challenge",
+      "part": "II. Case Studies & Programs",
+      "group": "1. Flagship Content & Event IPs",
+      "html": "<h3>Anker Hackathon Challenge</h3><p>Anker's inaugural AI Hackathon focused on smart recording, smart security, charging &amp; energy storage, and intelligent services. Community partnership delivered targeted recruiting, brief walk-throughs, live co-study, and top project showcases.</p><p>235 community registrations, 10 community finalists, and 4 real business tracks.</p>"
+    },
+    "jam-brand-cases": {
+      "title": "AI Jam | Brand Special Editions",
+      "part": "II. Case Studies & Programs",
+      "group": "1. Flagship Content & Event IPs",
+      "html": "<h3>Codex Rapid Maker Jam</h3><p>Integrated Coze account giveaways and brand visibility into check-in and interactive moments as participants built and showcased Codex creations in 90 minutes. Brand tag: Coze.</p><h3>OpenClaw Lobster District</h3><p>Connected 40+ domestic cities and 5 overseas hubs with OpenClaw setup sessions, Skill challenges, and live roadshows. Brand tag: Tongyi Wanxiang.</p><h3>Miaoda Creative AI Build Jam</h3><p>Sponsored by Baidu Miaoda credits across 30+ cities, where builders created personal homepages and inventive AI apps followed by demos, submissions, and raffles. Brand tag: Baidu Miaoda.</p>"
+    },
+    "opc-camp-case": {
+      "title": "Venture Incubation | OPC Creator Camp",
+      "html": "<p>WaytoAGI Mini Camp Season 2 — OPC Creator Camp, co-hosted by WaytoAGI and Enter.pro from April 13–26, 2026. Centered on the Enter.pro development platform with 3 live workshops and an online hackathon helping learners launch real products.</p><p>6 Officially Announced Winning Projects: DreamAI Interactive Film &amp; Game Studio, Rice Radar, AI Comic-Drama Asset Hub, SuChao Web Edition, OPC Buddy, and Between the Lines.</p>",
+      "part": "II. Case Studies & Programs",
+      "group": "1. Flagship Content & Event IPs"
+    },
+    "media-phoenix-case": {
+      "title": "Co-Curated Media Event | Phoenix Art",
+      "html": "<p>January 12, 2025, 11F Phoenix Center, Beijing. WaytoAGI partnered with Phoenix Center, Phoenix Art, and Prof. Victoria Lu to curate an offline AI Curator experiential workshop. Over 50 attendees and 10+ special guests explored AI masterpiece style recognition and custom stylized collectible creation on-site.</p>",
+      "part": "II. Case Studies & Programs",
+      "group": "1. Flagship Content & Event IPs"
+    },
+    "media-bjd-case": {
+      "title": "Co-Curated Media Campaign | Beijing Daily",
+      "html": "<p>Hosted by Beijing Daily Mobile Media and co-organized by WaytoAGI. Per partner project records, the campaign collected 2,496 entries (2,146 approved), reached 130M+ total impressions, earned organic coverage from 100+ authoritative media outlets, and generated 1,200+ articles and showcases. WaytoAGI also partnered with Beijing Youth Media and Yi Media to secure public lightbox displays for winning works along Beijing Subway Line 4 and the Daxing Line.</p>",
+      "part": "II. Case Studies & Programs",
+      "group": "1. Flagship Content & Event IPs"
+    },
+    "hackathon-stepx-case": {
+      "title": "StepFun STEPX Neo Maker Program",
+      "html": "<p>August 15–16, 2026 at Chengdu Kemeng OPC Community. WaytoAGI and StepFun co-hosted the STEPX Neo Maker Program Chengdu closed-door sprint focused on Agent development for real smart-device scenarios.</p><p>Recap metrics: 50+ on-site participants formed 19 teams for a 1.5-day sprint, culminating in live demos and 10 on-site awards with end-to-end StepFun engineering support.</p>",
+      "part": "II. Case Studies & Programs",
+      "group": "1. Flagship Content & Event IPs"
+    },
+    "media-xuexi-case": {
+      "title": "Media Ecosystem Partnership · Xuexi Qiangguo",
+      "part": "II. Case Studies & Programs",
+      "group": "1. Flagship Content & Event IPs",
+      "html": "<p>On December 23, 2025, the \"Smart China\" Xuexi Qiangguo AI Channel launch ceremony was held in Beijing, where WaytoAGI officially became an AI Channel ecosystem partner.</p><p>Community founder AJ (Sun Ge) spoke in the \"AI Ecosystem &amp; Open-Source Community\" session on \"Advancing Accessible AI Knowledge Through Open-Source Spirit\", sharing the community's model of co-building, co-learning, co-exploring, co-practicing, and co-creating.</p><p>The partnership brings community-tested learning resources, methods, and co-creation culture onto a national platform to accelerate accessible AI education.</p><p><a href=\"https://mp.weixin.qq.com/s/xLeAwiX78pVCxklLhGFWIA\" target=\"_blank\" rel=\"noopener\">Original Release: WaytoAGI Strategic AI Ecosystem Partnership with Xuexi Qiangguo</a></p>"
+    }
+  }
+}
