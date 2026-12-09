@@ -2,6 +2,14 @@
   "created_at": "20261109-133418",
   "slides": 49,
   "entry": "index.html",
+  "locales": [
+    "zh-CN",
+    "ko"
+  ],
+  "entries": {
+    "zh-CN": "index.html",
+    "ko": "ko/index.html"
+  },
   "files": [
     {
       "path": "assets/aipo-roadshow.jpg",
@@ -126,6 +134,10 @@
     {
       "path": "assets/campus/logos/uni-28.svg",
       "sha256": "1f4228df795afdde1f27b9329bf5fa941c83be98cb90f87fecca477fa4d7ef17"
+    },
+    {
+      "path": "assets/campus/ruc-course-map-ko.svg",
+      "sha256": "0d337862c4d400558a73bb549d96bfdf6a8b31318e464232de9c43466e5ed26b"
     },
     {
       "path": "assets/campus/ruc-course-map.svg",
@@ -282,6 +294,10 @@
     {
       "path": "assets/curated/pku-original.jpg",
       "sha256": "597eb7849a124514a388a91e28de528d3b16a2a2afde3ae6c10703a0bfc9d728"
+    },
+    {
+      "path": "assets/curated/qianwen-community-test-scores-ko.svg",
+      "sha256": "11361ce2c5e1079881e7baf8be59579eac4685fd4140bd4f6db2d669329e026b"
     },
     {
       "path": "assets/curated/qianwen-community-test-scores.png",
@@ -590,6 +606,10 @@
     {
       "path": "assets/lipu-concert-live.png",
       "sha256": "61a4873e3008dca1240a83b1c859df37b407501032823352a1bb88bf70d2cb90"
+    },
+    {
+      "path": "assets/maps/tinder-yunnan-route-ko.svg",
+      "sha256": "73929fa9a85666ceb3bdb73e3b8676affc9af6ba9604443d27f792faab984e83"
     },
     {
       "path": "assets/maps/tinder-yunnan-route.svg",
@@ -917,15 +937,19 @@
     },
     {
       "path": "index.html",
-      "sha256": "63fc978882e2192147569cf90b7e7bdc041b916685793b972a96f74574837613"
+      "sha256": "73975a6013f9f523b8c6d2dc60da1d7ccc1b324a9872e0e914a7855c44701e38"
+    },
+    {
+      "path": "ko/index.html",
+      "sha256": "4b71bc8038a2f28af85cf1021589dac8a9dab872240df92658ad0bafc2f6c5f9"
     },
     {
       "path": "slides-v4.css",
-      "sha256": "0925af471a37e2efb8aa14da8f1f383f4b11ea7187b7abe06cfef5ed8d387355"
+      "sha256": "facc9d110b3af7bc35ca07e0516dd71a29c475e85a1e1bcc9aa9034d6267774c"
     },
     {
       "path": "slides-v4.js",
-      "sha256": "1f1465f2b2dfd524454d3b08d4b22ceb50c1408678dfe93c6169f7926e598c40"
+      "sha256": "beef45bb5b9738e19f8024a207a80a0bad80d105fb666795b7d50d09341ceebb"
     }
   ]
 }
