@@ -1,10 +1,21 @@
-WaytoAGI 品牌合作介绍 · 静态部署包
+WaytoAGI 品牌合作介绍 · 多语言静态部署包
 
-当前版本：49页。
-入口文件：index.html。
+当前版本：49页 × 4 语种（简体中文 / English / 日本語 / 한국어）。
+入口文件：
+- 简体中文（默认）：index.html（对应 /partnership/）
+- English：en/index.html（对应 /partnership/en/）
+- 日本語：ja/index.html（对应 /partnership/ja/）
+- 한국어：ko/index.html（对应 /partnership/ko/）
 
-部署：将本文件夹内全部内容上传至静态网站空间，保持目录结构即可。
-本地查看：直接打开 index.html，或在本目录运行 python3 -m http.server 8080。
+多语言说明：
+- 四个语种共享根目录的 assets/、brand/、slides-v4.css、slides-v4.js（子目录入口使用相对路径 ../ 引用），无需重复拷贝大体积媒体资源。
+- 支持页内切换语言并保持当前幻灯片页码（hash），同时支持 ?lang=zh|en|ja|ko 参数跳转到对应语种入口。
+- 含中文文字的矢量图示与评分表已生成对应的英/日/韩 SVG（assets/campus/ruc-course-map-{en,ja,ko}.svg、assets/maps/tinder-yunnan-route-{en,ja,ko}.svg、assets/curated/qianwen-community-test-scores-{en,ja,ko}.svg）。
+
+部署：将正式站点文件（index.html、en/、ja/、ko/、slides-v4.css、slides-v4.js、assets/、brand/）保持目录结构上传至静态网站空间即可；i18n/ 与 scripts/ 为构建和校验源码，部署时可排除。
+本地查看：在本目录运行 python3 -m http.server 8080，然后访问 http://127.0.0.1:8080/（及 /en/、/ja/、/ko/）。
 晚8点共学等外部网页嵌入需要联网。
 
-包含当前正式页面、样式、脚本、图片、字体和相关素材；未打包历史备份与内部研究资料。
+构建与校验（本地开发）：
+- 重新生成 en/ja/ko 页面、本地化 SVG 并同步 CSS/JS 缓存 hash：python3 scripts/build_i18n.py --update-manifest
+- 运行静态兼容性检查与 4 语种 × 49 页 Playwright 自动化巡检：uv run --with playwright python3 scripts/verify_i18n.py

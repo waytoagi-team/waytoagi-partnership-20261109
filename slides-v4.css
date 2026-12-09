@@ -2034,7 +2034,156 @@ dialog{border:1px solid var(--line);padding:26px 32px;color:var(--ink);font-fami
 :lang(en) .sheet{overflow-wrap:break-word}
 :lang(ja) .sheet{line-break:strict;overflow-wrap:anywhere}
 :lang(ko) .sheet{word-break:keep-all;overflow-wrap:break-word}
-:lang(ko) .stepx-case-page .sx-title{font-size:48px;margin-bottom:16px}
-:lang(ko) .stepx-case-page .sheet{padding-bottom:28px}
-:lang(ko) .stepx-case-page p{line-height:1.45}
+
+/* Slide 02 (scale): 4-column equal direction blocks for longer EN/JA/KO labels */
+:lang(en) .community-editorial-page .overview-directions,
+:lang(ja) .community-editorial-page .overview-directions,
+:lang(ko) .community-editorial-page .overview-directions{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;align-items:stretch}
+:lang(en) .community-editorial-page .overview-directions>div,
+:lang(ja) .community-editorial-page .overview-directions>div,
+:lang(ko) .community-editorial-page .overview-directions>div{align-items:stretch;min-width:0}
+:lang(en) .community-editorial-page .overview-directions h3{font-size:23px;line-height:1.18;padding:8px 14px;white-space:normal;flex:1;min-height:66px;display:flex;align-items:center}
+:lang(ja) .community-editorial-page .overview-directions h3{font-size:22px;line-height:1.22;padding:8px 14px;white-space:normal;flex:1;min-height:66px;display:flex;align-items:center}
+:lang(ko) .community-editorial-page .overview-directions h3{font-size:26px;line-height:1.2;padding:8px 14px;white-space:normal;flex:1;min-height:66px;display:flex;align-items:center}
+
+/* Slide 04 (ecosystem-map): crisp rail pills & balanced mosaic block headings */
+:lang(en) .em-network-nodes>span,
+:lang(ja) .em-network-nodes>span,
+:lang(ko) .em-network-nodes>span{font-size:15.5px;padding:0 8px;gap:6px}
+:lang(en) .em-network-mosaic-wrap .em-block h3,
+:lang(ja) .em-network-mosaic-wrap .em-block h3{font-size:31px;line-height:1.18;letter-spacing:-.5px}
+:lang(ko) .em-network-mosaic-wrap .em-block h3{font-size:32px;line-height:1.2;letter-spacing:-.5px}
+:lang(en) .em-core>h3,:lang(ja) .em-core>h3,:lang(ko) .em-core>h3{font-size:37px;line-height:1.18}
+
+/* Slide 07 (evaluation-service): wrap model titles cleanly */
+:lang(en) .evaluation-service-horizontal .ev-models h3,
+:lang(ja) .evaluation-service-horizontal .ev-models h3,
+:lang(ko) .evaluation-service-horizontal .ev-models h3{font-size:20px;line-height:1.25;white-space:normal;letter-spacing:-.3px}
+:lang(en) .evaluation-service-horizontal .ev-models p{font-size:16px;line-height:1.48;margin-top:12px}
+
+/* Slide 09 (hackathon-events): clean captions & card headings */
+:lang(en) .ht-types figcaption,
+:lang(ja) .ht-types figcaption,
+:lang(ko) .ht-types figcaption{font-size:14px;line-height:1.3;white-space:normal}
+:lang(en) .ht-types h3{font-size:22px;min-height:56px}
+
+/* Slide 10 (hackathon-cases): keep summary & 5 metrics comfortably inside 900px */
+:lang(en) #hackathon-cases .drama-official-name{font-size:19px;line-height:1.35;margin:12px 0}
+:lang(en) #hackathon-cases .drama-case-summary{font-size:18px;line-height:1.48}
+:lang(en) #hackathon-cases.drama-awards-wall-page .hc-metrics{margin-top:16px;padding-top:14px}
+:lang(en) #hackathon-cases.drama-awards-wall-page .hc-metrics strong{font-size:56px}
+:lang(en) #hackathon-cases.drama-awards-wall-page .hc-metrics span{font-size:17px;margin-top:6px}
+
+/* Slide 12 (hackathon-stepx-case): prevent bottom escape on longer EN/JA copy */
+:lang(en) .stepx-case-page .sx-title,:lang(ja) .stepx-case-page .sx-title{margin:2px 0 22px}
+:lang(en) .stepx-case-page .sx-intro{font-size:19.5px;line-height:1.5;margin-top:15px}
+:lang(ja) .stepx-case-page .sx-intro{font-size:20.5px;line-height:1.55;margin-top:16px}
+:lang(en) .stepx-case-page .sx-tags,:lang(ja) .stepx-case-page .sx-tags{gap:10px;margin-top:18px}
+:lang(en) .stepx-case-page .sx-tags span,:lang(ja) .stepx-case-page .sx-tags span{font-size:18px;padding:9px 6px}
+:lang(en) .stepx-case-page .sx-results,:lang(ja) .stepx-case-page .sx-results{margin-top:20px;padding-top:16px}
+:lang(en) .stepx-case-page .sx-results strong,:lang(ja) .stepx-case-page .sx-results strong{font-size:62px}
+:lang(en) .stepx-case-page .sx-results span,:lang(ja) .stepx-case-page .sx-results span{font-size:19px}
+
+/* Slide 20 (opc-camp-case): keep winning projects & metrics comfortably inside 900px */
+:lang(en) #opc-camp-case .oc-kv,
+:lang(ja) #opc-camp-case .oc-kv,
+:lang(ko) #opc-camp-case .oc-kv{height:408px}
+:lang(en) #opc-camp-case .oc-copy h3,
+:lang(ja) #opc-camp-case .oc-copy h3,
+:lang(ko) #opc-camp-case .oc-copy h3{font-size:30px;line-height:1.3}
+:lang(en) #opc-camp-case .oc-copy>p,
+:lang(ja) #opc-camp-case .oc-copy>p,
+:lang(ko) #opc-camp-case .oc-copy>p{font-size:19.5px;line-height:1.5;margin-top:12px}
+:lang(en) #opc-camp-case .oc-steps,
+:lang(ja) #opc-camp-case .oc-steps,
+:lang(ko) #opc-camp-case .oc-steps{gap:13px;margin-top:18px}
+:lang(en) #opc-camp-case .oc-steps>div,
+:lang(ja) #opc-camp-case .oc-steps>div,
+:lang(ko) #opc-camp-case .oc-steps>div{font-size:19.5px}
+:lang(en) #opc-camp-case .oc-results,
+:lang(ja) #opc-camp-case .oc-results,
+:lang(ko) #opc-camp-case .oc-results{margin-top:18px;padding-top:16px}
+:lang(en) #opc-camp-case .oc-projects p,
+:lang(ja) #opc-camp-case .oc-projects p,
+:lang(ko) #opc-camp-case .oc-projects p{font-size:18.5px;line-height:1.48}
+
+/* Slide 27-28 (talent-creators / developers): legible full names without ellipsis */
+:lang(en) .talent-gallery-creators .talent-profile-grid figcaption,
+:lang(en) .talent-gallery-developers .talent-profile-grid figcaption{font-size:15.5px;padding:7px 9px}
+:lang(ja) .talent-gallery-creators .talent-profile-grid figcaption,
+:lang(ko) .talent-gallery-creators .talent-profile-grid figcaption{font-size:18px;padding:8px 9px}
+
+/* Slide 29 (speaker-network): let bio & topic wrap cleanly across 2 lines */
+:lang(en) .speaker-network-page .speaker-grid,
+:lang(ja) .speaker-network-page .speaker-grid,
+:lang(ko) .speaker-network-page .speaker-grid{gap:16px 20px}
+:lang(ja) .speaker-network-page .speaker-visual>div>b{font-size:12px;max-width:86px;padding:4px 4px;line-height:1.25}
+:lang(en) .speaker-network-page .speaker-profile>h3,
+:lang(ja) .speaker-network-page .speaker-profile>h3,
+:lang(ko) .speaker-network-page .speaker-profile>h3{font-size:23px;margin-top:10px}
+:lang(en) .speaker-network-page .speaker-bio,
+:lang(ja) .speaker-network-page .speaker-bio,
+:lang(ko) .speaker-network-page .speaker-bio{font-size:15px;line-height:1.38;margin-top:6px;min-height:42px}
+:lang(en) .speaker-network-page .speaker-topic,
+:lang(ja) .speaker-network-page .speaker-topic,
+:lang(ko) .speaker-network-page .speaker-topic{font-size:14px;line-height:1.36;margin-top:5px;white-space:normal;overflow:visible;text-overflow:clip}
+
+/* Slide 30 (media-matrix): override high-specificity mm-black 50px heading & fit 6 columns */
+:lang(en) .media-matrix-page .mm-platform h3,
+:lang(ja) .media-matrix-page .mm-platform h3,
+:lang(ko) .media-matrix-page .mm-platform h3{font-size:19.5px;line-height:1.22;letter-spacing:-.4px;white-space:normal}
+:lang(en) .media-matrix-page .mm-platform.mm-black.mm-matrix-accounts h3,
+:lang(ja) .media-matrix-page .mm-platform.mm-black.mm-matrix-accounts h3,
+:lang(ko) .media-matrix-page .mm-platform.mm-black.mm-matrix-accounts h3{font-size:20px;line-height:1.25;white-space:normal}
+:lang(en) .media-matrix-page .mm-row-label h3{font-size:22px}
+:lang(ja) .media-matrix-page .mm-row-label h3{font-size:20px}
+:lang(ko) .media-matrix-page .mm-row-label h3{font-size:21px}
+:lang(ja) .media-matrix-page .mm-follower-count{flex-wrap:nowrap;gap:4px}
+:lang(ja) .media-matrix-page .mm-follower-count strong{font-size:32px;white-space:nowrap}
+:lang(ja) .media-matrix-page .mm-follower-count span{font-size:11px;white-space:nowrap}
+:lang(ko) .media-matrix-page .mm-follower-count{flex-wrap:nowrap;gap:4px}
+:lang(ko) .media-matrix-page .mm-follower-count strong{white-space:nowrap}
+:lang(ko) .media-matrix-page .mm-follower-count span{white-space:nowrap}
+:lang(en) .media-matrix-page .mm-community-counts strong{font-size:44px}
+:lang(en) .media-matrix-page .mm-community-counts small{font-size:18px}
+
+/* Slide 32 (recognition): fit translated Xinhua headlines comfortably */
+:lang(en) .recognition-reports-page .sheet{padding-bottom:42px}
+:lang(en) .report-pair h3{font-size:25px;line-height:1.28;margin:10px 0 14px;min-height:66px}
+:lang(en) .report-pair article>p{font-size:18px;line-height:1.45}
+:lang(en) .report-takeaway h4{font-size:20px}
+
+/* Slide 39 (education): keep left column heading cleanly within column */
+:lang(en) .edu-industry-intro h2{font-size:54px;letter-spacing:-1.5px}
+:lang(en) .edu-industry-intro h2 span{font-size:40px;letter-spacing:-1px;white-space:normal;line-height:1.15}
+:lang(en) .edu-industry-intro>p{font-size:21px;line-height:1.55;margin-top:24px}
+:lang(en) .edu-overview-keywords span{font-size:20px}
+:lang(en) .edu-industry-main-stat strong{font-size:54px}
+:lang(en) .edu-overview-school-stats strong{font-size:44px}
+:lang(en) .edu-overview-school-stats small{font-size:19px}
+
+/* Slides 41-45 (edu-single-case): crisp breathing room above step row */
+:lang(en) .edu-single-panel,
+:lang(ja) .edu-single-panel,
+:lang(ko) .edu-single-panel{gap:20px;padding:24px 30px 22px}
+:lang(en) .edu-single-copy>h3{font-size:33px;line-height:1.24;margin-top:16px}
+:lang(ja) .edu-single-copy>h3{font-size:32px;line-height:1.28;margin-top:16px}
+:lang(en) .edu-single-copy>p{font-size:20px;line-height:1.52;margin-top:14px}
+:lang(en) .edu-single-copy>strong{font-size:19px;line-height:1.42;margin-top:14px}
+:lang(en) .edu-single-flow h3{font-size:24px;margin:10px 0 6px}
+:lang(en) .edu-single-flow p{font-size:17px;line-height:1.42}
+
+/* Slide 47 (cooperation-goals): wider left tag column for single-line EN labels */
+:lang(en) .goal-menu>a{grid-template-columns:126px 1fr}
+:lang(ja) .goal-menu>a>strong,:lang(ko) .goal-menu>a>strong{font-size:23px}
+
+/* Slide 48 (contact): fit localized names & headings cleanly */
+:lang(en) .closing-page .contact-block,
+:lang(ja) .closing-page .contact-block,
+:lang(ko) .closing-page .contact-block{grid-template-columns:280px 1fr}
+:lang(ja) .closing-page .contact-block strong,
+:lang(ko) .closing-page .contact-block strong{font-size:40px}
+:lang(ja) .closing-grid h2{font-size:62px;line-height:1.3}
+:lang(ko) .closing-grid h2{font-size:68px;line-height:1.3}
+
 

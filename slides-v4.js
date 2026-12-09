@@ -1,5 +1,5 @@
 'use strict';
-const LANG_ALIAS={zh:'zh','zh-cn':'zh','zh-hans':'zh',cn:'zh',ko:'ko',kr:'ko','ko-kr':'ko'};
+const LANG_ALIAS={zh:'zh','zh-cn':'zh','zh-hans':'zh',cn:'zh',en:'en','en-us':'en','en-gb':'en',ja:'ja',jp:'ja','ja-jp':'ja',ko:'ko',kr:'ko','ko-kr':'ko'};
 const currentLang=(document.documentElement.dataset.lang||'zh').toLowerCase();
 const assetBase=document.documentElement.dataset.assetBase||'';
 const UI_STRINGS={
