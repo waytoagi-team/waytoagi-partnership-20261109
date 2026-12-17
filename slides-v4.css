@@ -1286,7 +1286,7 @@ dialog{border:1px solid var(--line);padding:26px 32px;color:var(--ink);font-fami
 .aipo-two-editions .aipo-edition-grid figure{height:205px}
 .aipo-two-editions .aipo-shared-path{margin-top:24px}
 
-.closing-page .contact-block{grid-template-columns:230px 1fr}
+.closing-page .contact-block{grid-template-columns:max-content 1fr;column-gap:80px}
 .closing-page .contact-block strong{white-space:nowrap}
 
 /* 2026-11 image refresh: original KVs and single event photographs. */
@@ -2178,9 +2178,6 @@ dialog{border:1px solid var(--line);padding:26px 32px;color:var(--ink);font-fami
 :lang(ja) .goal-menu>a>strong,:lang(ko) .goal-menu>a>strong{font-size:23px}
 
 /* Slide 48 (contact): fit localized names & headings cleanly */
-:lang(en) .closing-page .contact-block,
-:lang(ja) .closing-page .contact-block,
-:lang(ko) .closing-page .contact-block{grid-template-columns:280px 1fr}
 :lang(ja) .closing-page .contact-block strong,
 :lang(ko) .closing-page .contact-block strong{font-size:40px}
 :lang(ja) .closing-grid h2{font-size:62px;line-height:1.3}
