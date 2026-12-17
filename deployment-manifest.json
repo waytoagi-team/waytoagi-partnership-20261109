@@ -965,23 +965,23 @@
     },
     {
       "path": "en/index.html",
-      "sha256": "a75aae3e4b9ed6a034443339630bf9573e07cb430144ffea4516c464528467df"
+      "sha256": "85813a4c9124a6c846088833750104c02aebe42575040157965d6183dab11361"
     },
     {
       "path": "index.html",
-      "sha256": "2dfe6150cf77b3a3be7f9674866b0c8348ddd00ef87733d9774c9370f7daf210"
+      "sha256": "d9415e9bf03ad14879f533b4ad9f36a018e92772b61784f25165af139e20c840"
     },
     {
       "path": "ja/index.html",
-      "sha256": "4b4dc6f574481906a17c4e20985d9734a8262a3c55716db5cab321c6d67d3280"
+      "sha256": "7ed726608d4f6d148bb610063f4caad88ed93548a0e70dbed5ab68cc054a6a56"
     },
     {
       "path": "ko/index.html",
-      "sha256": "98df9d4fc29e3d6edfcc92c74120e72801fb2ab41324d9251c40f5c12ba273ae"
+      "sha256": "7c1bd3ebe6007b98ecedebfc0153eeb6a8d9992828674052c855fa31fb981697"
     },
     {
       "path": "slides-v4.css",
-      "sha256": "a4430c7bf607e205d8f8e0144df9ad4fa05ac504272ccc9238516e507cd3aba1"
+      "sha256": "b841b63372e2a297e2f73ce23a4e297457f6850ab771797a9d23ce7133f4a38f"
     },
     {
       "path": "slides-v4.js",
