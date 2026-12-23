@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify static integrity, waytoagi-static-pages compatibility, and 4x49 Playwright layout/E2E."""
+"""Verify static integrity, waytoagi-static-pages compatibility, and 4x50 Playwright layout/E2E."""
 from __future__ import annotations
 
 import argparse
@@ -170,14 +170,19 @@ def run_static_checks() -> list[str]:
         if f"slides-v4.js?v={js_hash}" not in html_text:
             errors.append(f"{info['file']}: stale JS cache-bust hash")
 
+        # The media dialog constructs these URLs only after a click.
+        for name in re.findall(r'data-jy-(?:video|image)="([^"]+)"', html_text):
+            if f"assets/jianying/{name}" not in pub_files:
+                errors.append(f"{info['file']}: missing Jianying media file {name}")
+
         # Validate #deck-content JSON
         m_json = re.search(r'<script id="deck-content" type="application/json">(.*?)</script>', html_text, re.S)
         if not m_json:
             errors.append(f"{info['file']}: missing #deck-content JSON")
         else:
             meta = json.loads(m_json.group(1))
-            if len(meta) != 49:
-                errors.append(f"{info['file']}: expected 49 deck_content entries, found {len(meta)}")
+            if len(meta) != 50:
+                errors.append(f"{info['file']}: expected 50 deck_content entries, found {len(meta)}")
 
         # Language-specific leakage audit
         if code in ("en", "ko"):
@@ -333,13 +338,24 @@ LAYOUT_AUDIT_JS = r"""
     issues.push(`deck overlaps controls: deck.bottom=${Math.round(deckRect.bottom)} > ctrl.top=${Math.round(ctrlRect.top)}`);
   }
 
+  if (sid === 'hackathon-jianying-case') {
+    const bounds = s => slide.querySelector(s).getBoundingClientRect();
+    if (bounds('.jy-story').bottom > bounds('.jy-stats').top ||
+        bounds('.jy-media').bottom > bounds('.jy-stats').top) {
+      issues.push('Jianying content overlaps metrics');
+    }
+    if (bounds('.jy-heading h2').right > bounds('.jy-heading p').left ||
+        bounds('.jy-story h3 span').bottom > bounds('.jy-story > p').top + tol) {
+      issues.push('Jianying heading overlaps adjacent text');
+    }
+  }
   return { sid, issues: [...new Set(issues)] };
 }
 """
 
 KEY_SCREENSHOT_SLIDES = [
     "cover", "scale", "ecosystem-map", "community-business", "services",
-    "evaluation-service", "product-evaluation", "hackathon-cases", "hackathon-stepx-case",
+    "evaluation-service", "product-evaluation", "hackathon-jianying-case", "hackathon-cases", "hackathon-anker-case", "hackathon-stepx-case",
     "jam-cases-1024", "study-cases", "learning-practice", "opc-camp-case", "agi-builder",
     "speaker-network", "media-matrix", "recognition", "community-genes", "tinder",
     "education", "education-plan", "university-network", "cooperation-goals", "contact",
@@ -392,8 +408,8 @@ def run_playwright_checks(screenshot_dir: pathlib.Path | None = None, filter_lan
                 page.goto(url, wait_until="load")
                 page.evaluate("() => document.fonts.ready")
                 slide_ids: list[str] = page.evaluate("() => [...document.querySelectorAll('#deck > section.slide')].map(s => s.id)")
-                if len(slide_ids) != 49:
-                    errors.append(f"[{code}] expected 49 slides, got {len(slide_ids)}")
+                if len(slide_ids) != 50:
+                    errors.append(f"[{code}] expected 50 slides, got {len(slide_ids)}")
 
                 # Verify no forced redirect on initial load
                 if urlparse(page.url).path != info["url_path"]:
@@ -453,7 +469,7 @@ def run_playwright_checks(screenshot_dir: pathlib.Path | None = None, filter_lan
                 else:
                     report["e2e"].append(f"PASS redirect {query} -> {actual_path}#{expect_slide}")
 
-            # 2. Language switcher round-trip preserving current slide (#agi-builder, slide 21)
+            # 2. Language switcher round-trip preserving current slide (#agi-builder, slide 22)
             page.goto(f"{base}/partnership/#agi-builder", wait_until="load")
             for target_lang, expect_path in [
                 ("en", "/partnership/en/"),
@@ -466,7 +482,7 @@ def run_playwright_checks(screenshot_dir: pathlib.Path | None = None, filter_lan
                 active_id = page.evaluate("() => document.querySelector('.slide.active')?.id")
                 status_txt = page.locator("#page-status").inner_text().strip()
                 actual_path = urlparse(page.url).path
-                if actual_path != expect_path or active_id != "agi-builder" or status_txt != "21 / 49":
+                if actual_path != expect_path or active_id != "agi-builder" or status_txt != "22 / 50":
                     errors.append(
                         f"E2E lang-switch -> {target_lang}: got path={actual_path}, slide={active_id}, status={status_txt}"
                     )
@@ -477,8 +493,8 @@ def run_playwright_checks(screenshot_dir: pathlib.Path | None = None, filter_lan
             page.goto(f"{base}/partnership/en/#product-evaluation", wait_until="load")
             page.click("#overview")
             toc_count = page.locator("#toc-grid button").count()
-            if toc_count != 49:
-                errors.append(f"E2E EN TOC expected 49 items, got {toc_count}")
+            if toc_count != 50:
+                errors.append(f"E2E EN TOC expected 50 items, got {toc_count}")
             page.click('#toc-grid button[data-slide-target="education-plan"]')
             if page.evaluate("() => document.querySelector('.slide.active')?.id") != "education-plan":
                 errors.append("E2E EN TOC jump to education-plan failed")
@@ -548,7 +564,7 @@ def main() -> None:
 
     pw_errors: list[str] = []
     if not args.static_only:
-        print("Running Playwright 4x49 visual & E2E audit...")
+        print("Running Playwright 4x50 visual & E2E audit...")
         pw_errors, report = run_playwright_checks(args.screenshots, args.langs)
         print(f"Playwright audit: {len(pw_errors)} issues")
         for e in pw_errors[:60]:
