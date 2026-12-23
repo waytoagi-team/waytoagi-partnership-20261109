@@ -960,24 +960,28 @@
       "sha256": "e6d8fa83e6b3bd5211aa6a1d80affbf663b47fd6cdcb34bd94e3f0a0c26d43df"
     },
     {
+      "path": "brand/waytoagi-original-light.svg",
+      "sha256": "eb7cef5cdd2a92d7b174b7a247f88d5684ca12a28ce8b7df5945e2874f11b522"
+    },
+    {
       "path": "brand/wordmark.svg",
       "sha256": "91c1bcc2340772727bbb3a0587ce941b95bd0166c68b19912b50fa4a3b318ddc"
     },
     {
       "path": "en/index.html",
-      "sha256": "85813a4c9124a6c846088833750104c02aebe42575040157965d6183dab11361"
+      "sha256": "2954031fa1945fd72958e28774e62da4c00a746cd4bd1322545c28e71836ce58"
     },
     {
       "path": "index.html",
-      "sha256": "d9415e9bf03ad14879f533b4ad9f36a018e92772b61784f25165af139e20c840"
+      "sha256": "f348b962b1fba514834a0b63d085d7269aecce6c7958ca2b163dcb7fd7855282"
     },
     {
       "path": "ja/index.html",
-      "sha256": "7ed726608d4f6d148bb610063f4caad88ed93548a0e70dbed5ab68cc054a6a56"
+      "sha256": "6f9466381895eebbb9e7e25d5ea5565daa87cdffd78dee371676eda19fcf6787"
     },
     {
       "path": "ko/index.html",
-      "sha256": "7c1bd3ebe6007b98ecedebfc0153eeb6a8d9992828674052c855fa31fb981697"
+      "sha256": "df8b8b94e3235b96ecc5e9a545b6fa521ef2a78aee518f9be8746031d0dc4d9d"
     },
     {
       "path": "slides-v4.css",
