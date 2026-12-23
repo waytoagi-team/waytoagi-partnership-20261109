@@ -578,7 +578,7 @@ def build_locale(lang: str, css_hash: str, js_hash: str) -> None:
                     sub.set_attr("aria-label", esc_attr(chrome[aria_key]))
                     sub.set_inner_html(esc_xml(chrome["close_btn"]))
 
-    # 5. Translate all 49 slides strictly
+    # 5. Translate all slides strictly
     common_attrs: dict[str, str] = data.get("common_attrs", {})
     slides_data: dict[str, dict] = data["slides"]
     missing: list[str] = []
@@ -677,7 +677,7 @@ def update_deployment_manifest() -> None:
         files.append({"path": rel, "sha256": digest})
     manifest = {
         "created_at": old.get("created_at", "20261109-133418"),
-        "slides": 49,
+        "slides": len(find_slides(parse_html((ROOT / "index.html").read_text(encoding="utf-8")))),
         "entry": "index.html",
         "locales": ["zh-CN", "en", "ja", "ko"],
         "entries": {

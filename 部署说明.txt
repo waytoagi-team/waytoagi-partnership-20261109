@@ -1,6 +1,6 @@
 WaytoAGI 品牌合作介绍 · 多语言静态部署包
 
-当前版本：49页 × 4 语种（简体中文 / English / 日本語 / 한국어）。
+当前版本：50页 × 4 语种（简体中文 / English / 日本語 / 한국어）。
 入口文件：
 - 简体中文（默认）：index.html（对应 /partnership/）
 - English：en/index.html（对应 /partnership/en/）
@@ -14,8 +14,8 @@ WaytoAGI 品牌合作介绍 · 多语言静态部署包
 
 部署：将正式站点文件（index.html、en/、ja/、ko/、slides-v4.css、slides-v4.js、assets/、brand/）保持目录结构上传至静态网站空间即可；i18n/ 与 scripts/ 为构建和校验源码，部署时可排除。
 本地查看：在本目录运行 python3 -m http.server 8080，然后访问 http://127.0.0.1:8080/（及 /en/、/ja/、/ko/）。
-晚8点共学等外部网页嵌入需要联网。
+剪映案例位于 #hackathon-jianying-case（第 10 页），两支视频放在 assets/jianying/，点击后才开始加载。晚8点共学等外部网页嵌入需要联网。
 
 构建与校验（本地开发）：
 - 重新生成 en/ja/ko 页面、本地化 SVG 并同步 CSS/JS 缓存 hash：python3 scripts/build_i18n.py --update-manifest
-- 运行静态兼容性检查与 4 语种 × 49 页 Playwright 自动化巡检：uv run --with playwright python3 scripts/verify_i18n.py
+- 运行静态兼容性检查与 4 语种 × 50 页 Playwright 自动化巡检：uv run --with playwright python3 scripts/verify_i18n.py

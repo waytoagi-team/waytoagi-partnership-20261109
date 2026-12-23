@@ -121,6 +121,75 @@ document.querySelectorAll('dialog').forEach(d=>d.addEventListener('click',e=>{
   const r=d.getBoundingClientRect();
   if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close();
 }));
+// Share the deck's accessible dialog. Videos are downloaded only after a click.
+const jyImages=[...document.querySelectorAll('[data-jy-image]')];
+const jyVideo=document.createElement('video');
+const jyPhoto=document.querySelector('#viewer-image');
+const jyTitle=document.querySelector('#viewer-title');
+const jyBefore=document.createElement('button'),jyAfter=document.createElement('button');
+const jyArrows={zh:['上一张','下一张'],en:['Previous image','Next image'],ja:['前の画像','次の画像'],ko:['이전 사진','다음 사진']};
+let jyImageIndex=-1;
+jyVideo.controls=true;
+jyVideo.playsInline=true;
+jyVideo.preload='none';
+jyVideo.className='jy-viewer-film';
+jyVideo.hidden=true;
+viewer.append(jyVideo);
+[jyBefore,jyAfter].forEach((btn,i)=>{
+  btn.type='button';
+  btn.hidden=true;
+  btn.textContent=i?'›':'‹';
+  btn.setAttribute('aria-label',(jyArrows[currentLang]||jyArrows.zh)[i]);
+  btn.onclick=()=>jyShowImage(jyImageIndex+(i?1:-1));
+});
+jyTitle.after(jyBefore,jyAfter);
+function jyShowImage(index){
+  jyImageIndex=(index+jyImages.length)%jyImages.length;
+  const target=jyImages[jyImageIndex];
+  viewer.classList.add('jy-viewer');
+  viewer.classList.remove('jy-zoom');
+  viewer.scrollTo(0,0);
+  jyBefore.hidden=jyAfter.hidden=false;
+  openImage(assetBase+'assets/jianying/'+target.dataset.jyImage,target.title);
+}
+jyImages.forEach((btn,i)=>btn.addEventListener('click',()=>jyShowImage(i)));
+viewer.addEventListener('keydown',event=>{
+  if(jyImageIndex<0||!['ArrowLeft','ArrowRight'].includes(event.key))return;
+  event.preventDefault();
+  jyShowImage(jyImageIndex+(event.key==='ArrowLeft'?-1:1));
+});
+jyPhoto.addEventListener('click',()=>{
+  if(jyImageIndex>=0)viewer.classList.toggle('jy-zoom');
+});
+document.querySelectorAll('[data-jy-video]').forEach(btn=>btn.addEventListener('click',()=>{
+  jyTitle.textContent=btn.textContent.trim();
+  jyVideo.setAttribute('aria-label',jyTitle.textContent);
+  jyPhoto.hidden=true;
+  jyVideo.hidden=false;
+  viewer.classList.add('jy-viewer');
+  jyVideo.src=assetBase+'assets/jianying/'+btn.dataset.jyVideo;
+  viewer.showModal();
+  jyVideo.play().catch(()=>{}); // Native controls remain available if autoplay is blocked.
+}));
+viewer.addEventListener('close',()=>{
+  if(!viewer.classList.contains('jy-viewer'))return;
+  if(!jyVideo.hidden){
+    jyVideo.pause();
+    jyVideo.removeAttribute('src');
+    jyVideo.load();
+    jyVideo.hidden=true;
+  }
+  jyPhoto.hidden=false;
+  jyPhoto.removeAttribute('src');
+  jyBefore.hidden=jyAfter.hidden=true;
+  jyImageIndex=-1;
+  viewer.classList.remove('jy-viewer','jy-zoom');
+});
+function jyDismiss(){if(viewer.open&&viewer.classList.contains('jy-viewer'))viewer.close()}
+addEventListener('hashchange',jyDismiss);
+addEventListener('pagehide',jyDismiss);
+
+
 function openImage(src,caption){
   document.querySelector('#viewer-image').src=src;
   document.querySelector('#viewer-image').alt=caption;

@@ -1,6 +1,6 @@
 {
   "created_at": "20261109-133418",
-  "slides": 49,
+  "slides": 50,
   "entry": "index.html",
   "locales": [
     "zh-CN",
@@ -600,6 +600,38 @@
       "sha256": "2fa02d2d54f7ca74788ac8335e9241fa5ab581cc3a0d97356b3a3ff703fe0a59"
     },
     {
+      "path": "assets/jianying/award.mp4",
+      "sha256": "4640228fdaf7f1f15553d8681782a7d6f1290ba40f0f941eb17e25a6c0bbdf3d"
+    },
+    {
+      "path": "assets/jianying/award.webp",
+      "sha256": "30a5eaec4ea7fafa38060a0bf9c3a6fc3ef97c4b9290168bd9fbe41d4fc52ec8"
+    },
+    {
+      "path": "assets/jianying/case.mp4",
+      "sha256": "22dd15ef3ccda934a7ee759432722fd999974661edfe5303a8e36701172c0005"
+    },
+    {
+      "path": "assets/jianying/live.jpg",
+      "sha256": "13b13f27a72c1e052ea37f26f0e08efb8557ca84858e1a7523c0d203dd4fb04a"
+    },
+    {
+      "path": "assets/jianying/main.png",
+      "sha256": "cfadddac79d1a0ddcb0667bed3418028e623b805f454eb4fb71dbef6f4d39d46"
+    },
+    {
+      "path": "assets/jianying/roundtable.webp",
+      "sha256": "89ead2eb1b53d98608a28de84fa4490578d273a65bded35df829a95a1bf9cb5e"
+    },
+    {
+      "path": "assets/jianying/stage.webp",
+      "sha256": "e323b1ad5423aaa6b76c149a8daf1e66cf6a252f65b92bbdba41235344baccb0"
+    },
+    {
+      "path": "assets/jianying/workshop.webp",
+      "sha256": "c8c4bf510b51aefeb4a94274c060037a1adf8b2de934dbcdebbe13f16da30885"
+    },
+    {
       "path": "assets/journey-2024-ticket.png",
       "sha256": "66c3105a82ea041f0d95d332749713c14eb965c3331f195ce7ac75f28a5f473d"
     },
@@ -960,32 +992,36 @@
       "sha256": "e6d8fa83e6b3bd5211aa6a1d80affbf663b47fd6cdcb34bd94e3f0a0c26d43df"
     },
     {
+      "path": "brand/waytoagi-original-light.svg",
+      "sha256": "eb7cef5cdd2a92d7b174b7a247f88d5684ca12a28ce8b7df5945e2874f11b522"
+    },
+    {
       "path": "brand/wordmark.svg",
       "sha256": "91c1bcc2340772727bbb3a0587ce941b95bd0166c68b19912b50fa4a3b318ddc"
     },
     {
       "path": "en/index.html",
-      "sha256": "85813a4c9124a6c846088833750104c02aebe42575040157965d6183dab11361"
+      "sha256": "528f34b9652297a389766d631e521c9b77a43ddb896250c454ec64f8c804d727"
     },
     {
       "path": "index.html",
-      "sha256": "d9415e9bf03ad14879f533b4ad9f36a018e92772b61784f25165af139e20c840"
+      "sha256": "089c914f3bcc978fec65444fe9ddbad7df4209e01d4daa5a89194fd89540ccc4"
     },
     {
       "path": "ja/index.html",
-      "sha256": "7ed726608d4f6d148bb610063f4caad88ed93548a0e70dbed5ab68cc054a6a56"
+      "sha256": "7fac1b163af05c67f6564c1ed2b7f73c9555799bc261f075356b2e883e2e1717"
     },
     {
       "path": "ko/index.html",
-      "sha256": "7c1bd3ebe6007b98ecedebfc0153eeb6a8d9992828674052c855fa31fb981697"
+      "sha256": "33eb3ca218c5721231683dc67100bc30ddca3cbe438f7944c9240e8472903179"
     },
     {
       "path": "slides-v4.css",
-      "sha256": "b841b63372e2a297e2f73ce23a4e297457f6850ab771797a9d23ce7133f4a38f"
+      "sha256": "94d6d7702a0d6b061fcfdc8df63fed2b5839643465e205f9787ed88fce623a28"
     },
     {
       "path": "slides-v4.js",
-      "sha256": "867228fac067d871c04a15ef97e2490fc8447447eb9f294bd9638f5ed18e448b"
+      "sha256": "dadeab72886cb5a4d11ebab8ad8c6a24d45d66d50972e7f416d376f104d319c0"
     }
   ]
 }
