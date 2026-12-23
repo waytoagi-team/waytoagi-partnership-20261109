@@ -464,11 +464,11 @@
       "html": {
         "安克挑战赛": "Anker 해커톤 챌린지",
         "Anker 首届黑客松挑战赛": "Anker 제1회 AI 해커톤 챌린지",
-        "WaytoAGI 与安克共创赛题，<br>招募选手并举办 3 场赛事直播。<span style=\"display:block;margin-top:16px\">充电储能赛道的冠军和季军，<br>以及智能安防赛道的季军，<br>均来自 WaytoAGI 社区。</span>": "<span style=\"display:block;font-size:22px;line-height:1.5;word-break:keep-all\">WaytoAGI는 Anker와 함께 과제를 기획하고 참가자를 모집했으며, 라이브 방송을 3회 진행했습니다.<span style=\"display:block;margin-top:16px\">커뮤니티 팀들은 충전·에너지 저장 부문에서 우승과 3위를, 스마트 보안 부문에서 3위를 차지했습니다.</span></span>",
-        "智能录音": "스마트 녹음",
-        "智能安防": "스마트 보안",
-        "充电储能": "충전·에너지 저장",
-        "智能服务": "스마트 서비스",
+        "WaytoAGI 与安克共创四类业务命题，<br>涵盖智能录音、智能安防、<br>充电储能和智能服务。<span style=\"display:block;margin-top:12px\">充电储能赛道的冠军和季军，<br>以及智能安防赛道的季军，<br>均来自 WaytoAGI 社区。</span>": "<span style=\"display:block;font-size:21px;line-height:1.4;word-break:keep-all\">WaytoAGI와 Anker는 스마트 녹음, 스마트 보안, 충전·에너지 저장, 스마트 서비스 등 네 분야의 과제를 공동 기획했습니다.<span style=\"display:block;margin-top:12px\">커뮤니티 팀들은 충전·에너지 저장 부문에서 우승과 3위를, 스마트 보안 부문에서 3위를 차지했습니다.</span></span>",
+        "精准招募": "맞춤형 모집",
+        "产品共学": "제품 공동 학습",
+        "业务命题": "현업 과제 기획",
+        "项目沉淀": "프로젝트 기록",
         "1<small>冠</small> 2<small>季</small>": "<small>우승</small> 1<small>팀</small> <small>3위</small> 2<small>팀</small>",
         "WaytoAGI 社区团队获奖": "WaytoAGI 커뮤니티 팀 수상 실적",
         "10<small>位</small>": "10<small>명</small>",
@@ -1942,7 +1942,7 @@
       "title": "대회 사례 | Anker 해커톤 챌린지",
       "part": "II. 사례 및 프로그램",
       "group": "1. 주요 콘텐츠·이벤트 IP",
-      "html": "<h3>Anker 해커톤 챌린지</h3><p>Anker 제1회 AI 해커톤은 스마트 녹음·스마트 보안·충전/에너지 저장·스마트 서비스 4대 과제에 집중했으며, 커뮤니티 정밀 모집·과제 해설·라이브 공동학습·우수 프로젝트 공유를 통합 지원했습니다.</p><p>WaytoAGI 커뮤니티 멤버 10명이 결선에 진출했습니다. 커뮤니티 팀들은 충전·에너지 저장 부문에서 우승과 3위를, 스마트 보안 부문에서 3위를 차지했습니다. 과제 해설, 도구 소개, 우수 참가자 초청 방송 3회의 누적 조회 수는 23,795회입니다.</p>"
+      "html": "<h3>Anker 해커톤 챌린지</h3><p>WaytoAGI와 Anker는 스마트 녹음, 스마트 보안, 충전·에너지 저장, 스마트 서비스 등 네 분야의 과제를 공동 기획했습니다. WaytoAGI는 커뮤니티에서 참가자를 모집하고 과제 해설, 도구 시연, 우수 프로젝트 소개를 위한 라이브 방송을 3회 진행했습니다.</p><p>WaytoAGI 커뮤니티 멤버 10명이 결선에 진출했습니다. 커뮤니티 팀들은 충전·에너지 저장 부문에서 우승과 3위를, 스마트 보안 부문에서 3위를 차지했습니다. 과제 해설, 도구 소개, 우수 참가자 초청 방송 3회의 누적 조회 수는 23,795회입니다.</p>"
     },
     "jam-brand-cases": {
       "title": "AI 잼 | 브랜드 스페셜 협력",

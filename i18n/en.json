@@ -464,11 +464,11 @@
       "html": {
         "安克挑战赛": "Anker Hackathon Challenge",
         "Anker 首届黑客松挑战赛": "Anker Inaugural AI Hackathon Challenge",
-        "WaytoAGI 与安克共创赛题，<br>招募选手并举办 3 场赛事直播。<span style=\"display:block;margin-top:16px\">充电储能赛道的冠军和季军，<br>以及智能安防赛道的季军，<br>均来自 WaytoAGI 社区。</span>": "<span style=\"display:block;font-size:21px;line-height:1.42\">WaytoAGI co-designed the challenges with Anker, recruited participants and hosted three livestreams.<span style=\"display:block;margin-top:16px\">Community teams took first and third in Charging &amp; Energy Storage and third in Smart Security.</span></span>",
-        "智能录音": "Smart Recording",
-        "智能安防": "Smart Security",
-        "充电储能": "Charging &amp;<br>Energy Storage",
-        "智能服务": "Smart<br>Services",
+        "WaytoAGI 与安克共创四类业务命题，<br>涵盖智能录音、智能安防、<br>充电储能和智能服务。<span style=\"display:block;margin-top:12px\">充电储能赛道的冠军和季军，<br>以及智能安防赛道的季军，<br>均来自 WaytoAGI 社区。</span>": "<span style=\"display:block;font-size:20px;line-height:1.4\">WaytoAGI and Anker co-designed challenges in smart recording, smart security, charging and energy storage, and smart services.<span style=\"display:block;margin-top:12px\">Community teams took first and third in Charging &amp; Energy Storage and third in Smart Security.</span></span>",
+        "精准招募": "Talent Outreach",
+        "产品共学": "Product Learning",
+        "业务命题": "Business Briefs",
+        "项目沉淀": "Project Archive",
         "1<small>冠</small> 2<small>季</small>": "1<small> win</small> 2<small> third places</small>",
         "WaytoAGI 社区团队获奖": "WaytoAGI team awards",
         "10<small>位</small>": "10",
@@ -1942,7 +1942,7 @@
       "title": "Competition Case | Anker Challenge",
       "part": "II. Case Studies & Programs",
       "group": "1. Flagship Content & Event IPs",
-      "html": "<h3>Anker Hackathon Challenge</h3><p>Anker's inaugural AI Hackathon focused on smart recording, smart security, charging &amp; energy storage, and intelligent services. Community partnership delivered targeted recruiting, brief walk-throughs, live co-study, and top project showcases.</p><p>The finalists included 10 members of the WaytoAGI community. Community teams placed first and third in Charging &amp; Energy Storage and third in Smart Security. Three livestreams covering the challenges, tools and finalist projects drew 23,795 views in total.</p>"
+      "html": "<h3>Anker Hackathon Challenge</h3><p>WaytoAGI and Anker co-designed challenges in smart recording, smart security, charging and energy storage, and smart services. WaytoAGI recruited community members and hosted three livestreams to explain the challenges, demonstrate tools and showcase projects.</p><p>The finalists included 10 members of the WaytoAGI community. Community teams placed first and third in Charging &amp; Energy Storage and third in Smart Security. Three livestreams covering the challenges, tools and finalist projects drew 23,795 views in total.</p>"
     },
     "jam-brand-cases": {
       "title": "AI Jam | Brand Special Editions",

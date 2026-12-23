@@ -969,19 +969,19 @@
     },
     {
       "path": "en/index.html",
-      "sha256": "2954031fa1945fd72958e28774e62da4c00a746cd4bd1322545c28e71836ce58"
+      "sha256": "ce92fcf97b3b4902cb151f837ebe68a4ba7dbfed578f993b67a2af115835928f"
     },
     {
       "path": "index.html",
-      "sha256": "f348b962b1fba514834a0b63d085d7269aecce6c7958ca2b163dcb7fd7855282"
+      "sha256": "6c5e8ce3a54d28e835624cc7b30e8e620b25362aa8ad37cd04dc27a6ed3ae5a9"
     },
     {
       "path": "ja/index.html",
-      "sha256": "6f9466381895eebbb9e7e25d5ea5565daa87cdffd78dee371676eda19fcf6787"
+      "sha256": "a0037634eb1d85d22b2c5ede8347605488cc8187dafa633b6648e3eff930234d"
     },
     {
       "path": "ko/index.html",
-      "sha256": "df8b8b94e3235b96ecc5e9a545b6fa521ef2a78aee518f9be8746031d0dc4d9d"
+      "sha256": "c8803a83af3470642d21a66f4f3acc39f2fb9341e8cc6c3b7a408ea3f98d7333"
     },
     {
       "path": "slides-v4.css",
